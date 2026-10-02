@@ -1,0 +1,21 @@
+node_modules/
+dist/
+.env
+.env.local
+.env.*.local
+.DS_Store
+.vscode/
+
+# Supabase local files
+.supabase/
+
+.env
+.env.local
+.env.*
+!.env.example
+.vercel
+.env*
+
+cookies.txt
+auth-test.json
+data/papers.backup.json

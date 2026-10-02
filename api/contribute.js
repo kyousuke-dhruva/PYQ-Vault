@@ -1,0 +1,13 @@
+import formidable from 'formidable';
+import fs from 'node:fs/promises';
+import crypto from 'node:crypto';
+import { json, method } from './_lib/http.js';
+import { getDepartments } from './_lib/catalog.js';
+import { readJson, writeJson } from './_lib/github.js';
+import { ensurePath, rootId, uploadPdf, viewUrl } from './_lib/drive.js';
+import { buildFilename, safe } from './_lib/naming.js';
+
+export const config = { api: { bodyParser: false, sizeLimit: '4.5mb' } };
+function parse(req){ return new Promise((resolve,reject)=>{ const form=formidable({maxFileSize:3*1024*1024,maxFiles:1,filter:({mimetype,originalFilename})=>mimetype==='application/pdf'||String(originalFilename||'').toLowerCase().endsWith('.pdf')}); form.parse(req,(err,fields,files)=>err?reject(err):resolve({fields,files})); }); }
+const one=v=>Array.isArray(v)?v[0]:v;
+export default async function handler(req,res){ if(!method(req,res,['POST']))return; try{ const {fields,files}=await parse(req); const file=one(files.file); if(!file) return json(res,400,{error:'Please select a PDF file.'}); const value=k=>String(one(fields[k])??'').trim(); const required=['name','email','department','subject','course','semester','year','paperType','title']; for(const k of required) if(!value(k)) return json(res,400,{error:`${k} is required.`}); const deps=await getDepartments(); const dept=deps.find(d=>d.name===value('department')); if(!dept)return json(res,400,{error:'Invalid department.'}); const id=crypto.randomUUID(); const filename=buildFilename({department:dept,subject:value('subject'),semester:value('semester'),year:value('year')}); const pendingFolder=await ensurePath(rootId(),['Pending Submissions']); const bytes=await fs.readFile(file.filepath); const drive=await uploadPdf(bytes,`${id}__${filename}`,pendingFolder); const submissions=await readJson('data/submissions.json',[]); const item={id,status:'pending',submitterName:value('name'),submitter_email:value('email'),department_id:dept.id,department_code:dept.code,department_name:dept.name,department:dept.name,subject:value('subject'),course:value('course'),semester:Number(value('semester')),year:Number(value('year')),paper_type:value('paperType'),paperType:value('paperType'),title:value('title'),notes:value('notes'),filename,drive_file_id:drive.id,drive_url:drive.webViewLink||viewUrl(drive.id),pending_folder_id:pendingFolder,created_at:new Date().toISOString(),updated_at:new Date().toISOString()}; submissions.unshift(item); await writeJson('data/submissions.json',submissions,`Add contribution ${id}`); return json(res,201,{message:'Submission received and queued for review.',submissionId:id,filename}); }catch(e){return json(res,500,{error:e.message||'Submission failed.'})} }

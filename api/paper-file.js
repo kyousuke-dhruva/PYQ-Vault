@@ -1,0 +1,6 @@
+import { getQuery, json } from './_lib/http.js';
+import { getPapers } from './_lib/catalog.js';
+import { downloadFile } from './_lib/drive.js';
+import fs from 'node:fs';
+import path from 'node:path';
+export default async function handler(req,res){try{if(req.method!=='GET')return json(res,405,{error:'Method not allowed.'});const id=getQuery(req,'id');const download=getQuery(req,'download')==='true';const paper=(await getPapers()).find(p=>p.id===id&&(!p.status||p.status==='approved'));if(!paper)return json(res,404,{error:'Paper not found.'});if(paper.file&&!paper.drive_file_id){const local=path.join(process.cwd(),'public',paper.file.replace(/^\//,''));if(!fs.existsSync(local))return json(res,404,{error:'Paper file not found.'});res.setHeader('Content-Type','application/pdf');res.setHeader('Content-Disposition',`${download?'attachment':'inline'}; filename="${paper.filename||path.basename(local)}"`);return fs.createReadStream(local).pipe(res);}const bytes=await downloadFile(paper.drive_file_id);res.setHeader('Content-Type','application/pdf');res.setHeader('Content-Length',String(bytes.length));res.setHeader('Content-Disposition',`${download?'attachment':'inline'}; filename="${paper.filename||'paper.pdf'}"`);res.end(bytes);}catch(e){return json(res,500,{error:e.message||'Unable to load paper.'})}}

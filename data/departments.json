@@ -1,0 +1,116 @@
+[
+  {
+    "id": "botany",
+    "name": "Botany",
+    "code": "BOT",
+    "faculty": "Natural & Mathematical Sciences"
+  },
+  {
+    "id": "chemistry",
+    "name": "Chemistry",
+    "code": "CHM",
+    "faculty": "Natural & Mathematical Sciences"
+  },
+  {
+    "id": "computer-science-engineering",
+    "name": "Computer Science & Engineering",
+    "code": "CSE",
+    "faculty": "Natural & Mathematical Sciences"
+  },
+  {
+    "id": "mathematics",
+    "name": "Mathematics",
+    "code": "MAT",
+    "faculty": "Natural & Mathematical Sciences"
+  },
+  {
+    "id": "physics",
+    "name": "Physics",
+    "code": "PHY",
+    "faculty": "Natural & Mathematical Sciences"
+  },
+  {
+    "id": "statistics",
+    "name": "Statistics",
+    "code": "STA",
+    "faculty": "Natural & Mathematical Sciences"
+  },
+  {
+    "id": "zoology",
+    "name": "Zoology",
+    "code": "ZOO",
+    "faculty": "Natural & Mathematical Sciences"
+  },
+  {
+    "id": "economics",
+    "name": "Economics",
+    "code": "ECO",
+    "faculty": "Humanities & Social Sciences"
+  },
+  {
+    "id": "education",
+    "name": "Education",
+    "code": "EDU",
+    "faculty": "Humanities & Social Sciences"
+  },
+  {
+    "id": "geography",
+    "name": "Geography",
+    "code": "GGY",
+    "faculty": "Humanities & Social Sciences"
+  },
+  {
+    "id": "history",
+    "name": "History",
+    "code": "HIS",
+    "faculty": "Humanities & Social Sciences"
+  },
+  {
+    "id": "mass-communication-journalism",
+    "name": "Mass Communication & Journalism",
+    "code": "MCJ",
+    "faculty": "Humanities & Social Sciences"
+  },
+  {
+    "id": "philosophy",
+    "name": "Philosophy",
+    "code": "PHI",
+    "faculty": "Humanities & Social Sciences"
+  },
+  {
+    "id": "sociology",
+    "name": "Sociology",
+    "code": "SOC",
+    "faculty": "Humanities & Social Sciences"
+  },
+  {
+    "id": "political-science",
+    "name": "Political Science",
+    "code": "POL",
+    "faculty": "Humanities & Social Sciences"
+  },
+  {
+    "id": "commerce",
+    "name": "Commerce",
+    "code": "COM",
+    "faculty": "Commerce"
+  },
+  {
+    "id": "assamese",
+    "name": "Assamese",
+    "code": "ASM",
+    "faculty": "Humanities & Social Sciences"
+  },
+  {
+    "id": "english",
+    "name": "English",
+    "code": "ENG",
+    "faculty": "Humanities & Social Sciences"
+  },
+  {
+    "id": "sanskrit",
+    "name": "Sanskrit",
+    "code": "SKT",
+    "faculty": "Humanities & Social Sciences"
+  }
+]
