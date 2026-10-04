@@ -1,6 +1,111 @@
-import {apiGet} from './api';
-function mapPaper(p){return {...p,department:p.department_name||p.department||p.department_code||'',examType:p.paper_type||p.examType||'',paperType:p.paper_type||p.paperType||''}}
-export async function getPapers(){const {papers}=await apiGet('papers');return(papers||[]).map(mapPaper)}
-export async function getPaperById(id){const papers=await getPapers();return papers.find(p=>p.id===id)||null}
-export function filterPapers(source,filters){return source.filter(p=>{if(filters.search&&!`${p.title} ${p.subject} ${p.department||''} ${p.course}`.toLowerCase().includes(filters.search.toLowerCase()))return false;if(filters.course&&String(p.course||'').trim().toLowerCase()!==filters.course.toLowerCase()&&!String(p.course||'').trim().toLowerCase().startsWith(`${filters.course.toLowerCase()} `))return false;if(filters.semester&&String(p.semester)!==String(filters.semester))return false;if(filters.department&&p.department!==filters.department&&p.department_code!==filters.department)return false;if(filters.year&&String(p.year)!==String(filters.year))return false;if(filters.paperType&&p.paperType!==filters.paperType&&p.examType!==filters.paperType)return false;return true})}
-export function getPaperFileUrl(paperOrId,{download=false}={}){const id=typeof paperOrId==='string'?paperOrId:paperOrId?.id;if(!id)return '';return `/api/paper-file?id=${encodeURIComponent(id)}${download?'&download=true':''}`}
+import { apiGet } from './api';
+
+function normalize(value) {
+  return String(value ?? '')
+    .trim()
+    .toUpperCase();
+}
+
+function mapPaper(p) {
+  return {
+    ...p,
+    department:
+      p.department_name ||
+      p.department ||
+      p.department_code ||
+      '',
+    examType:
+      p.paper_type ||
+      p.examType ||
+      '',
+    paperType:
+      p.paper_type ||
+      p.paperType ||
+      ''
+  };
+}
+
+export async function getPapers() {
+  const { papers } = await apiGet('papers');
+  return (papers || []).map(mapPaper);
+}
+
+export async function getPaperById(id) {
+  const papers = await getPapers();
+  return papers.find(p => p.id === id) || null;
+}
+
+export function filterPapers(source, filters) {
+  return source.filter(p => {
+    if (
+      filters.search &&
+      !`${p.title || ''} ${p.subject || ''} ${p.department || ''} ${p.course || ''}`
+        .toLowerCase()
+        .includes(filters.search.toLowerCase())
+    ) {
+      return false;
+    }
+
+    if (
+      filters.course &&
+      normalize(p.course) !== normalize(filters.course)
+    ) {
+      return false;
+    }
+
+    if (
+      filters.level &&
+      normalize(p.level) !== normalize(filters.level)
+    ) {
+      return false;
+    }
+
+    if (
+      filters.semester &&
+      String(p.semester) !== String(filters.semester)
+    ) {
+      return false;
+    }
+
+    if (
+      filters.department &&
+      p.department !== filters.department &&
+      p.department_code !== filters.department
+    ) {
+      return false;
+    }
+
+    if (
+      filters.year &&
+      String(p.year) !== String(filters.year)
+    ) {
+      return false;
+    }
+
+    if (
+      filters.paperType &&
+      p.paperType !== filters.paperType &&
+      p.examType !== filters.paperType
+    ) {
+      return false;
+    }
+
+    return true;
+  });
+}
+
+export function getPaperFileUrl(
+  paperOrId,
+  { download = false } = {}
+) {
+  const id =
+    typeof paperOrId === 'string'
+      ? paperOrId
+      : paperOrId?.id;
+
+  if (!id) return '';
+
+  return `/api/paper-file?id=${encodeURIComponent(id)}${
+    download ? '&download=true' : ''
+  }`;
+}

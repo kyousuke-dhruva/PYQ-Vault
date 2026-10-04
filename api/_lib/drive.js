@@ -208,6 +208,18 @@ export async function uploadPdf(bytes, filename, parentId) {
   return data;
 }
 
+export async function deleteFile(fileId) {
+  if (!fileId) return false;
+
+  const response = await request(
+    `/files/${encodeURIComponent(fileId)}`,
+    {
+      method: "DELETE"
+    }
+  );
+
+  return response.ok;
+}
 export async function moveFile(fileId, parentId) {
   const response = await request(
     `/files/${encodeURIComponent(fileId)}?addParents=${encodeURIComponent(parentId)}&fields=id,name,parents,webViewLink`,
