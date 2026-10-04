@@ -19,3 +19,7 @@ dist/
 cookies.txt
 auth-test.json
 data/papers.backup.json
+
+cookies-new.txt
+login-test.json
+login.json

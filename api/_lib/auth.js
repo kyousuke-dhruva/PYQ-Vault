@@ -14,8 +14,8 @@ export function hashPassword(password, salt = crypto.randomBytes(16).toString('h
 }
 
 export function verifyPassword(password, record) {
-  if (!record?.salt || !record?.password_hash) return false;
-  const actual = crypto.scryptSync(password, record.salt, 64).toString('hex');
+  const salt = record?.password_salt; if (!salt || !record?.password_hash) return false;
+  const actual = crypto.scryptSync(password, salt, 64).toString('hex');
   return crypto.timingSafeEqual(Buffer.from(actual, 'hex'), Buffer.from(record.password_hash, 'hex'));
 }
 
@@ -62,12 +62,11 @@ export function requireSession(req, res) {
   return session;
 }
 
-const rank = { viewer: 0, moderator: 1, admin: 2, super_admin: 3 };
+const rank = { reviewer: 0, admin: 1, super_admin: 2 };
 export function hasTier(tier, required) { return (rank[tier] ?? -1) >= (rank[required] ?? 99); }
 export function hasPermission(tier, permission) {
   const permissions = {
-    viewer: ['read_papers'],
-    moderator: ['read_papers', 'review_submissions', 'view_drive_stats', 'view_audit_log'],
+    reviewer: ['read_papers', 'review_submissions'],
     admin: ['read_papers', 'review_submissions', 'publish_papers', 'manage_papers', 'view_drive_stats', 'view_audit_log'],
     super_admin: ['read_papers', 'review_submissions', 'publish_papers', 'manage_papers', 'manage_departments', 'manage_admins', 'manage_settings', 'view_drive_stats', 'view_audit_log'],
   };
@@ -84,3 +83,6 @@ export function requirePermission(req, res, permission) {
   }
   return user;
 }
+
+
+

@@ -1,6 +1,5 @@
 ﻿async function request(path,options={}){
-  const base=import.meta.env.DEV ? "http://localhost:3000" : "";
-  const response=await fetch(`${base}/api/${path}`, {
+  const response=await fetch(`/api/${path}`, {
     credentials:"include",
     ...options
   });

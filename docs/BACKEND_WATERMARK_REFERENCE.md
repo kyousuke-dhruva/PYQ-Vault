@@ -67,7 +67,7 @@ import { PDFDocument, rgb, degrees, StandardFonts } from "pdf-lib";
 export async function watermarkPdf(pdfBytes, metadata) {
   const pdf = await PDFDocument.load(pdfBytes);
   const font = await pdf.embedFont(StandardFonts.HelveticaBold);
-  const text = `PYQ Vault • ${metadata.subject} • Semester ${metadata.semester} • ${metadata.year} • For Educational Use Only`;
+  const text = `BHATTADEVEXAMVAULT • ${metadata.subject} • Semester ${metadata.semester} • ${metadata.year} • For Educational Use Only`;
 
   for (const page of pdf.getPages()) {
     const { width, height } = page.getSize();

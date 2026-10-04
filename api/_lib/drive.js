@@ -1,4 +1,5 @@
 ﻿const SCOPE = "https://www.googleapis.com/auth/drive";
+
 const TOKEN_URL = "https://oauth2.googleapis.com/token";
 
 async function accessToken() {
@@ -41,16 +42,20 @@ async function accessToken() {
 async function request(path, init = {}) {
   const token = await accessToken();
 
-  const response = await fetch(`https://www.googleapis.com/drive/v3${path}`, {
-    ...init,
-    headers: {
-      Authorization: `Bearer ${token}`,
-      ...(init.headers || {})
+  const response = await fetch(
+    `https://www.googleapis.com/drive/v3${path}`,
+    {
+      ...init,
+      headers: {
+        Authorization: `Bearer ${token}`,
+        ...(init.headers || {})
+      }
     }
-  });
+  );
 
   if (!response.ok) {
     const text = await response.text();
+
     throw new Error(
       `Google Drive error ${response.status}: ${text.slice(0, 500)}`
     );
@@ -60,7 +65,9 @@ async function request(path, init = {}) {
 }
 
 function escapeQuery(value) {
-  return String(value).replace(/\\/g, "\\\\").replace(/'/g, "\\'");
+  return String(value)
+    .replace(/\\/g, "\\\\")
+    .replace(/'/g, "\\'");
 }
 
 export function viewUrl(id) {
@@ -77,6 +84,7 @@ export async function findChildFolder(name, parentId) {
   );
 
   const data = await response.json();
+
   return data.files?.[0] || null;
 }
 
@@ -100,6 +108,7 @@ export async function ensureFolder(name, parentId) {
   });
 
   const data = await response.json();
+
   return data.id;
 }
 
@@ -137,6 +146,7 @@ export async function uploadPdf(bytes, filename, parentId) {
   const closing = `\r\n--${boundary}--\r\n`;
 
   const encoder = new TextEncoder();
+
   const body = new Uint8Array(
     encoder.encode(metadataPart + filePart).length +
     bytes.length +
@@ -146,6 +156,7 @@ export async function uploadPdf(bytes, filename, parentId) {
   let offset = 0;
 
   const first = encoder.encode(metadataPart + filePart);
+
   body.set(first, offset);
   offset += first.length;
 
@@ -192,6 +203,22 @@ export async function moveFile(fileId, parentId) {
   return response.json();
 }
 
+export async function fileExists(fileId) {
+  if (!fileId) return false;
+
+  try {
+    const response = await request(
+      `/files/${encodeURIComponent(fileId)}?fields=id,trashed`
+    );
+
+    const data = await response.json();
+
+    return Boolean(data.id) && data.trashed !== true;
+  } catch {
+    return false;
+  }
+}
+
 export async function downloadFile(fileId) {
   const token = await accessToken();
 
@@ -206,6 +233,7 @@ export async function downloadFile(fileId) {
 
   if (!response.ok) {
     const text = await response.text();
+
     throw new Error(
       `Google Drive download failed: ${text.slice(0, 500)}`
     );
@@ -220,10 +248,11 @@ export async function listChildren(parentId) {
   );
 
   const response = await request(
-    `/files?q=${q}&pageSize=100&fields=files(id,name,mimeType,size,modifiedTime,webViewLink)&spaces=drive`
+    `/files?q=${q}&pageSize=100&fields=files(id,name,mimeType,size,createdTime,modifiedTime,webViewLink)&spaces=drive`
   );
 
   const data = await response.json();
+
   return data.files || [];
 }
 

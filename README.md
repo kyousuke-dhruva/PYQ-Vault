@@ -1,6 +1,6 @@
-# PYQ Vault Frontend
+# BHATTADEVEXAMVAULT Frontend
 
-Responsive React + Vite implementation of the PYQ Vault design. The current product model is department-first and includes a moderated contribution flow.
+Responsive React + Vite implementation of the BHATTADEVEXAMVAULT design. The current product model is department-first and includes a moderated contribution flow.
 
 ## Run locally
 
@@ -71,7 +71,7 @@ The admin area uses Supabase Auth and the `profiles.tier` column with four tiers
 - Admin profile with tier/access summary.
 - Drive statistics: files, folders, storage, monthly uploads, last upload, failed uploads and department counts.
 - Trusted PDF upload for Super Admin/Admin/Reviewer; these uploads bypass the ordinary contributor review queue.
-- Automatic Drive folder expectation: `PYQ Vault/<department>/<semester>/<year>/PDF`.
+- Automatic Drive folder expectation: `BHATTADEVEXAMVAULT/<department>/<semester>/<year>/PDF`.
 - Standardized server-generated paper filename.
 - Contributor review queue with approve/reject actions.
 - Super Admin administrator creation, tier changes and disabling.
@@ -95,4 +95,4 @@ DELETE /admin/admins/:id
 
 ## Backend architecture (1.6)
 
-PYQ Vault no longer requires Supabase. The current architecture is **GitHub + Vercel + Google Drive**. Vercel runs the React app and server-side API functions, GitHub stores small JSON state (`data/*.json`), and Google Drive stores PDFs. See `README_BACKEND.md` for environment variables and Google Drive setup.
+BHATTADEVEXAMVAULT no longer requires Supabase. The current architecture is **GitHub + Vercel + Google Drive**. Vercel runs the React app and server-side API functions, GitHub stores small JSON state (`data/*.json`), and Google Drive stores PDFs. See `README_BACKEND.md` for environment variables and Google Drive setup.

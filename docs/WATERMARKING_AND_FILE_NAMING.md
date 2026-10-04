@@ -1,4 +1,4 @@
-# PYQ Vault — File Naming & PDF Watermarking
+# BHATTADEVEXAMVAULT — File Naming & PDF Watermarking
 
 ## 1. Canonical upload filename
 
@@ -56,7 +56,7 @@ The frontend utility `buildPaperFilename()` resolves the department name/id to i
 ## 2. Recommended Drive layout
 
 ```text
-PYQ Vault/
+BHATTADEVEXAMVAULT/
 ├── pending/
 ├── approved/
 ├── rejected/
@@ -72,7 +72,7 @@ The production API should return a **server-watermarked PDF** for both viewing a
 Recommended watermark text:
 
 ```text
-PYQ Vault • <Department Code> • <Subject> • Semester <N> • <Year> • For Educational Use Only
+BHATTADEVEXAMVAULT • <Department Code> • <Subject> • Semester <N> • <Year> • For Educational Use Only
 ```
 
 Place it diagonally across every PDF page with enough transparency that the paper remains readable.

@@ -10,11 +10,12 @@
     "vercel-dev": "vercel dev"
   },
   "dependencies": {
+    "formidable": "^3.5.2",
     "lucide-react": "^0.468.0",
+    "pdf-lib": "^1.17.1",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "react-router-dom": "^7.0.2",
-    "formidable": "^3.5.2"
+    "react-router-dom": "^7.0.2"
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^4.3.4",

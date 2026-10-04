@@ -1,4 +1,4 @@
-# PYQ Vault 1.6 — Vercel + GitHub + Google Drive backend
+# BHATTADEVEXAMVAULT 1.6 — Vercel + GitHub + Google Drive backend
 
 Supabase is no longer required.
 
@@ -29,7 +29,7 @@ Never put these values in Vite `VITE_*` variables, the frontend, or Git.
 1. Create a Google Cloud project and enable Google Drive API.
 2. Create a service account.
 3. Create/copy its JSON credentials.
-4. Share the PYQ Vault root folder with the service-account email as Editor.
+4. Share the BHATTADEVEXAMVAULT root folder with the service-account email as Editor.
 5. Put the JSON in `GOOGLE_SERVICE_ACCOUNT_JSON` in Vercel.
 6. Put the root folder ID in `GOOGLE_DRIVE_ROOT_FOLDER_ID`.
 

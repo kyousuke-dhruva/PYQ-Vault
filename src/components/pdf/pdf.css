@@ -1,3 +1,41 @@
-.pdf-shell{border:1px solid #d5e1eb;border-radius:11px;overflow:hidden;background:#e7edf2;box-shadow:0 8px 25px rgba(19,65,96,.08)}.pdf-toolbar{height:38px;padding:0 10px;display:flex;align-items:center;justify-content:space-between;background:#27313a;color:#dce5eb;font-size:10px}.pdf-toolbar-left{display:flex;align-items:center;gap:6px}.pdf-toolbar-actions{display:flex;align-items:center;gap:4px}.pdf-toolbar-actions button,.pdf-toolbar-actions a{width:28px;height:27px;display:grid;place-items:center;color:#dce5eb;background:transparent;border:0;border-radius:5px}.pdf-toolbar-actions button:hover,.pdf-toolbar-actions a:hover{background:rgba(255,255,255,.1)}.pdf-toolbar-actions span{min-width:42px;text-align:center;font-size:9px}.pdf-stage{position:relative;min-height:760px;overflow:hidden;background:#dfe6eb}.pdf-frame{position:absolute;inset:0;width:100%;height:100%;border:0;background:#fff;transform-origin:center top;opacity:0;transition:opacity .2s ease}.pdf-stage.is-ready .pdf-frame{opacity:1}.pdf-skeleton{position:absolute;inset:0;overflow:auto;background:#e1e7eb;z-index:2}.skeleton-toolbar{height:34px;background:linear-gradient(90deg,#cfd8de 25%,#e5ebef 50%,#cfd8de 75%);background-size:200% 100%;animation:pdfShimmer 1.5s infinite}.skeleton-page{width:min(78%,680px);min-height:910px;margin:25px auto;padding:48px;background:linear-gradient(90deg,#f0f3f5 25%,#fbfcfd 50%,#f0f3f5 75%);background-size:200% 100%;animation:pdfShimmer 1.5s infinite;box-shadow:0 5px 15px rgba(26,55,73,.1)}.skeleton-line{height:9px;width:92%;background:#dfe6eb;border-radius:3px;margin-bottom:14px}.skeleton-line.wide{width:78%;height:15px}.skeleton-line.medium{width:57%}.skeleton-line.short{width:35%}.skeleton-gap{height:22px}@keyframes pdfShimmer{from{background-position:200% 0}to{background-position:-200% 0}}.pdf-error{position:absolute;inset:0;z-index:4;background:rgba(247,250,252,.98);display:grid;place-content:center;justify-items:center;text-align:center;padding:30px}.error-icon{width:50px;height:50px;display:grid;place-items:center;border-radius:50%;color:var(--danger);background:#fff0f0;margin-bottom:12px}.pdf-error strong{font-size:17px}.pdf-error p{color:var(--text-secondary);font-size:12px}.pdf-error>div{display:flex;gap:8px}@media(max-width:700px){.pdf-stage{min-height:650px}.skeleton-page{width:88%;min-height:760px;padding:35px 28px}}@media(max-width:480px){.pdf-toolbar-left span{display:none}.pdf-stage{min-height:560px}}
+.pdf-shell{border:1px solid #d5e1eb;border-radius:11px;overflow:hidden;background:#e7edf2;box-shadow:0 8px 25px rgba(19,65,96,.08)}.pdf-toolbar{height:38px;padding:0 10px;display:flex;align-items:center;justify-content:space-between;background:#27313a;color:#dce5eb;font-size:10px}.pdf-toolbar-left{display:flex;align-items:center;gap:6px}.pdf-toolbar-actions{display:flex;align-items:center;gap:4px}.pdf-toolbar-actions button,.pdf-toolbar-actions a{width:28px;height:27px;display:grid;place-items:center;color:#dce5eb;background:transparent;border:0;border-radius:5px}.pdf-toolbar-actions button:hover,.pdf-toolbar-actions a:hover{background:rgba(255,255,255,.1)}.pdf-toolbar-actions span{min-width:42px;text-align:center;font-size:9px}.pdf-stage{position:relative;isolation:isolate;min-height:760px;overflow:hidden;background:#dfe6eb}.pdf-frame{position:absolute;z-index:1;inset:0;width:100%;height:100%;border:0;background:#fff;transform-origin:center top;opacity:0;transition:opacity .2s ease}.pdf-stage.is-ready .pdf-frame{opacity:1}.pdf-skeleton{position:absolute;inset:0;overflow:auto;background:#e1e7eb;z-index:2}.skeleton-toolbar{height:34px;background:linear-gradient(90deg,#cfd8de 25%,#e5ebef 50%,#cfd8de 75%);background-size:200% 100%;animation:pdfShimmer 1.5s infinite}.skeleton-page{width:min(78%,680px);min-height:910px;margin:25px auto;padding:48px;background:linear-gradient(90deg,#f0f3f5 25%,#fbfcfd 50%,#f0f3f5 75%);background-size:200% 100%;animation:pdfShimmer 1.5s infinite;box-shadow:0 5px 15px rgba(26,55,73,.1)}.skeleton-line{height:9px;width:92%;background:#dfe6eb;border-radius:3px;margin-bottom:14px}.skeleton-line.wide{width:78%;height:15px}.skeleton-line.medium{width:57%}.skeleton-line.short{width:35%}.skeleton-gap{height:22px}@keyframes pdfShimmer{from{background-position:200% 0}to{background-position:-200% 0}}.pdf-error{position:absolute;inset:0;z-index:4;background:rgba(247,250,252,.98);display:grid;place-content:center;justify-items:center;text-align:center;padding:30px}.error-icon{width:50px;height:50px;display:grid;place-items:center;border-radius:50%;color:var(--danger);background:#fff0f0;margin-bottom:12px}.pdf-error strong{font-size:17px}.pdf-error p{color:var(--text-secondary);font-size:12px}.pdf-error>div{display:flex;gap:8px}@media(max-width:700px){.pdf-stage{min-height:650px}.skeleton-page{width:88%;min-height:760px;padding:35px 28px}}@media(max-width:480px){.pdf-toolbar-left span{display:none}.pdf-stage{min-height:560px}}
 
-.pdf-watermark-overlay{position:absolute;inset:0;z-index:3;pointer-events:none;overflow:hidden;display:flex;flex-direction:column;justify-content:space-around;align-items:center;opacity:.16;mix-blend-mode:multiply}.pdf-watermark-overlay span{font-size:18px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#1d5f91;transform:rotate(-24deg);white-space:nowrap;user-select:none}.pdf-watermark-overlay span:nth-child(2){transform:rotate(-24deg) translateX(60px)}.pdf-watermark-overlay span:nth-child(3){transform:rotate(-24deg) translateX(-60px)}
+.pdf-watermark-overlay{
+  position:absolute;
+  inset:0;
+  z-index:10;
+  pointer-events:none;
+  overflow:hidden;
+  opacity:.22;
+}
+
+.pdf-watermark-overlay span{
+  position:absolute;
+  font-size:22px;
+  font-weight:800;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  color:#737373;
+  white-space:nowrap;
+  user-select:none;
+  transform:rotate(35deg);
+  text-shadow:0 0 2px rgba(255,255,255,.7);
+}
+
+.pdf-watermark-overlay span:nth-child(1){
+  left:50%;
+  top:50%;
+  transform:translate(-50%,-50%) rotate(35deg);
+}
+
+.pdf-watermark-overlay span:nth-child(2){
+  left:15%;
+  top:22%;
+  transform:rotate(35deg);
+}
+
+.pdf-watermark-overlay span:nth-child(3){
+  right:12%;
+  bottom:22%;
+  transform:rotate(35deg);
+}

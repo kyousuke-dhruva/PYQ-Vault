@@ -1,4 +1,4 @@
-# PYQ Vault Architecture
+# BHATTADEVEXAMVAULT Architecture
 
 ## Stack
 

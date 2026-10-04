@@ -31,7 +31,7 @@ export default function AdminLayout(){
  const visible=items.filter(i=>!i.permission||hasPermission(user.tier,i.permission));
  return <div className="admin-page"><div className="admin-shell">
    <aside className={`admin-sidebar ${open?'open':''}`}>
-    <div className="admin-brand"><ShieldCheck size={20}/><div><strong>PYQ Vault</strong><span>Admin Control Centre</span></div><button className="mobile-close" onClick={()=>setOpen(false)}><X size={18}/></button></div>
+    <div className="admin-brand"><ShieldCheck size={20}/><div><strong>BHATTADEVEXAMVAULT</strong><span>Admin Control Centre</span></div><button className="mobile-close" onClick={()=>setOpen(false)}><X size={18}/></button></div>
     <div className="admin-user-mini"><div className="admin-avatar">{(user.name||user.email||'A').slice(0,1).toUpperCase()}</div><div><strong>{user.name||'Administrator'}</strong><span>{ROLE_LABELS[user.tier]||user.tier}</span></div></div>
     <nav className="admin-nav">{visible.map(({to,label,icon:Icon})=><NavLink key={to} to={to} onClick={()=>setOpen(false)} className={({isActive})=>isActive?'active':''}><Icon size={16}/><span>{label}</span></NavLink>)}</nav>
     <div className="admin-sidebar-foot"><button onClick={()=>navigate('/')}><ChevronLeft size={15}/> Back to website</button><button onClick={logout}><LogOut size={15}/> Sign out</button></div>
