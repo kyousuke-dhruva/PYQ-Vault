@@ -1,5 +1,17 @@
 [
   {
+    "id": "c973e551-aae6-4531-b61e-f00afd186325",
+    "actor": "cse.dhrubajyotidas@gmail.com",
+    "action": "update_admin",
+    "target": "hritwikchoudhury.cse@gmail.com",
+    "status": "success",
+    "metadata": {
+      "tier": "admin",
+      "is_active": true
+    },
+    "created_at": "2026-10-04T19:22:59.015Z"
+  },
+  {
     "id": "a3c4ba08-0fb0-4c76-9123-968a7891a951",
     "actor": "cse.dhrubajyotidas@gmail.com",
     "action": "reject_submission",

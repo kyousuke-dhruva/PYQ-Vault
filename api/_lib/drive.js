@@ -2,7 +2,17 @@
 
 const TOKEN_URL = "https://oauth2.googleapis.com/token";
 
+let cachedAccessToken = null;
+let cachedAccessTokenExpiresAt = 0;
+
 async function accessToken() {
+  if (
+    cachedAccessToken &&
+    Date.now() < cachedAccessTokenExpiresAt
+  ) {
+    return cachedAccessToken;
+  }
+
   const clientId = process.env.GOOGLE_OAUTH_CLIENT_ID;
   const clientSecret = process.env.GOOGLE_OAUTH_CLIENT_SECRET;
   const refreshToken = process.env.GOOGLE_OAUTH_REFRESH_TOKEN;
@@ -36,7 +46,16 @@ async function accessToken() {
     );
   }
 
-  return data.access_token;
+  cachedAccessToken = data.access_token;
+
+  cachedAccessTokenExpiresAt =
+    Date.now() +
+    Math.max(
+      60_000,
+      ((Number(data.expires_in) || 3600) - 60) * 1000
+    );
+
+  return cachedAccessToken;
 }
 
 async function request(path, init = {}) {

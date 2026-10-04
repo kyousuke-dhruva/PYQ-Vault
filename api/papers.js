@@ -1,6 +1,5 @@
-import { json, method } from './_lib/http.js';
+﻿import { json, method } from './_lib/http.js';
 import { getPapers, mapPaper } from './_lib/catalog.js';
-import { fileExists } from './_lib/drive.js';
 
 export default async function handler(req, res) {
   if (!method(req, res, ['GET'])) return;
@@ -8,24 +7,14 @@ export default async function handler(req, res) {
   try {
     const papers = await getPapers();
 
-    const approved = papers.filter(
-      p => (p.status || 'approved') === 'approved'
-    );
+    const approved = papers
+      .filter(p => (p.status || 'approved') === 'approved')
+      .map(mapPaper);
 
-    const available = await Promise.all(
-      approved.map(async p => {
-        if (!p.drive_file_id) return p;
-
-        return await fileExists(p.drive_file_id)
-          ? p
-          : null;
-      })
-    );
+    res.setHeader('Cache-Control', 'public, s-maxage=30, stale-while-revalidate=60');
 
     return json(res, 200, {
-      papers: available
-        .filter(Boolean)
-        .map(mapPaper)
+      papers: approved
     });
   } catch (e) {
     return json(res, 500, {

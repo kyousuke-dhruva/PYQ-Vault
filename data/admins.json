@@ -4,11 +4,11 @@
     "email": "hritwikchoudhury.cse@gmail.com",
     "name": "Hritwik Choudhury",
     "tier": "admin",
-    "password_salt": "de7a6e06a746785a7daad097edcf5d4a",
-    "password_hash": "2dc992b7e8079ed501a9d45ff39e75a4785b4973f264a715e7a52d6fbe7cb35e779394c9acbb26aabbad8361c84f1c23e82877401782ffc3d140c58fd91e5c2f",
+    "password_salt": "a456c6ba7b8773745d9a3e528c0b8e9d",
+    "password_hash": "cd08224a03e27425cbaf0175d86778c53a4a3126669fd77aa6f9215e20d18b8670cea548e829245a805a0ce008a8ba99186ad74b5265231a0ca1c120743ba82d",
     "is_active": true,
     "created_at": "2026-10-03T16:36:37.696Z",
-    "last_login_at": "2026-10-04T14:31:16.345Z",
-    "updated_at": "2026-10-04T17:08:05.596Z"
+    "last_login_at": "2026-10-04T19:23:54.930Z",
+    "updated_at": "2026-10-04T19:22:59.012Z"
   }
 ]
