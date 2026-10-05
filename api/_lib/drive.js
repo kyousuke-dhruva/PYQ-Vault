@@ -76,7 +76,7 @@ async function request(path, init = {}) {
     const text = await response.text(); console.error("GOOGLE DRIVE ERROR:", response.status, text);
 
     throw new Error(
-      `Google Drive error ${response.status}: ${text.slice(0, 500)}`
+      `Google Drive error ${response.status}: ${text}`
     );
   }
 
@@ -320,6 +320,8 @@ export function rootId() {
 
   return id;
 }
+
+
 
 
 
