@@ -1,4 +1,4 @@
-import {useEffect,useState} from 'react';
+mport {useEffect,useState} from 'react';
 import {NavLink,Outlet,useLocation,useNavigate,Navigate} from 'react-router-dom';
 import {Activity,BookOpen,Building2,ChevronLeft,ClipboardList,Cloud,FileCheck2,LayoutDashboard,LogOut,Menu,RefreshCw,Settings,ShieldCheck,UploadCloud,UserCog,Users,X} from 'lucide-react';
 import {getAdminSession,hasPermission,ROLE_DESCRIPTIONS,ROLE_LABELS} from '../../services/adminService';
@@ -22,7 +22,7 @@ export default function AdminLayout(){
  const navigate=useNavigate();const location=useLocation();
  const[user,setUser]=useState(null);const[open,setOpen]=useState(false);const[checking,setChecking]=useState(true);
  useEffect(()=>{let mounted=true;getAdminSession().then(v=>{if(mounted)setUser(v)}).catch(()=>{if(mounted)setUser(null)}).finally(()=>{if(mounted)setChecking(false)});return()=>{mounted=false}},[]);
- if(checking)return <div className="admin-page"><div className="admin-loading">Checking administrator session…</div></div>;
+ if(checking)return <div className="admin-page"><div className="admin-loading">Checking administrator session...</div></div>;
  if(!user)return <Navigate to="/admin/login" replace state={{from:location.pathname}}/>;
  if(user._adminDenied)return <Navigate to="/" replace/>;
  const current=items.find(i=>location.pathname===i.to || (i.to!=='/admin/profile'&&location.pathname.startsWith(`${i.to}/`)));
@@ -43,3 +43,4 @@ export default function AdminLayout(){
    </main>
  </div></div>;
 }
+
