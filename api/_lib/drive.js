@@ -73,7 +73,7 @@ async function request(path, init = {}) {
   );
 
   if (!response.ok) {
-    const text = await response.text();
+    const text = await response.text(); console.error("GOOGLE DRIVE ERROR:", response.status, text);
 
     throw new Error(
       `Google Drive error ${response.status}: ${text.slice(0, 500)}`
@@ -287,7 +287,7 @@ export async function downloadFile(fileId) {
   );
 
   if (!response.ok) {
-    const text = await response.text();
+    const text = await response.text(); console.error("GOOGLE DRIVE ERROR:", response.status, text);
 
     throw new Error(
       `Google Drive download failed: ${text.slice(0, 500)}`
@@ -320,4 +320,5 @@ export function rootId() {
 
   return id;
 }
+
 
