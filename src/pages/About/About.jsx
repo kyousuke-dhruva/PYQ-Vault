@@ -57,7 +57,8 @@ export default function About(){
         </ul>
       </div>
 
-      <blockquote>â€œPast questions, brighter futures.â€<cite>â€” BHATTADEVEXAMVAULT</cite></blockquote>
+      <blockquote>“Past questions, brighter futures.”<cite>”” BHATTADEVEXAMVAULT</cite></blockquote>
     </section>
   </div>
 }
+

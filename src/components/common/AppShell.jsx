@@ -11,12 +11,6 @@ export function AppShell({children}){
 
         <div className="site-footer-main">
           <div className="site-footer-brand">
-            <img
-              src="/BD_ICON_NEWFOOTER.png"
-              alt="Bhattadev University"
-              className="site-footer-logo"
-            />
-
             <div className="site-footer-brand-copy">
               <strong>BHATTADEVEXAMVAULT</strong>
               <span>Your academic archive for Bhattadev University students.</span>
@@ -48,3 +42,6 @@ export function AppShell({children}){
     </footer>
   </>
 }
+
+
+
