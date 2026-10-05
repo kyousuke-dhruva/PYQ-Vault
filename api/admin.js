@@ -1260,6 +1260,7 @@ export default async function handler(req, res) {
     });
 
   } catch (e) {
+    console.error('ADMIN API ERROR:', e);
     return json(res, 500, {
       error:
         e.message ||
@@ -1267,4 +1268,5 @@ export default async function handler(req, res) {
     });
   }
 }
+
 
