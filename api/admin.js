@@ -552,6 +552,15 @@ export default async function handler(req, res) {
           ]
         );
 
+      const existingFiles = await listChildren(folder);
+      const duplicate = existingFiles.find(item => item.name === filename && item.mimeType === 'application/pdf');
+
+      if (duplicate) {
+        return json(res, 409, {
+          error: 'File already exists.'
+        });
+      }
+
       const drive =
         await uploadPdf(
           await fs.readFile(
@@ -1269,6 +1278,7 @@ export default async function handler(req, res) {
     });
   }
 }
+
 
 
 

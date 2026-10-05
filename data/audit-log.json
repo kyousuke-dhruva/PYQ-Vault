@@ -1,5 +1,14 @@
 [
   {
+    "id": "f20eab09-bf66-4738-a539-94a237f2c46b",
+    "actor": "cse.dhrubajyotidas@gmail.com",
+    "action": "publish_paper",
+    "target": "",
+    "status": "success",
+    "metadata": {},
+    "created_at": "2026-10-05T19:03:12.637Z"
+  },
+  {
     "id": "c973e551-aae6-4531-b61e-f00afd186325",
     "actor": "cse.dhrubajyotidas@gmail.com",
     "action": "update_admin",

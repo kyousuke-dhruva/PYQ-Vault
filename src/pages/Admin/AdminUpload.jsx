@@ -1,4 +1,4 @@
-import {useEffect,useState} from "react";
+ï»¿import {useEffect,useState} from "react";
 import {CheckCircle2,FileUp,ShieldCheck,UploadCloud} from "lucide-react";
 import {getPublicDepartments} from "../../services/catalogService";
 import {uploadTrustedPaper} from "../../services/adminService";
@@ -315,7 +315,7 @@ export default function AdminUpload({user,onUploaded}){
             </strong>
 
             <small>
-              PDF selected · Click to replace
+              PDF selected Â· Click to replace
             </small>
           </>
         ) : (
@@ -327,7 +327,7 @@ export default function AdminUpload({user,onUploaded}){
             </strong>
 
             <small>
-              PDF only · maximum {MAX_PDF_SIZE_MB} MB
+              PDF only Â· maximum {MAX_PDF_SIZE_MB} MB
             </small>
           </>
         )}
@@ -390,6 +390,7 @@ function Field({label,children}){
     </label>
   );
 }
+
 
 
 
