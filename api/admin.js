@@ -368,7 +368,18 @@ export default async function handler(req, res) {
        * folder instead of looking only at its direct
        * children.
        */
-      if (action === 'drive-stats') {
+      if (action === 'drive-debug') {
+  const folderId = rootId();
+  const items = await listChildren(folderId);
+  return json(res, 200, {
+    oauth: 'OK',
+    rootFolder: 'OK',
+    rootFolderIdLength: folderId.length,
+    children: items.length
+  });
+}
+
+if (action === 'drive-stats') {
         const files = await getDriveTree(rootId());
 
         const actualFiles = files.filter(
@@ -1278,6 +1289,7 @@ export default async function handler(req, res) {
     });
   }
 }
+
 
 
 
