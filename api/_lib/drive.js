@@ -220,6 +220,30 @@ export async function deleteFile(fileId) {
 
   return response.ok;
 }
+const FILE_EXISTS_CACHE_TTL = 60 * 1000;
+const fileExistsCache = new Map();
+
+export async function fileExistsCached(fileId) {
+  if (!fileId) return false;
+
+  const cached = fileExistsCache.get(fileId);
+
+  if (
+    cached &&
+    Date.now() - cached.checkedAt < FILE_EXISTS_CACHE_TTL
+  ) {
+    return cached.exists;
+  }
+
+  const exists = await fileExists(fileId);
+
+  fileExistsCache.set(fileId, {
+    exists,
+    checkedAt: Date.now()
+  });
+
+  return exists;
+}
 export async function moveFile(fileId, parentId) {
   const response = await request(
     `/files/${encodeURIComponent(fileId)}?addParents=${encodeURIComponent(parentId)}&fields=id,name,parents,webViewLink`,
@@ -296,3 +320,4 @@ export function rootId() {
 
   return id;
 }
+

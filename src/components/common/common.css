@@ -60,3 +60,158 @@
     gap:8px;
   }
 }
+
+.site-footer-student{display:flex;align-items:center;gap:8px}.site-footer-logo{width:24px;height:24px;object-fit:contain;display:block}
+/* Redesigned institutional footer */
+.site-footer{
+  margin-top:80px;
+  border-top:1px solid var(--border-light);
+  background:var(--surface);
+}
+
+.site-footer-inner{
+  padding:0;
+}
+
+.site-footer-main{
+  min-height:134px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:40px;
+  padding:28px 0;
+}
+
+.site-footer-brand{
+  display:flex;
+  align-items:center;
+  gap:14px;
+  min-width:0;
+}
+
+.site-footer-logo{
+  width:58px;
+  height:58px;
+  object-fit:contain;
+  display:block;
+  flex:0 0 58px;
+}
+
+.site-footer-brand-copy{
+  display:grid;
+  gap:7px;
+  min-width:0;
+}
+
+.site-footer-brand-copy strong{
+  font-size:14px;
+  font-weight:800;
+  letter-spacing:-.02em;
+  color:var(--text-primary);
+}
+
+.site-footer-brand-copy span{
+  font-size:10px;
+  line-height:1.6;
+  color:var(--text-secondary);
+}
+
+.site-footer-message{
+  min-width:145px;
+  display:grid;
+  gap:8px;
+  justify-items:start;
+  align-content:center;
+}
+
+.site-footer-message strong{
+  font-size:12px;
+  font-weight:750;
+  color:var(--text-primary);
+}
+
+.site-footer-message div{
+  width:100%;
+  height:1px;
+  background:var(--primary);
+}
+
+.site-footer-message span{
+  font-size:10px;
+  color:var(--text-secondary);
+}
+
+.site-footer-bottom{
+  min-height:56px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+  border-top:1px solid var(--border-light);
+  font-size:9px;
+  color:var(--text-muted);
+}
+
+.site-footer-copyright{
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:8px;
+}
+
+.site-footer-dot{
+  color:var(--text-muted);
+}
+
+.site-footer-links{
+  display:flex;
+  align-items:center;
+  gap:24px;
+}
+
+.site-footer-links a{
+  color:var(--text-secondary);
+  font-size:10px;
+  font-weight:600;
+  text-decoration:none;
+  transition:color .2s ease;
+}
+
+.site-footer-links a:hover{
+  color:var(--primary);
+}
+
+@media(max-width:600px){
+  .site-footer{
+    margin-top:56px;
+  }
+
+  .site-footer-main{
+    min-height:auto;
+    flex-direction:column;
+    align-items:flex-start;
+    gap:28px;
+    padding:30px 0 26px;
+  }
+
+  .site-footer-brand{
+    width:100%;
+  }
+
+  .site-footer-message{
+    width:145px;
+    margin-left:72px;
+  }
+
+  .site-footer-bottom{
+    min-height:auto;
+    padding:18px 0;
+    flex-direction:column;
+    align-items:flex-start;
+    gap:14px;
+  }
+
+  .site-footer-links{
+    gap:18px;
+  }
+}
