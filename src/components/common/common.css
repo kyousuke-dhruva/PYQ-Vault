@@ -215,3 +215,153 @@
     gap:18px;
   }
 }
+
+
+/* =========================================
+   MOBILE FOOTER - FINAL OVERRIDE
+   ========================================= */
+
+@media (max-width: 600px) {
+
+  .site-footer {
+    width: 100%;
+    margin-top: 0;
+    overflow: hidden;
+  }
+
+  .site-footer-inner {
+    width: 100%;
+    max-width: 100%;
+    min-height: 0;
+    padding: 32px 24px 22px;
+    box-sizing: border-box;
+  }
+
+  .site-footer-main {
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+    width: 100%;
+  }
+
+  .site-footer-brand {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    width: 100%;
+  }
+
+  .site-footer-logo {
+    width: 42px;
+    height: 42px;
+    flex: 0 0 42px;
+  }
+
+  .site-footer-brand-copy {
+    min-width: 0;
+    flex: 1;
+  }
+
+  .site-footer-brand-copy strong {
+    display: block;
+    font-size: 18px;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    white-space: nowrap;
+  }
+
+  .site-footer-brand-copy span {
+    display: block;
+    margin-top: 7px;
+    max-width: 300px;
+    font-size: 13px;
+    line-height: 1.5;
+  }
+
+  .site-footer-message {
+    width: auto;
+    margin: 0;
+    padding-left: 54px;
+  }
+
+  .site-footer-message strong {
+    display: block;
+    font-size: 19px;
+    line-height: 1.25;
+  }
+
+  .site-footer-message div {
+    width: 100%;
+    max-width: 190px;
+    height: 2px;
+    margin: 11px 0;
+  }
+
+  .site-footer-message span {
+    font-size: 13px;
+    line-height: 1.5;
+  }
+
+  .site-footer-bottom {
+    width: 100%;
+    margin-top: 28px;
+    padding-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 17px;
+  }
+
+  .site-footer-copyright {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 5px 8px;
+    width: 100%;
+    font-size: 12px;
+    line-height: 1.5;
+  }
+
+  .site-footer-links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    width: 100%;
+  }
+
+  .site-footer-links a {
+    font-size: 13px;
+    line-height: 1.4;
+  }
+}
+
+
+/* Small phones */
+@media (max-width: 390px) {
+
+  .site-footer-inner {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .site-footer-brand-copy strong {
+    font-size: 16px;
+  }
+
+  .site-footer-brand-copy span {
+    font-size: 12px;
+  }
+
+  .site-footer-message {
+    padding-left: 54px;
+  }
+
+  .site-footer-message strong {
+    font-size: 18px;
+  }
+
+  .site-footer-links {
+    gap: 18px;
+  }
+}
