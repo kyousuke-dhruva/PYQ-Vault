@@ -1,4 +1,4 @@
-import {ArrowLeft,Download,ExternalLink} from "lucide-react";import {Link,useParams} from "react-router-dom";import {useEffect,useState} from "react";import PDFViewer from "../../components/pdf/PDFViewer";import {getPaperById,getPaperFileUrl} from "../../services/paperService";import "./paper-viewer.css";
+import {ArrowLeft,Download} from "lucide-react";import {Link,useParams} from "react-router-dom";import {useEffect,useState} from "react";import PDFViewer from "../../components/pdf/PDFViewer";import {getPaperById,getPaperFileUrl} from "../../services/paperService";import "./paper-viewer.css";
 
 export default function PaperViewer(){
   const{id}=useParams(),[paper,setPaper]=useState(null),[loading,setLoading]=useState(true);
@@ -28,9 +28,6 @@ export default function PaperViewer(){
         </div>
 
         <div className="viewer-actions">
-          <a className="secondary-btn" href={getPaperFileUrl(paper)} target="_blank" rel="noreferrer">
-            <ExternalLink size={14}/> Open in New Tab
-          </a>
           <a className="primary-btn" href={getPaperFileUrl(paper,{download:true})} download>
             <Download size={14}/> Download PDF
           </a>
@@ -46,3 +43,4 @@ export default function PaperViewer(){
     </div>
   </div>
 }
+
