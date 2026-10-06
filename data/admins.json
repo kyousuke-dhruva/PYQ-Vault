@@ -1,5 +1,16 @@
 [
   {
+    "id": "1638e6e7-6c65-4859-b9f5-a15831b3f99b",
+    "email": "reviewer.puja@gmail.com",
+    "name": "Puja",
+    "tier": "reviewer",
+    "password_salt": "d5ef2774ad5ac54a25313732f6301c94",
+    "password_hash": "c9e04f22f8b64b2c2266ff77b6efb4f063b2fce66e5a5d25960168b2be6b95e1ce0b0383e23e360f8af48c79b7ac8472c6c400d1f592638ebb835e3710d7ea36",
+    "is_active": true,
+    "created_at": "2026-10-06T14:28:36.108Z",
+    "last_login_at": null
+  },
+  {
     "id": "fa4a0b84-5c86-4a93-8dfb-4545d3bd317c",
     "email": "santanu.sarma101@gmail.com",
     "name": "Reviewer SS",
