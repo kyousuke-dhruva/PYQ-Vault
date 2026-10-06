@@ -1,5 +1,14 @@
 [
   {
+    "id": "0e23e31b-23cd-4d66-9a40-afffe54b8f67",
+    "actor": "hritwikchoudhury.cse@gmail.com",
+    "action": "publish_paper",
+    "target": "",
+    "status": "success",
+    "metadata": {},
+    "created_at": "2026-10-06T17:13:49.232Z"
+  },
+  {
     "id": "631475ed-f349-410a-adde-29c50ffb8af5",
     "actor": "hritwikchoudhury.cse@gmail.com",
     "action": "publish_paper",
