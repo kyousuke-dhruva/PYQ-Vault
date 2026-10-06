@@ -1,2 +1,65 @@
-:root{--primary:#0879e8;--primary-dark:#075bb5;--primary-light:#eaf5ff;--primary-soft:#f1f8ff;--text-primary:#092653;--text-secondary:#526783;--text-muted:#8292a8;--background:#f4f9fd;--surface:#fff;--surface-soft:#f8fbfe;--border:#dce8f3;--border-light:#eaf0f6;--success:#20a464;--danger:#ef4444;--shadow-soft:0 5px 22px rgba(26,91,145,.07);--shadow-hover:0 9px 28px rgba(26,91,145,.12);--radius-sm:8px;--radius-md:12px;--radius-lg:16px;--radius-xl:22px;--radius-pill:999px;--container:1440px}
-:root[data-theme="dark"]{--primary:#4da3ff;--primary-dark:#7bbcff;--primary-light:#123552;--primary-soft:#10283d;--text-primary:#edf6ff;--text-secondary:#a9bdd0;--text-muted:#7890a6;--background:#0b1420;--surface:#111d2b;--surface-soft:#0d1926;--border:#263b50;--border-light:#1b2c3e;--success:#4bd28a;--danger:#ff6b6b;--shadow-soft:0 5px 22px rgba(0,0,0,.22);--shadow-hover:0 9px 28px rgba(0,0,0,.3)}
+:root{
+  --primary:#0879e8;
+  --primary-dark:#075bb5;
+  --primary-light:#eaf5ff;
+  --primary-soft:#f1f8ff;
+
+  --text-primary:#092653;
+  --text-secondary:#526783;
+  --text-muted:#8292a8;
+
+  --background:#f4f9fd;
+  --surface:#fff;
+  --surface-soft:#f8fbfe;
+
+  --border:#dce8f3;
+  --border-light:#eaf0f6;
+
+  --success:#20a464;
+  --danger:#ef4444;
+
+  --shadow-soft:0 5px 22px rgba(26,91,145,.07);
+  --shadow-hover:0 9px 28px rgba(26,91,145,.12);
+
+  --radius-sm:8px;
+  --radius-md:12px;
+  --radius-lg:16px;
+  --radius-xl:22px;
+  --radius-pill:999px;
+
+  --container:1440px;
+
+  /* Typography */
+  --font-xs:11px;
+  --font-sm:13px;
+  --font-base:15px;
+  --font-md:16px;
+  --font-lg:20px;
+  --font-xl:26px;
+  --font-2xl:32px;
+  --font-3xl:40px;
+}
+
+:root[data-theme="dark"]{
+  --primary:#4da3ff;
+  --primary-dark:#7bbcff;
+  --primary-light:#123552;
+  --primary-soft:#10283d;
+
+  --text-primary:#edf6ff;
+  --text-secondary:#a9bdd0;
+  --text-muted:#7890a6;
+
+  --background:#0b1420;
+  --surface:#111d2b;
+  --surface-soft:#0d1926;
+
+  --border:#263b50;
+  --border-light:#1b2c3e;
+
+  --success:#4bd28a;
+  --danger:#ff6b6b;
+
+  --shadow-soft:0 5px 22px rgba(0,0,0,.22);
+  --shadow-hover:0 9px 28px rgba(0,0,0,.3);
+}
