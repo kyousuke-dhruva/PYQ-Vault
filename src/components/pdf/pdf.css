@@ -250,18 +250,16 @@
   to{background-position:-200% 0}
 }
 
-.pdf-fullscreen{
-  position:fixed;
-  inset:0;
-  z-index:9999;
+.pdf-stage:fullscreen{
+  width:100vw;
+  height:100vh;
+  min-height:0;
   border-radius:0;
-  border:0;
   background:#dfe6eb;
 }
 
-.pdf-fullscreen .pdf-stage{
-  height:calc(100vh - 52px);
-  min-height:0;
+.pdf-stage:fullscreen .pdf-custom-stage{
+  height:100vh;
 }
 
 @media(max-width:700px){

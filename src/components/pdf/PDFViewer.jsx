@@ -25,6 +25,7 @@ export default function PDFViewer({
   const canvasRef = useRef(null);
   const stageRef = useRef(null);
   const pdfRef = useRef(null);
+  const loadingTaskRef = useRef(null);
   const renderTaskRef = useRef(null);
 
   const [state, setState] = useState("loading");
@@ -34,6 +35,9 @@ export default function PDFViewer({
   const [fitWidth, setFitWidth] = useState(true);
   const [fullscreen, setFullscreen] = useState(false);
 
+  /*
+   * Load PDF
+   */
   useEffect(() => {
     let cancelled = false;
 
@@ -49,16 +53,25 @@ export default function PDFViewer({
           disableStream: false
         });
 
+        loadingTaskRef.current = loadingTask;
+
         const pdf = await loadingTask.promise;
 
-        if (cancelled) return;
+        if (cancelled) {
+          await pdf.destroy();
+          return;
+        }
 
         pdfRef.current = pdf;
         setPageCount(pdf.numPages);
         setState("ready");
       } catch (error) {
-        console.error("PDF load error:", error);
-        if (!cancelled) setState("error");
+        if (cancelled) return;
+
+        if (error?.name !== "AbortException") {
+          console.error("PDF load error:", error);
+          setState("error");
+        }
       }
     }
 
@@ -67,18 +80,54 @@ export default function PDFViewer({
     return () => {
       cancelled = true;
 
+      /*
+       * Stop rendering first.
+       */
       if (renderTaskRef.current) {
-        renderTaskRef.current.cancel();
+        try {
+          renderTaskRef.current.cancel();
+        } catch {}
+
         renderTaskRef.current = null;
       }
 
+      /*
+       * Cancel the PDF loading task.
+       */
+      if (loadingTaskRef.current) {
+        try {
+          loadingTaskRef.current.destroy();
+        } catch {}
+
+        loadingTaskRef.current = null;
+      }
+
+      /*
+       * Destroy the PDF document.
+       */
       if (pdfRef.current) {
-        pdfRef.current.destroy();
+        try {
+          pdfRef.current.destroy();
+        } catch {}
+
         pdfRef.current = null;
       }
+
+      /*
+       * Never leave browser fullscreen active
+       * when navigating away from the viewer.
+       */
+      if (document.fullscreenElement) {
+        document.exitFullscreen().catch(() => {});
+      }
+
+      setFullscreen(false);
     };
   }, [src]);
 
+  /*
+   * Render current page
+   */
   useEffect(() => {
     if (state !== "ready" || !pdfRef.current) return;
 
@@ -87,16 +136,25 @@ export default function PDFViewer({
     async function renderPage() {
       try {
         if (renderTaskRef.current) {
-          renderTaskRef.current.cancel();
+          try {
+            renderTaskRef.current.cancel();
+          } catch {}
+
           renderTaskRef.current = null;
         }
 
         const pdf = pdfRef.current;
         const pdfPage = await pdf.getPage(page);
 
-        if (cancelled) return;
+        if (cancelled) {
+          pdfPage.cleanup();
+          return;
+        }
 
-        const baseViewport = pdfPage.getViewport({ scale: 1 });
+        const baseViewport = pdfPage.getViewport({
+          scale: 1
+        });
+
         const stageWidth =
           stageRef.current?.clientWidth || window.innerWidth;
 
@@ -117,7 +175,11 @@ export default function PDFViewer({
         });
 
         const canvas = canvasRef.current;
-        if (!canvas) return;
+
+        if (!canvas || cancelled) {
+          pdfPage.cleanup();
+          return;
+        }
 
         const context = canvas.getContext("2d", {
           alpha: false
@@ -131,6 +193,7 @@ export default function PDFViewer({
         canvas.width = Math.floor(
           viewport.width * devicePixelRatio
         );
+
         canvas.height = Math.floor(
           viewport.height * devicePixelRatio
         );
@@ -147,18 +210,25 @@ export default function PDFViewer({
           0
         );
 
-        renderTaskRef.current = pdfPage.render({
+        const renderTask = pdfPage.render({
           canvasContext: context,
           viewport
         });
 
-        await renderTaskRef.current.promise;
+        renderTaskRef.current = renderTask;
+
+        await renderTask.promise;
 
         if (!cancelled) {
           renderTaskRef.current = null;
         }
+
+        pdfPage.cleanup();
       } catch (error) {
-        if (error?.name !== "RenderingCancelledException") {
+        if (
+          !cancelled &&
+          error?.name !== "RenderingCancelledException"
+        ) {
           console.error("PDF render error:", error);
         }
       }
@@ -170,27 +240,58 @@ export default function PDFViewer({
       cancelled = true;
 
       if (renderTaskRef.current) {
-        renderTaskRef.current.cancel();
+        try {
+          renderTaskRef.current.cancel();
+        } catch {}
+
         renderTaskRef.current = null;
       }
     };
   }, [state, page, scale, fitWidth]);
 
+  /*
+   * Re-render when browser/window size changes.
+   */
   useEffect(() => {
     const handleResize = () => {
       if (fitWidth) {
-        setScale(value => value);
+        setPage(current => current);
       }
     };
 
     window.addEventListener("resize", handleResize);
 
-    return () =>
+    return () => {
       window.removeEventListener("resize", handleResize);
+    };
   }, [fitWidth]);
+
+  /*
+   * Fullscreen state
+   */
+  useEffect(() => {
+    const handleFullscreen = () => {
+      setFullscreen(
+        document.fullscreenElement === stageRef.current
+      );
+    };
+
+    document.addEventListener(
+      "fullscreenchange",
+      handleFullscreen
+    );
+
+    return () => {
+      document.removeEventListener(
+        "fullscreenchange",
+        handleFullscreen
+      );
+    };
+  }, []);
 
   const zoomOut = () => {
     setFitWidth(false);
+
     setScale(value =>
       Math.max(0.5, +(value - 0.1).toFixed(1))
     );
@@ -198,6 +299,7 @@ export default function PDFViewer({
 
   const zoomIn = () => {
     setFitWidth(false);
+
     setScale(value =>
       Math.min(2.5, +(value + 0.1).toFixed(1))
     );
@@ -221,32 +323,13 @@ export default function PDFViewer({
     try {
       if (!document.fullscreenElement) {
         await stageRef.current?.requestFullscreen();
-        setFullscreen(true);
       } else {
         await document.exitFullscreen();
-        setFullscreen(false);
       }
     } catch (error) {
       console.error("Fullscreen error:", error);
     }
   };
-
-  useEffect(() => {
-    const handleFullscreen = () => {
-      setFullscreen(Boolean(document.fullscreenElement));
-    };
-
-    document.addEventListener(
-      "fullscreenchange",
-      handleFullscreen
-    );
-
-    return () =>
-      document.removeEventListener(
-        "fullscreenchange",
-        handleFullscreen
-      );
-  }, []);
 
   if (state === "loading") {
     return (
@@ -293,11 +376,7 @@ export default function PDFViewer({
   }
 
   return (
-    <div
-      className={`pdf-shell ${
-        fullscreen ? "pdf-fullscreen" : ""
-      }`}
-    >
+    <div className="pdf-shell">
       <div className="pdf-toolbar">
         <div className="pdf-toolbar-left">
           <FileText size={15} />
