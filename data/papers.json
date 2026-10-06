@@ -1,5 +1,24 @@
 [
   {
+    "id": "dfa89ad1-1045-4eac-be49-fde8a4791555",
+    "title": "",
+    "subject": "HIS1104C",
+    "course": "BA",
+    "level": "UG",
+    "semester": 1,
+    "year": 2023,
+    "paper_type": "MAJOR",
+    "paperType": "MAJOR",
+    "department_code": "HIS",
+    "department_name": "History",
+    "department": "History",
+    "status": "approved",
+    "filename": "HIS(MAJOR)HIS1104C1Sem2023.pdf",
+    "drive_file_id": "1wvINk5yOZZ2QneeM86L04lzrs-lWrW_E",
+    "drive_url": "https://drive.google.com/file/d/1wvINk5yOZZ2QneeM86L04lzrs-lWrW_E/view?usp=drivesdk",
+    "created_at": "2026-10-06T17:01:39.190Z"
+  },
+  {
     "id": "75695c21-36aa-4eb7-8d66-6242dac0c4d0",
     "title": "",
     "subject": "EDN1104C",
