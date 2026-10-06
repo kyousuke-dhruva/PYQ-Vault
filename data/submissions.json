@@ -1,7 +1,7 @@
 [
   {
     "id": "32f8ba81-5f66-4712-8f8d-d662997e1325",
-    "status": "pending",
+    "status": "rejected",
     "submitterName": "Ronda",
     "submitter_email": "you@gmail.com",
     "department_id": "computer-science-engineering",
@@ -22,7 +22,10 @@
     "drive_url": "https://drive.google.com/file/d/1RZVVKjPpnC1oOXtTvf9lwhnqr9HAl8y6/view?usp=drivesdk",
     "pending_folder_id": "1DaXhPOem0KnPylHxz1PB4Yu_w38KEiEc",
     "created_at": "2026-10-06T17:55:09.941Z",
-    "updated_at": "2026-10-06T17:55:09.941Z"
+    "updated_at": "2026-10-06T17:57:14.926Z",
+    "rejection_reason": "FUCK OFF DALLE TMKC BSDK",
+    "reviewed_at": "2026-10-06T17:57:14.926Z",
+    "rejected_folder_id": "15uHhd3Q99gpM3bk1vsmVnCV-cmIXfQs1"
   },
   {
     "id": "c9310ab0-905e-4400-b7e5-6d068f3bee95",
