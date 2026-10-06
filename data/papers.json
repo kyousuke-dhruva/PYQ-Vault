@@ -1,5 +1,24 @@
 [
   {
+    "id": "01b535cf-c808-42ca-89e5-2e7f5afedba8",
+    "title": "",
+    "subject": "ECO1104C",
+    "course": "BA",
+    "level": "UG",
+    "semester": 1,
+    "year": 2024,
+    "paper_type": "MAJOR",
+    "paperType": "MAJOR",
+    "department_code": "ECO",
+    "department_name": "Economics",
+    "department": "Economics",
+    "status": "approved",
+    "filename": "ECO(MAJOR)ECO1104C1Sem2024.pdf",
+    "drive_file_id": "1gM1u5pHrGO4ejNgFGgQh212fKzAFyd7X",
+    "drive_url": "https://drive.google.com/file/d/1gM1u5pHrGO4ejNgFGgQh212fKzAFyd7X/view?usp=drivesdk",
+    "created_at": "2026-10-06T17:05:29.648Z"
+  },
+  {
     "id": "3bcf78e2-c3c8-4969-a1f9-82a94efaf52c",
     "title": "",
     "subject": "MAT1104C",
