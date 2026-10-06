@@ -1,4 +1,4 @@
-ï»¿import {useEffect,useState} from "react";
+import {useEffect,useState} from "react";
 import {CheckCircle2,FileUp,ShieldCheck,UploadCloud} from "lucide-react";
 import {getPublicDepartments} from "../../services/catalogService";
 import {uploadTrustedPaper} from "../../services/adminService";
@@ -252,12 +252,7 @@ export default function AdminUpload({user,onUploaded}){
         <Field label="Year">
           <input
             required
-            type="number"
-            min="2000"
-            max="2100"
-            value={state.year}
-            onChange={e=>update("year",e.target.value)}
-            placeholder="2025"
+            type="text" inputMode="numeric" pattern="[0-9]{4}" maxLength={4} value={state.year} onChange={e=>update("year",e.target.value.replace(/\D/g,"").slice(0,4))} placeholder="2025"
           />
         </Field>
 
@@ -315,7 +310,7 @@ export default function AdminUpload({user,onUploaded}){
             </strong>
 
             <small>
-              PDF selected Â· Click to replace
+              PDF selected · Click to replace
             </small>
           </>
         ) : (
@@ -327,7 +322,7 @@ export default function AdminUpload({user,onUploaded}){
             </strong>
 
             <small>
-              PDF only Â· maximum {MAX_PDF_SIZE_MB} MB
+              PDF only · maximum {MAX_PDF_SIZE_MB} MB
             </small>
           </>
         )}
@@ -390,6 +385,8 @@ function Field({label,children}){
     </label>
   );
 }
+
+
 
 
 

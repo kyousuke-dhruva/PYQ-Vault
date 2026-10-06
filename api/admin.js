@@ -1,4 +1,4 @@
-ï»¿import formidable from 'formidable';
+import formidable from 'formidable';
 import fs from 'node:fs/promises';
 import crypto from 'node:crypto';
 
@@ -142,10 +142,10 @@ async function audit(
  *
  * PYQ Vault
  * +-- CSE
- * Â¦   +-- Semester 4
- * Â¦       +-- 2025
- * Â¦           +-- MAJOR
- * Â¦               +-- paper.pdf
+ * ¦   +-- Semester 4
+ * ¦       +-- 2025
+ * ¦           +-- MAJOR
+ * ¦               +-- paper.pdf
  *
  * Every folder and file is returned so Drive Stats
  * can count the complete Drive tree instead of only
@@ -536,7 +536,7 @@ export default async function handler(req, res) {
           department: dept,
           subject: value('subject'),
           semester: value('semester'),
-          year: value('year'),
+          year: year,
           paperType: value('paperType')
         });
 
@@ -1278,6 +1278,7 @@ export default async function handler(req, res) {
     });
   }
 }
+
 
 
 

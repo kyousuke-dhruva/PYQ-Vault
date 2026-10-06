@@ -77,6 +77,14 @@ export default async function handler(req,res){
 
     }
 
+    const year=value('year');
+
+    if(!/^\d{4}$/.test(year)){
+      return json(res,400,{
+        error:'Year must be exactly 4 digits, e.g. 2023.'
+      });
+    }
+
     const deps=await getDepartments();
 
     const dept=deps.find(
@@ -134,7 +142,7 @@ export default async function handler(req,res){
       subject:value('subject'),
       course:value('course'),
       semester:Number(value('semester')),
-      year:Number(value('year')),
+      year:Number(year),
 
       paper_type:value('paperType'),
       paperType:value('paperType'),
@@ -180,5 +188,6 @@ export default async function handler(req,res){
 
   }
 }
+
 
 
