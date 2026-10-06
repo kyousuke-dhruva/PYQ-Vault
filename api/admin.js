@@ -331,7 +331,14 @@ export default async function handler(req, res) {
        * Departments
        */
         if (action === 'departments') {
-          const deps =
+          const year = value('year');
+
+      if (!/^\d{4}$/.test(year)) {
+        return json(res, 400, {
+          error: 'Year must be exactly 4 digits, e.g. 2023.'
+        });
+      }
+      const deps =
             await getDepartments();
 
           const counts =
@@ -515,6 +522,13 @@ export default async function handler(req, res) {
         });
       }
 
+      const year = value('year');
+
+      if (!/^\d{4}$/.test(year)) {
+        return json(res, 400, {
+          error: 'Year must be exactly 4 digits, e.g. 2023.'
+        });
+      }
       const deps =
         await getDepartments();
 
@@ -591,7 +605,7 @@ export default async function handler(req, res) {
           Number(value('semester')),
 
         year:
-          Number(value('year')),
+          Number(year),
 
         paper_type:
           value('paperType'),
@@ -1278,6 +1292,8 @@ export default async function handler(req, res) {
     });
   }
 }
+
+
 
 
 
