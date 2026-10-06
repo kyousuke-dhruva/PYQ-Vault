@@ -1,5 +1,24 @@
 [
   {
+    "id": "d2cbf890-aa13-4e2f-873e-3b79880f5e34",
+    "title": "",
+    "subject": "SKT1104C",
+    "course": "BA",
+    "level": "UG",
+    "semester": 1,
+    "year": 2025,
+    "paper_type": "MAJOR",
+    "paperType": "MAJOR",
+    "department_code": "SKT",
+    "department_name": "Sanskrit",
+    "department": "Sanskrit",
+    "status": "approved",
+    "filename": "SKT(MAJOR)SKT1104C1Sem2025.pdf",
+    "drive_file_id": "1DLryvI79MDBpJMBghQfMY1ErwiAgRS9Y",
+    "drive_url": "https://drive.google.com/file/d/1DLryvI79MDBpJMBghQfMY1ErwiAgRS9Y/view?usp=drivesdk",
+    "created_at": "2026-10-06T17:18:53.225Z"
+  },
+  {
     "id": "db9ee29f-3cf5-4453-ab6a-f7e7483518b8",
     "title": "",
     "subject": "POL1104C",
