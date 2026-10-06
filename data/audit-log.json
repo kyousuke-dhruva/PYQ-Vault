@@ -1,5 +1,14 @@
 [
   {
+    "id": "b17554f0-3030-4bf0-a2d5-30a1d6bbf254",
+    "actor": "cse.dhrubajyotidas@gmail.com",
+    "action": "create_admin",
+    "target": "reviewer.puja@gmail.com",
+    "status": "success",
+    "metadata": {},
+    "created_at": "2026-10-06T14:28:37.185Z"
+  },
+  {
     "id": "7c2a77f5-e2e2-4389-a834-b9db9c3fa80d",
     "actor": "cse.dhrubajyotidas@gmail.com",
     "action": "update_admin",
