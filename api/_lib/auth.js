@@ -66,7 +66,7 @@ const rank = { reviewer: 0, admin: 1, super_admin: 2 };
 export function hasTier(tier, required) { return (rank[tier] ?? -1) >= (rank[required] ?? 99); }
 export function hasPermission(tier, permission) {
   const permissions = {
-    reviewer: ['read_papers', 'review_submissions'],
+    reviewer: ['read_papers', 'review_submissions', 'publish_papers'],
     admin: ['read_papers', 'review_submissions', 'publish_papers', 'manage_papers', 'view_drive_stats', 'view_audit_log'],
     super_admin: ['read_papers', 'review_submissions', 'publish_papers', 'manage_papers', 'manage_departments', 'manage_admins', 'manage_settings', 'view_drive_stats', 'view_audit_log'],
   };

@@ -5,7 +5,7 @@ export const TIER_DESCRIPTIONS={reviewer:'Review contributor submissions and man
 export const TIER_RANK={reviewer:0,admin:1,super_admin:2};
 export function tierLabel(tier){return TIER_LABELS[tier]||tier||'Unknown'}
 export function hasTierAtLeast(tier,required){return (TIER_RANK[tier]??-1)>=(TIER_RANK[required]??99)}
-export function hasPermission(tier,permission){const p={reviewer:['read_papers','review_submissions'],admin:['read_papers','review_submissions','publish_papers','manage_papers','view_drive_stats','view_audit_log'],super_admin:['read_papers','review_submissions','publish_papers','manage_papers','manage_departments','manage_admins','manage_settings','view_drive_stats','view_audit_log']};return(p[tier]||[]).includes(permission)}
+export function hasPermission(tier,permission){const p={reviewer:['read_papers','review_submissions','publish_papers'],admin:['read_papers','review_submissions','publish_papers','manage_papers','view_drive_stats','view_audit_log'],super_admin:['read_papers','review_submissions','publish_papers','manage_papers','manage_departments','manage_admins','manage_settings','view_drive_stats','view_audit_log']};return(p[tier]||[]).includes(permission)}
 export async function getCurrentUserProfile(){const {user}=await apiGet('auth');return user||null}
 export async function signIn(email,password){const {user}=await apiPost('auth',{email,password});return user}
 export async function signOut(){await fetch('/api/auth',{method:'DELETE',credentials:'include'})}

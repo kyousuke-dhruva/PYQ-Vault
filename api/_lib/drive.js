@@ -303,7 +303,7 @@ export async function listChildren(parentId) {
   );
 
   const response = await request(
-    `/files?q=${q}&pageSize=100&fields=files(id,name,mimeType)&spaces=drive`
+    `/files?q=${q}&pageSize=100&fields=files(id,name,mimeType,size,createdTime,webViewLink,parents)&spaces=drive`
   );
 
   const data = await response.json();
@@ -320,6 +320,7 @@ export function rootId() {
 
   return id;
 }
+
 
 
 
