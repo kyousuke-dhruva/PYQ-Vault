@@ -1,5 +1,24 @@
 [
   {
+    "id": "02d70529-66b6-45c2-98c9-4a1f69745a78",
+    "title": "",
+    "subject": "STA1104M",
+    "course": "BSc",
+    "level": "UG",
+    "semester": 1,
+    "year": 2025,
+    "paper_type": "MINOR",
+    "paperType": "MINOR",
+    "department_code": "STA",
+    "department_name": "Statistics",
+    "department": "Statistics",
+    "status": "approved",
+    "filename": "STA(MINOR)STA1104M1Sem2025.pdf",
+    "drive_file_id": "1o2AnX_UM19VPzG2HnyP-CHNMlWU9zi2T",
+    "drive_url": "https://drive.google.com/file/d/1o2AnX_UM19VPzG2HnyP-CHNMlWU9zi2T/view?usp=drivesdk",
+    "created_at": "2026-10-06T17:31:58.121Z"
+  },
+  {
     "id": "d425290f-380c-4887-b2eb-3a4d6facac4d",
     "title": "",
     "subject": "PHY1104M",
