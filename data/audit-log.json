@@ -1,5 +1,14 @@
 [
   {
+    "id": "ad8b9079-7485-4a5d-b823-12cf0c408080",
+    "actor": "hritwikchoudhury.cse@gmail.com",
+    "action": "reject_submission",
+    "target": "CSE4401",
+    "status": "success",
+    "metadata": {},
+    "created_at": "2026-10-06T17:57:15.918Z"
+  },
+  {
     "id": "702830bf-2a53-453f-b375-eb8210e10ed2",
     "actor": "hritwikchoudhury.cse@gmail.com",
     "action": "publish_paper",
