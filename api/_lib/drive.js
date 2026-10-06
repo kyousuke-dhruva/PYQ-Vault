@@ -142,8 +142,6 @@ export async function ensurePath(rootId, parts) {
 }
 
 export async function uploadPdf(bytes, filename, parentId) {
-  const token = await accessToken();
-
   const metadata = {
     name: filename,
     mimeType: "application/pdf",
@@ -162,19 +160,24 @@ export async function uploadPdf(bytes, filename, parentId) {
     `--${boundary}\r\n` +
     "Content-Type: application/pdf\r\n\r\n";
 
-  const closing = `\r\n--${boundary}--\r\n`;
+  const closing =
+    `\r\n--${boundary}--\r\n`;
 
   const encoder = new TextEncoder();
 
+  const first =
+    encoder.encode(metadataPart + filePart);
+
+  const last =
+    encoder.encode(closing);
+
   const body = new Uint8Array(
-    encoder.encode(metadataPart + filePart).length +
+    first.length +
     bytes.length +
-    encoder.encode(closing).length
+    last.length
   );
 
   let offset = 0;
-
-  const first = encoder.encode(metadataPart + filePart);
 
   body.set(first, offset);
   offset += first.length;
@@ -182,26 +185,50 @@ export async function uploadPdf(bytes, filename, parentId) {
   body.set(bytes, offset);
   offset += bytes.length;
 
-  body.set(encoder.encode(closing), offset);
+  body.set(last, offset);
 
-  const response = await fetch(
-    "https://www.googleapis.com/upload/drive/v3/files?uploadType=multipart&fields=id,name,size,webViewLink,parents",
-    {
-      method: "POST",
-      headers: {
-        Authorization: `Bearer ${token}`,
-        "Content-Type": `multipart/related; boundary=${boundary}`,
-        "Content-Length": String(body.length)
-      },
-      body
-    }
-  );
+  async function sendUpload() {
+    const token = await accessToken();
+
+    return fetch(
+      "https://www.googleapis.com/upload/drive/v3/files?uploadType=multipart&fields=id,name,size,webViewLink,parents",
+      {
+        method: "POST",
+        headers: {
+          Authorization: `Bearer ${token}`,
+          "Content-Type":
+            `multipart/related; boundary=${boundary}`
+        },
+        body
+      }
+    );
+  }
+
+  let response = await sendUpload();
+
+  /*
+   * If Google rejects the cached access token,
+   * clear it and obtain a fresh one once.
+   */
+  if (response.status === 401) {
+    cachedAccessToken = null;
+    cachedAccessTokenExpiresAt = 0;
+
+    response = await sendUpload();
+  }
 
   const data = await response.json();
 
   if (!response.ok) {
+    console.error(
+      "GOOGLE DRIVE UPLOAD ERROR:",
+      response.status,
+      data
+    );
+
     throw new Error(
-      data.error?.message || "Google Drive upload failed."
+      data.error?.message ||
+      `Google Drive upload failed (${response.status}).`
     );
   }
 
