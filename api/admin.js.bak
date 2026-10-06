@@ -1,4 +1,4 @@
-ï»¿import formidable from 'formidable';
+import formidable from 'formidable';
 import fs from 'node:fs/promises';
 import crypto from 'node:crypto';
 
@@ -142,10 +142,10 @@ async function audit(
  *
  * PYQ Vault
  * +-- CSE
- * Â¦   +-- Semester 4
- * Â¦       +-- 2025
- * Â¦           +-- MAJOR
- * Â¦               +-- paper.pdf
+ * ¦   +-- Semester 4
+ * ¦       +-- 2025
+ * ¦           +-- MAJOR
+ * ¦               +-- paper.pdf
  *
  * Every folder and file is returned so Drive Stats
  * can count the complete Drive tree instead of only
@@ -331,7 +331,14 @@ export default async function handler(req, res) {
        * Departments
        */
         if (action === 'departments') {
-          const deps =
+          const year = value('year');
+
+      if (!/^\d{4}$/.test(year)) {
+        return json(res, 400, {
+          error: 'Year must be exactly 4 digits, e.g. 2023.'
+        });
+      }
+      const deps =
             await getDepartments();
 
           const counts =
@@ -515,6 +522,13 @@ export default async function handler(req, res) {
         });
       }
 
+      const year = value('year');
+
+      if (!/^\d{4}$/.test(year)) {
+        return json(res, 400, {
+          error: 'Year must be exactly 4 digits, e.g. 2023.'
+        });
+      }
       const deps =
         await getDepartments();
 
@@ -536,7 +550,7 @@ export default async function handler(req, res) {
           department: dept,
           subject: value('subject'),
           semester: value('semester'),
-          year: value('year'),
+          year: year,
           paperType: value('paperType')
         });
 
@@ -591,7 +605,7 @@ export default async function handler(req, res) {
           Number(value('semester')),
 
         year:
-          Number(value('year')),
+          Number(year),
 
         paper_type:
           value('paperType'),
@@ -1278,6 +1292,9 @@ export default async function handler(req, res) {
     });
   }
 }
+
+
+
 
 
 

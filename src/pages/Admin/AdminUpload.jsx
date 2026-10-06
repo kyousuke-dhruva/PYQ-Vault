@@ -160,26 +160,23 @@ export default function AdminUpload({user,onUploaded}){
       <div className="form-grid">
 
         <Field label="Department">
-          <select
-            required
-            value={state.department}
-            onChange={e=>update("department",e.target.value)}
-          >
-            <option value="">
-              Select department
-            </option>
+  <select
+    required
+    value={state.department}
+    onChange={e => update("department", e.target.value)}
+  >
+    <option value="">Select department</option>
 
-            {departments.map(d=>(
-              <option
-                key={d.id}
-                value={d.name}
-              >
-                {d.name}
-              </option>
-            ))}
-          </select>
-        </Field>
+    {/* Special upload category */}
+    <option value="VAC">VAC</option>
 
+    {departments.map(d => (
+      <option key={d.id} value={d.name}>
+        {d.name}
+      </option>
+    ))}
+  </select>
+</Field>
         <Field label="Level">
           <select
             required

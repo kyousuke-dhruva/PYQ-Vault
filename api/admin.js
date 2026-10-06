@@ -142,10 +142,10 @@ async function audit(
  *
  * PYQ Vault
  * +-- CSE
- * �   +-- Semester 4
- * �       +-- 2025
- * �           +-- MAJOR
- * �               +-- paper.pdf
+ *     +-- Semester 4
+ *         +-- 2025
+ *             +-- MAJOR
+ *                 +-- paper.pdf
  *
  * Every folder and file is returned so Drive Stats
  * can count the complete Drive tree instead of only
@@ -485,185 +485,225 @@ export default async function handler(req, res) {
      * Trusted admin upload
      */
     if (
-      req.method === 'POST' &&
-      action === 'upload'
-    ) {
-      const user = requirePermission(
-        req,
-        res,
-        'publish_papers'
-      );
+  req.method === 'POST' &&
+  action === 'upload'
+) {
+  const user = requirePermission(req, res, 'publish_papers');
 
-      if (!user) return;
+  if (!user) return;
 
-      const {
-        fields,
-        files
-      } = await parse(req);
+  const { fields, files } = await parse(req);
 
-      const file = one(files.file);
+  const file = one(files.file);
 
-      if (!file) {
-        return json(res, 400, {
-          error: 'Please select a PDF file.'
-        });
-      }
+  if (!file) {
+    return json(res, 400, {
+      error: 'Please select a PDF file.'
+    });
+  }
 
-      const value = key =>
-        String(
-          one(fields[key]) ?? ''
-        ).trim();
+  const value = key =>
+    String(one(fields[key]) ?? '').trim();
 
-      const level = value('level');
+  const level = value('level');
 
-      if (level !== 'UG' && level !== 'PG') {
-        return json(res, 400, {
-          error: 'Level must be UG or PG.'
-        });
-      }
+  if (level !== 'UG' && level !== 'PG') {
+    return json(res, 400, {
+      error: 'Invalid level.'
+    });
+  }
 
-      const year = value('year');
+  const year = value('year');
 
-      if (!/^\d{4}$/.test(year)) {
-        return json(res, 400, {
-          error: 'Year must be exactly 4 digits, e.g. 2023.'
-        });
-      }
-      const deps =
-        await getDepartments();
+  if (!/^\d{4}$/.test(year)) {
+    return json(res, 400, {
+      error: 'Year must be exactly 4 digits, e.g. 2023.'
+    });
+  }
 
-      const dept =
-        deps.find(
-          d =>
-            d.name ===
-            value('department')
-        );
+  /*
+   * VAC is a separate upload category.
+   * It is intentionally NOT added to the normal
+   * university department list.
+   */
+  const departmentValue = value('department');
 
-      if (!dept) {
-        return json(res, 400, {
-          error: 'Invalid department.'
-        });
-      }
+  const isVac = departmentValue === 'VAC';
 
-      const filename =
-        buildFilename({
-          department: dept,
-          subject: value('subject'),
-          semester: value('semester'),
-          year: year,
-          paperType: value('paperType')
-        });
+  let dept;
 
-      const folder =
-        await ensurePath(
-          rootId(),
-          [
-            value('level'),
-            dept.name,
-            `Semester ${value('semester')}`,
-            value('year'),
-            value('paperType')
-          ]
-        );
+  if (isVac) {
+    dept = {
+      id: 'vac',
+      code: 'VAC',
+      name: 'VAC'
+    };
+  } else {
+    const deps = await getDepartments();
 
-      const existingFiles = await listChildren(folder);
-      const duplicate = existingFiles.find(item => item.name === filename && item.mimeType === 'application/pdf');
+    dept = deps.find(
+      d => d.name === departmentValue
+    );
 
-      if (duplicate) {
-        return json(res, 409, {
-          error: 'File already exists.'
-        });
-      }
-
-      const drive =
-        await uploadPdf(
-          await fs.readFile(
-            file.filepath
-          ),
-          filename,
-          folder
-        );
-
-      const papers =
-        await getPapers();
-
-      const item = {
-        id: crypto.randomUUID(),
-
-        title: value('title'),
-
-        subject:
-          value('subject'),
-
-        course:
-          value('course'),
-
-        level:
-          value('level'),
-
-        semester:
-          Number(value('semester')),
-
-        year:
-          Number(year),
-
-        paper_type:
-          value('paperType'),
-
-        paperType:
-          value('paperType'),
-
-        department_code:
-          dept.code,
-
-        department_name:
-          dept.name,
-
-        department:
-          dept.name,
-
-        status: 'approved',
-
-        filename,
-
-        drive_file_id:
-          drive.id,
-
-        drive_url:
-          drive.webViewLink ||
-          viewUrl(drive.id),
-
-        created_by:
-          user.id,
-
-        created_at:
-          new Date().toISOString()
-      };
-
-      papers.unshift(item);
-
-      await writeJson(
-        'data/papers.json',
-        papers,
-        `Publish paper ${item.id}`
-      );
-
-      await audit(
-        user,
-        'publish_paper',
-        item.title
-      );
-
-      return json(res, 201, {
-        message:
-          'Paper uploaded and published successfully.',
-
-        driveUrl:
-          item.drive_url,
-
-        paper: item
+    if (!dept) {
+      return json(res, 400, {
+        error: 'Invalid department.'
       });
     }
+  }
+
+  const filename = buildFilename({
+    department: dept,
+    subject: value('subject'),
+    semester: value('semester'),
+    year,
+    paperType: value('paperType'),
+    course: value('course'),
+    level
+  });
+
+  /*
+   * Normal department structure:
+   *
+   * PYQ Vault/
+   * └── UG/
+   *     └── Physics/
+   *         └── Semester 1/
+   *             └── 2024/
+   *                 └── MAJOR/
+   *
+   * VAC structure:
+   *
+   * PYQ Vault/
+   * └── VAC/
+   *     └── UG/
+   *         └── BSc/
+   *             └── VAC1101/
+   *                 └── Semester 1/
+   *                     └── 2024/
+   *                         └── VAC/
+   */
+
+  const drivePath = isVac
+    ? [
+        'VAC',
+        level,
+        value('course'),
+        value('subject'),
+        `Semester ${value('semester')}`,
+        year,
+        value('paperType')
+      ]
+    : [
+        level,
+        dept.name,
+        `Semester ${value('semester')}`,
+        year,
+        value('paperType')
+      ];
+
+  const folder = await ensurePath(
+    rootId(),
+    drivePath
+  );
+
+  const existingFiles = await listChildren(folder);
+
+  const duplicate = existingFiles.find(
+    existing =>
+      existing.name === filename &&
+      existing.mimeType === 'application/pdf'
+  );
+
+  if (duplicate) {
+    return json(res, 409, {
+      error: 'A paper with the same filename already exists.'
+    });
+  }
+
+  const drive = await uploadPdf(
+    file.buffer,
+    filename,
+    folder
+  );
+
+  const item = {
+    id: crypto.randomUUID(),
+
+    title: value('title'),
+
+    subject: value('subject'),
+
+    course: value('course'),
+
+    level,
+
+    semester: Number(value('semester')),
+
+    year: Number(year),
+
+    paper_type: value('paperType'),
+
+    paperType: value('paperType'),
+
+    department_code: dept.code,
+
+    department_name: dept.name,
+
+    department: dept.name,
+
+    status: 'approved',
+
+    filename,
+
+    drive_file_id: drive.id,
+
+    drive_url:
+      drive.webViewLink ||
+      viewUrl(drive.id),
+
+    created_by: user.id,
+
+    created_at: new Date().toISOString()
+  };
+
+  const papers = await readJson(
+    PAPERS_FILE,
+    []
+  );
+
+  papers.push(item);
+
+  await writeJson(
+    PAPERS_FILE,
+    papers
+  );
+
+  await appendAuditLog({
+    action: 'upload_paper',
+    actor: user.id,
+    actor_email: user.email,
+    details: {
+      paper_id: item.id,
+      filename,
+      department: dept.name,
+      department_code: dept.code,
+      is_vac: isVac,
+      drive_file_id: drive.id
+    }
+  });
+
+  return json(res, 200, {
+    message:
+      'Paper uploaded and published successfully.',
+
+    paper: item,
+
+    driveUrl:
+      drive.webViewLink ||
+      viewUrl(drive.id)
+  });
+}
 
     /*
      * Review submission
