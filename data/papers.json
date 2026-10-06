@@ -1,5 +1,24 @@
 [
   {
+    "id": "d5b0631c-bbb7-482b-947e-dfc8d65cb234",
+    "title": "",
+    "subject": "SKT1103SE",
+    "course": "BA",
+    "level": "UG",
+    "semester": 1,
+    "year": 2025,
+    "paper_type": "SEC",
+    "paperType": "SEC",
+    "department_code": "SKT",
+    "department_name": "Sanskrit",
+    "department": "Sanskrit",
+    "status": "approved",
+    "filename": "SKT(SEC)SKT1103SE1Sem2025.pdf",
+    "drive_file_id": "1URW_n2bn8CwEfRxKZ5cQisvfbYYxJ6x1",
+    "drive_url": "https://drive.google.com/file/d/1URW_n2bn8CwEfRxKZ5cQisvfbYYxJ6x1/view?usp=drivesdk",
+    "created_at": "2026-10-06T18:00:07.645Z"
+  },
+  {
     "id": "bec03862-6b7b-4a02-be1a-fdb89ba574d1",
     "title": "",
     "subject": "POL1103SE",
