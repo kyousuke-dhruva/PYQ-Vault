@@ -328,75 +328,26 @@ export default async function handler(req, res) {
       }
 
       /*
+ /*
  * Departments
  *
- * Paper counts are calculated from the published
- * paper catalogue instead of scanning Google Drive.
- * This keeps the department statistics consistent
- * with the public vault.
+ * Count the actual PDF files stored in Google Drive.
+ * This keeps Department Management synchronized with
+ * the physical paper archive.
  */
 if (action === 'departments') {
-  const [deps, papers] = await Promise.all([
-    getDepartments(),
-    getPapers()
-  ]);
+  const deps = await getDepartments();
 
-  const counts = {};
-
-  papers
-    .filter(
-      paper =>
-        (paper.status || 'approved') === 'approved'
-    )
-    .forEach(paper => {
-      const code =
-        String(
-          paper.department_code || ''
-        )
-          .trim()
-          .toUpperCase();
-
-      const name =
-        String(
-          paper.department ||
-          paper.department_name ||
-          ''
-        )
-          .trim()
-          .toLowerCase();
-
-      if (code) {
-        counts[code] =
-          (counts[code] || 0) + 1;
-      }
-
-      if (name) {
-        counts[`name:${name}`] =
-          (counts[`name:${name}`] || 0) + 1;
-      }
-    });
+  const counts = await getDriveDepartmentCounts(
+    deps.map(d => d.name)
+  );
 
   return json(res, 200, {
-    departments: deps.map(department => {
-      const code =
-        String(department.code || '')
-          .trim()
-          .toUpperCase();
-
-      const name =
-        String(department.name || '')
-          .trim()
-          .toLowerCase();
-
-      return {
-        ...department,
-
-        paper_count:
-          counts[code] ||
-          counts[`name:${name}`] ||
-          0
-      };
-    })
+    departments: deps.map(department => ({
+      ...department,
+      paper_count:
+        counts[department.name] || 0
+    }))
   });
 }
 
