@@ -1,5 +1,24 @@
 [
   {
+    "id": "bec03862-6b7b-4a02-be1a-fdb89ba574d1",
+    "title": "",
+    "subject": "POL1103SE",
+    "course": "BA",
+    "level": "UG",
+    "semester": 1,
+    "year": 2025,
+    "paper_type": "SEC",
+    "paperType": "SEC",
+    "department_code": "POL",
+    "department_name": "Political Science",
+    "department": "Political Science",
+    "status": "approved",
+    "filename": "POL(SEC)POL1103SE1Sem2025.pdf",
+    "drive_file_id": "1U_cd62h7Obb-5DjqXlnfupHxFLN6kzLy",
+    "drive_url": "https://drive.google.com/file/d/1U_cd62h7Obb-5DjqXlnfupHxFLN6kzLy/view?usp=drivesdk",
+    "created_at": "2026-10-06T17:59:06.811Z"
+  },
+  {
     "id": "eda99fa4-15cc-480d-a3de-8b118f089de9",
     "title": "",
     "subject": "POL1103SE",
