@@ -69,8 +69,8 @@ export function filterPapers(source, filters) {
 
     if (
       filters.department &&
-      p.department !== filters.department &&
-      p.department_code !== filters.department
+      normalize(p.department) !== normalize(filters.department) &&
+      normalize(p.department_code) !== normalize(filters.department)
     ) {
       return false;
     }
