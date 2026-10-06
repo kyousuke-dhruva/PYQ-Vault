@@ -1,5 +1,14 @@
 [
   {
+    "id": "fa86f4ed-f154-4974-85a1-71f9411c56a7",
+    "actor": "cse.dhrubajyotidas@gmail.com",
+    "action": "create_admin",
+    "target": "santanu.sarma101@gmail.com",
+    "status": "success",
+    "metadata": {},
+    "created_at": "2026-10-06T14:10:13.597Z"
+  },
+  {
     "id": "f20eab09-bf66-4738-a539-94a237f2c46b",
     "actor": "cse.dhrubajyotidas@gmail.com",
     "action": "publish_paper",
