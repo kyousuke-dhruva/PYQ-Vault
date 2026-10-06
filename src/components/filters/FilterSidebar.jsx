@@ -78,6 +78,8 @@ export default function FilterSidebar({
   }, [papers, departments, filters.course, filters.level]);
 
   useEffect(() => {
+    if (!departments.length) return;
+
     if (
       filters.department &&
       !filteredDepartments.some(
@@ -90,11 +92,11 @@ export default function FilterSidebar({
       }));
     }
   }, [
+    departments,
     filteredDepartments,
     filters.department,
     setFilters
   ]);
-
   const update = (key, value) => {
     setFilters(current => ({
       ...current,
@@ -227,3 +229,4 @@ function Filter({
     </label>
   );
 }
+
