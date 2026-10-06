@@ -76,27 +76,6 @@ export default function FilterSidebar({
       matchingDepartments.has(d.name)
     );
   }, [papers, departments, filters.course, filters.level]);
-
-  useEffect(() => {
-    if (!departments.length) return;
-
-    if (
-      filters.department &&
-      !filteredDepartments.some(
-        d => d.name === filters.department
-      )
-    ) {
-      setFilters(current => ({
-        ...current,
-        department: ""
-      }));
-    }
-  }, [
-    departments,
-    filteredDepartments,
-    filters.department,
-    setFilters
-  ]);
   const update = (key, value) => {
     setFilters(current => ({
       ...current,
@@ -229,4 +208,5 @@ function Filter({
     </label>
   );
 }
+
 
