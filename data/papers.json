@@ -1,5 +1,24 @@
 [
   {
+    "id": "b1479616-e793-4353-9f6e-d0b8c3232ab1",
+    "title": "",
+    "subject": "STA1104M",
+    "course": "BSc",
+    "level": "UG",
+    "semester": 1,
+    "year": 2025,
+    "paper_type": "MINOR_MID_SEM",
+    "paperType": "MINOR_MID_SEM",
+    "department_code": "STA",
+    "department_name": "Statistics",
+    "department": "Statistics",
+    "status": "approved",
+    "filename": "STA(MINOR-MID-SEM)STA1104M1Sem2025.pdf",
+    "drive_file_id": "15pSzLIH1xJwlqdaSo0XcKQoVh82Qe18O",
+    "drive_url": "https://drive.google.com/file/d/15pSzLIH1xJwlqdaSo0XcKQoVh82Qe18O/view?usp=drivesdk",
+    "created_at": "2026-10-06T17:32:41.169Z"
+  },
+  {
     "id": "02d70529-66b6-45c2-98c9-4a1f69745a78",
     "title": "",
     "subject": "STA1104M",
