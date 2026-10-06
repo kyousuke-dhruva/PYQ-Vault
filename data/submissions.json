@@ -1,7 +1,7 @@
 [
   {
     "id": "ab90be3a-6074-49eb-b8f2-cec3398984fc",
-    "status": "pending",
+    "status": "rejected",
     "submitterName": "Ronda",
     "submitter_email": "you@gmail.com",
     "department_id": "computer-science-engineering",
@@ -22,7 +22,10 @@
     "drive_url": "https://drive.google.com/file/d/1EeqT6S1jrrR7NGxrCG2Q0Me7wWn7gfyK/view?usp=drivesdk",
     "pending_folder_id": "1DaXhPOem0KnPylHxz1PB4Yu_w38KEiEc",
     "created_at": "2026-10-06T18:01:39.755Z",
-    "updated_at": "2026-10-06T18:01:39.755Z"
+    "updated_at": "2026-10-06T18:05:19.442Z",
+    "rejection_reason": "gm",
+    "reviewed_at": "2026-10-06T18:05:19.442Z",
+    "rejected_folder_id": "15uHhd3Q99gpM3bk1vsmVnCV-cmIXfQs1"
   },
   {
     "id": "32f8ba81-5f66-4712-8f8d-d662997e1325",
