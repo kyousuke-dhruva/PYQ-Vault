@@ -142,6 +142,13 @@ export async function ensurePath(rootId, parts) {
 }
 
 export async function uploadPdf(bytes, filename, parentId) {
+  if (!bytes) {
+    throw new Error("Upload failed: PDF file data is missing.");
+  }
+
+  if (!Buffer.isBuffer(bytes) && !(bytes instanceof Uint8Array)) {
+    bytes = Buffer.from(bytes);
+  }
   const metadata = {
     name: filename,
     mimeType: "application/pdf",
@@ -347,6 +354,7 @@ export function rootId() {
 
   return id;
 }
+
 
 
 

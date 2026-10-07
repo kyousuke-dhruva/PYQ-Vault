@@ -1,4 +1,4 @@
-import formidable from 'formidable';
+﻿import formidable from 'formidable';
 import fs from 'node:fs/promises';
 import crypto from 'node:crypto';
 
@@ -550,22 +550,22 @@ if (action === 'departments') {
    * Normal department structure:
    *
    * PYQ Vault/
-   * └── UG/
-   *     └── Physics/
-   *         └── Semester 1/
-   *             └── 2024/
-   *                 └── MAJOR/
+   * â””â”€â”€ UG/
+   *     â””â”€â”€ Physics/
+   *         â””â”€â”€ Semester 1/
+   *             â””â”€â”€ 2024/
+   *                 â””â”€â”€ MAJOR/
    *
    * VAC structure:
    *
    * PYQ Vault/
-   * └── VAC/
-   *     └── UG/
-   *         └── BSc/
-   *             └── VAC1101/
-   *                 └── Semester 1/
-   *                     └── 2024/
-   *                         └── VAC/
+   * â””â”€â”€ VAC/
+   *     â””â”€â”€ UG/
+   *         â””â”€â”€ BSc/
+   *             â””â”€â”€ VAC1101/
+   *                 â””â”€â”€ Semester 1/
+   *                     â””â”€â”€ 2024/
+   *                         â””â”€â”€ VAC/
    */
 
   const drivePath = isVac
@@ -605,8 +605,18 @@ if (action === 'departments') {
     });
   }
 
+  const filePath = file.filepath || file.path;
+
+  if (!filePath) {
+    return json(res, 400, {
+      error: 'Uploaded PDF has no temporary file path.'
+    });
+  }
+
+  const fileBytes = await fs.readFile(filePath);
+
   const drive = await uploadPdf(
-    file.buffer,
+    fileBytes,
     filename,
     folder
   );
@@ -1316,6 +1326,7 @@ if (action === 'departments') {
     });
   }
 }
+
 
 
 
