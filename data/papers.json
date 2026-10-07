@@ -418,25 +418,6 @@
     "created_at": "2026-10-06T17:24:08.460Z"
   },
   {
-    "id": "ed9adedd-7fe7-4708-9c92-895b9d49b51f",
-    "title": "",
-    "subject": "ECO1104M",
-    "course": "BA",
-    "level": "UG",
-    "semester": 1,
-    "year": 2024,
-    "paper_type": "MINOR",
-    "paperType": "MINOR",
-    "department_code": "ECO",
-    "department_name": "Economics",
-    "department": "Economics",
-    "status": "approved",
-    "filename": "ECO(MINOR)ECO1104M1Sem2024.pdf",
-    "drive_file_id": "1GzEauJ4kMY06ztE05iCeC9VwOY1_qEzm",
-    "drive_url": "https://drive.google.com/file/d/1GzEauJ4kMY06ztE05iCeC9VwOY1_qEzm/view?usp=drivesdk",
-    "created_at": "2026-10-06T17:22:58.409Z"
-  },
-  {
     "id": "8d22a9c3-ebfb-4b95-8630-b6d150aab251",
     "title": "",
     "subject": "ASM1104M",
