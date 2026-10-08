@@ -1,5 +1,21 @@
 [
   {
+    "id": "a3ae34e8-857c-4375-9de3-18be8944a99c",
+    "actor": "hritwikchoudhury.cse@gmail.com",
+    "action": "upload_paper",
+    "target": "ZOO(SEC)ZOO2103SE2Sem2026.pdf",
+    "status": "success",
+    "metadata": {
+      "paper_id": "c55d9c13-0493-4361-911d-6ffa0e29e1ce",
+      "filename": "ZOO(SEC)ZOO2103SE2Sem2026.pdf",
+      "department": "Zoology",
+      "department_code": "ZOO",
+      "is_vac": false,
+      "drive_file_id": "1z2XiyKdUqZIgy4kCL60dgM6b-toyezaO"
+    },
+    "created_at": "2026-10-08T17:20:33.365Z"
+  },
+  {
     "id": "d664c44b-616a-4d85-a085-68e9b4a10ed8",
     "actor": "hritwikchoudhury.cse@gmail.com",
     "action": "upload_paper",
