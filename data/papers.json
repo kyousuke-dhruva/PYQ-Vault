@@ -1081,5 +1081,24 @@
     "drive_file_id": "1XJPukS_Nfe6yizlrCbkjAEaPzNRU5e83",
     "drive_url": "https://drive.google.com/file/d/1XJPukS_Nfe6yizlrCbkjAEaPzNRU5e83/view?usp=drivesdk",
     "created_at": "2026-10-08T17:05:54.508Z"
+  },
+  {
+    "id": "6fcdd5ed-030a-4a41-abc9-12e69637c5c7",
+    "title": "",
+    "subject": "ECO2104M",
+    "course": "BA",
+    "level": "UG",
+    "semester": 2,
+    "year": 2025,
+    "paper_type": "MINOR",
+    "paperType": "MINOR",
+    "department_code": "ECO",
+    "department_name": "Economics",
+    "department": "Economics",
+    "status": "approved",
+    "filename": "ECO(MINOR)ECO2104M2Sem2025.pdf",
+    "drive_file_id": "1J9Luq_2rp3Kef6Ax_pD_quFgnuzVcbL1",
+    "drive_url": "https://drive.google.com/file/d/1J9Luq_2rp3Kef6Ax_pD_quFgnuzVcbL1/view?usp=drivesdk",
+    "created_at": "2026-10-08T17:07:04.772Z"
   }
 ]
