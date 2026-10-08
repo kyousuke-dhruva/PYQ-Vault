@@ -2088,5 +2088,24 @@
     "drive_file_id": "1zhNEo9nr6nWiSSJZDcyvjSQOuJ2YtspK",
     "drive_url": "https://drive.google.com/file/d/1zhNEo9nr6nWiSSJZDcyvjSQOuJ2YtspK/view?usp=drivesdk",
     "created_at": "2026-10-08T18:14:11.315Z"
+  },
+  {
+    "id": "7b0ad95e-3fd6-47ad-8f13-2c4a61b46f99",
+    "title": "",
+    "subject": "ECO3103ID",
+    "course": "BA",
+    "level": "UG",
+    "semester": 3,
+    "year": 2025,
+    "paper_type": "MDC",
+    "paperType": "MDC",
+    "department_code": "ECO",
+    "department_name": "Economics",
+    "department": "Economics",
+    "status": "approved",
+    "filename": "ECO(MDC)ECO3103ID3Sem2025.pdf",
+    "drive_file_id": "1n3U2E28SfK4RhBZk6IiRIEHTuZbqhZ7m",
+    "drive_url": "https://drive.google.com/file/d/1n3U2E28SfK4RhBZk6IiRIEHTuZbqhZ7m/view?usp=drivesdk",
+    "created_at": "2026-10-08T18:18:06.870Z"
   }
 ]
