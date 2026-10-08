@@ -1,5 +1,21 @@
 [
   {
+    "id": "a9e2f363-82c2-4480-b0cc-ec48eab804e4",
+    "actor": "hritwikchoudhury.cse@gmail.com",
+    "action": "upload_paper",
+    "target": "POL(SEC)POL2103SE2Sem2025.pdf",
+    "status": "success",
+    "metadata": {
+      "paper_id": "7ab88fa7-60f0-4d8f-9633-4f456b08bd04",
+      "filename": "POL(SEC)POL2103SE2Sem2025.pdf",
+      "department": "Political Science",
+      "department_code": "POL",
+      "is_vac": false,
+      "drive_file_id": "16LQEXXi-YesvnDtat7fsrJcEThiCzG9x"
+    },
+    "created_at": "2026-10-08T17:18:42.996Z"
+  },
+  {
     "id": "4edeb04f-f2ea-4398-b504-6546f80643a2",
     "actor": "hritwikchoudhury.cse@gmail.com",
     "action": "upload_paper",
