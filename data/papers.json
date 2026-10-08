@@ -1974,5 +1974,24 @@
     "drive_file_id": "1Y23SPYFBJgoIrgACo1tUjjoGgw3b-HmS",
     "drive_url": "https://drive.google.com/file/d/1Y23SPYFBJgoIrgACo1tUjjoGgw3b-HmS/view?usp=drivesdk",
     "created_at": "2026-10-08T18:04:35.855Z"
+  },
+  {
+    "id": "1d4d525e-495d-4076-b1f4-21101f3c4ff5",
+    "title": "",
+    "subject": "ASM3103SE",
+    "course": "BA",
+    "level": "UG",
+    "semester": 3,
+    "year": 2025,
+    "paper_type": "SEC",
+    "paperType": "SEC",
+    "department_code": "ASM",
+    "department_name": "Assamese",
+    "department": "Assamese",
+    "status": "approved",
+    "filename": "ASM(SEC)ASM3103SE3Sem2025.pdf",
+    "drive_file_id": "1LIEtAdRb2LV27or1FiO-io45kDHaF5Oa",
+    "drive_url": "https://drive.google.com/file/d/1LIEtAdRb2LV27or1FiO-io45kDHaF5Oa/view?usp=drivesdk",
+    "created_at": "2026-10-08T18:05:32.498Z"
   }
 ]
