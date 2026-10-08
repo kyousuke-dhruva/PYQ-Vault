@@ -1936,5 +1936,24 @@
     "drive_file_id": "1mJHivQdVD1IQ6BtL9keqMGr_lYPgUynI",
     "drive_url": "https://drive.google.com/file/d/1mJHivQdVD1IQ6BtL9keqMGr_lYPgUynI/view?usp=drivesdk",
     "created_at": "2026-10-08T18:02:19.030Z"
+  },
+  {
+    "id": "07eab94c-1b6b-4497-980b-40609515097c",
+    "title": "",
+    "subject": "MAT3103SE",
+    "course": "BSc",
+    "level": "UG",
+    "semester": 3,
+    "year": 2025,
+    "paper_type": "SEC",
+    "paperType": "SEC",
+    "department_code": "MAT",
+    "department_name": "Mathematics",
+    "department": "Mathematics",
+    "status": "approved",
+    "filename": "MAT(SEC)MAT3103SE3Sem2025.pdf",
+    "drive_file_id": "1IZkSb6zPEtzfsYYn1objEfN_XB5vMmZf",
+    "drive_url": "https://drive.google.com/file/d/1IZkSb6zPEtzfsYYn1objEfN_XB5vMmZf/view?usp=drivesdk",
+    "created_at": "2026-10-08T18:03:07.004Z"
   }
 ]
