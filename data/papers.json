@@ -1670,5 +1670,24 @@
     "drive_file_id": "1DSmnaA3-7wEQ9M6JFPv7_PxEZTEHLnNb",
     "drive_url": "https://drive.google.com/file/d/1DSmnaA3-7wEQ9M6JFPv7_PxEZTEHLnNb/view?usp=drivesdk",
     "created_at": "2026-10-08T17:49:40.205Z"
+  },
+  {
+    "id": "377da9ae-057b-4096-8cd6-2c4de4e95b9c",
+    "title": "",
+    "subject": "HIS3204C",
+    "course": "BA",
+    "level": "UG",
+    "semester": 3,
+    "year": 2025,
+    "paper_type": "MAJOR",
+    "paperType": "MAJOR",
+    "department_code": "HIS",
+    "department_name": "History",
+    "department": "History",
+    "status": "approved",
+    "filename": "HIS(MAJOR)HIS3204C3Sem2025.pdf",
+    "drive_file_id": "1Y8zffSYm2Nqh8ChkUJTLG_YeIpbrckCF",
+    "drive_url": "https://drive.google.com/file/d/1Y8zffSYm2Nqh8ChkUJTLG_YeIpbrckCF/view?usp=drivesdk",
+    "created_at": "2026-10-08T17:50:16.761Z"
   }
 ]
