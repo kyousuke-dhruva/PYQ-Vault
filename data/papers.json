@@ -1442,5 +1442,24 @@
     "drive_file_id": "1CLI4fZw-ebeOZsLZY1FbgRwavZVZYxbx",
     "drive_url": "https://drive.google.com/file/d/1CLI4fZw-ebeOZsLZY1FbgRwavZVZYxbx/view?usp=drivesdk",
     "created_at": "2026-10-08T17:30:07.625Z"
+  },
+  {
+    "id": "9a98c137-2aca-4045-9e88-0d141be103ba",
+    "title": "",
+    "subject": "ASM2102AE",
+    "course": "BA",
+    "level": "UG",
+    "semester": 2,
+    "year": 2026,
+    "paper_type": "AEC",
+    "paperType": "AEC",
+    "department_code": "ASM",
+    "department_name": "Assamese",
+    "department": "Assamese",
+    "status": "approved",
+    "filename": "ASM(AEC)ASM2102AE2Sem2026.pdf",
+    "drive_file_id": "1PASx3PZvIFsPfOe0-hoygY1P4z7CjTHP",
+    "drive_url": "https://drive.google.com/file/d/1PASx3PZvIFsPfOe0-hoygY1P4z7CjTHP/view?usp=drivesdk",
+    "created_at": "2026-10-08T17:33:56.765Z"
   }
 ]
