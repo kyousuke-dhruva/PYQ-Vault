@@ -1879,5 +1879,24 @@
     "drive_file_id": "1nzRjUgJN_qORIa0QeEXqY4qVczQ-_u9B",
     "drive_url": "https://drive.google.com/file/d/1nzRjUgJN_qORIa0QeEXqY4qVczQ-_u9B/view?usp=drivesdk",
     "created_at": "2026-10-08T17:59:59.180Z"
+  },
+  {
+    "id": "961e718c-bae5-481b-b3c9-9156c731ea65",
+    "title": "",
+    "subject": "STA3104M",
+    "course": "BSc",
+    "level": "UG",
+    "semester": 3,
+    "year": 2025,
+    "paper_type": "MINOR",
+    "paperType": "MINOR",
+    "department_code": "STA",
+    "department_name": "Statistics",
+    "department": "Statistics",
+    "status": "approved",
+    "filename": "STA(MINOR)STA3104M3Sem2025.pdf",
+    "drive_file_id": "1aSYdFUcSTVUu-9bYwaGXtkV1EYYLJtIg",
+    "drive_url": "https://drive.google.com/file/d/1aSYdFUcSTVUu-9bYwaGXtkV1EYYLJtIg/view?usp=drivesdk",
+    "created_at": "2026-10-08T18:00:56.047Z"
   }
 ]
