@@ -1,5 +1,21 @@
 [
   {
+    "id": "459bc4da-9c66-463c-9ad9-494449427b38",
+    "actor": "hritwikchoudhury.cse@gmail.com",
+    "action": "upload_paper",
+    "target": "MAT(MAJOR)MAT3104C3Sem2025.pdf",
+    "status": "success",
+    "metadata": {
+      "paper_id": "8af6b9be-b620-43a9-bf14-1126fe8e20ee",
+      "filename": "MAT(MAJOR)MAT3104C3Sem2025.pdf",
+      "department": "Mathematics",
+      "department_code": "MAT",
+      "is_vac": false,
+      "drive_file_id": "1PddTgKRXATPjt2hXWFZ_6_IVztBWSugY"
+    },
+    "created_at": "2026-10-08T17:50:59.033Z"
+  },
+  {
     "id": "43e0b71e-adcd-446f-a35d-121b9276eee5",
     "actor": "hritwikchoudhury.cse@gmail.com",
     "action": "upload_paper",
