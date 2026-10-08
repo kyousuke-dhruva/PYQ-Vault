@@ -1860,5 +1860,24 @@
     "drive_file_id": "1YR08Gdk71lZ2LTyzQa13MGjeOdGrIfas",
     "drive_url": "https://drive.google.com/file/d/1YR08Gdk71lZ2LTyzQa13MGjeOdGrIfas/view?usp=drivesdk",
     "created_at": "2026-10-08T17:59:15.597Z"
+  },
+  {
+    "id": "5c4a698d-f7b5-42b0-a981-28d5db796166",
+    "title": "",
+    "subject": "ECO3104M",
+    "course": "BA",
+    "level": "UG",
+    "semester": 3,
+    "year": 2025,
+    "paper_type": "MINOR_MID_SEM",
+    "paperType": "MINOR_MID_SEM",
+    "department_code": "ECO",
+    "department_name": "Economics",
+    "department": "Economics",
+    "status": "approved",
+    "filename": "ECO(MINOR-MID-SEM)ECO3104M3Sem2025.pdf",
+    "drive_file_id": "1nzRjUgJN_qORIa0QeEXqY4qVczQ-_u9B",
+    "drive_url": "https://drive.google.com/file/d/1nzRjUgJN_qORIa0QeEXqY4qVczQ-_u9B/view?usp=drivesdk",
+    "created_at": "2026-10-08T17:59:59.180Z"
   }
 ]
