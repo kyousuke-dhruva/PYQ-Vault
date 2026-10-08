@@ -1,5 +1,21 @@
 [
   {
+    "id": "4bf36ab3-2e9d-4aea-b010-787f66b17119",
+    "actor": "hritwikchoudhury.cse@gmail.com",
+    "action": "upload_paper",
+    "target": "BOT(SEC)BOT2103SE2Sem2025.pdf",
+    "status": "success",
+    "metadata": {
+      "paper_id": "3c22ea0a-71a3-44a1-836c-dc458eaed692",
+      "filename": "BOT(SEC)BOT2103SE2Sem2025.pdf",
+      "department": "Botany",
+      "department_code": "BOT",
+      "is_vac": false,
+      "drive_file_id": "1VSX9WodxFDuQVnaEBKKzDZo1xgTBlViO"
+    },
+    "created_at": "2026-10-08T17:16:54.816Z"
+  },
+  {
     "id": "056e76e4-16d7-4729-a1cc-50cf1cd6cb22",
     "actor": "hritwikchoudhury.cse@gmail.com",
     "action": "upload_paper",
