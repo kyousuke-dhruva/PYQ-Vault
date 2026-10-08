@@ -1,5 +1,21 @@
 [
   {
+    "id": "f355168a-3090-48dc-9387-59685ce48b1b",
+    "actor": "hritwikchoudhury.cse@gmail.com",
+    "action": "upload_paper",
+    "target": "MAT(SEC)MAT2103SE2Sem2024.pdf",
+    "status": "success",
+    "metadata": {
+      "paper_id": "cbcf23e6-f292-46d3-83cf-38f996f3ae43",
+      "filename": "MAT(SEC)MAT2103SE2Sem2024.pdf",
+      "department": "Mathematics",
+      "department_code": "MAT",
+      "is_vac": false,
+      "drive_file_id": "1u_Y3AxSrxttNvYE_n7inROxjTufEj3eN"
+    },
+    "created_at": "2026-10-08T17:09:57.012Z"
+  },
+  {
     "id": "d91af162-9a19-493a-aac8-294ce5e14f18",
     "actor": "hritwikchoudhury.cse@gmail.com",
     "action": "upload_paper",
