@@ -1803,5 +1803,24 @@
     "drive_file_id": "1jYotED7nYY6ocuFLO0Q2GkMlPvX0FkmW",
     "drive_url": "https://drive.google.com/file/d/1jYotED7nYY6ocuFLO0Q2GkMlPvX0FkmW/view?usp=drivesdk",
     "created_at": "2026-10-08T17:54:16.156Z"
+  },
+  {
+    "id": "96cd0b40-b4d1-4b60-9ed9-0b12819b3f0a",
+    "title": "",
+    "subject": "ASM3104M",
+    "course": "BA",
+    "level": "UG",
+    "semester": 3,
+    "year": 2025,
+    "paper_type": "MINOR",
+    "paperType": "MINOR",
+    "department_code": "ASM",
+    "department_name": "Assamese",
+    "department": "Assamese",
+    "status": "approved",
+    "filename": "ASM(MINOR)ASM3104M3Sem2025.pdf",
+    "drive_file_id": "1sa6yXR8HdftMFi9zrP1dGJkswkJozm99",
+    "drive_url": "https://drive.google.com/file/d/1sa6yXR8HdftMFi9zrP1dGJkswkJozm99/view?usp=drivesdk",
+    "created_at": "2026-10-08T17:57:56.517Z"
   }
 ]
