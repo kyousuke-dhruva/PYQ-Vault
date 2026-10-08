@@ -460,6 +460,12 @@ if (action === 'departments') {
         });
       }
 
+      if (action === 'audit') {
+        return json(res, 200, {
+          logs: await readJson('data/audit-log.json', [])
+        });
+      }
+
       return json(res, 404, {
         error: 'Unknown admin action.'
       });
