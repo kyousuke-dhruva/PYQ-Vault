@@ -1,5 +1,21 @@
 [
   {
+    "id": "8c6ad4be-3437-44e9-8d99-3ad0a30e1936",
+    "actor": "hritwikchoudhury.cse@gmail.com",
+    "action": "upload_paper",
+    "target": "MAT(MAJOR)MAT3204C3Sem2024.pdf",
+    "status": "success",
+    "metadata": {
+      "paper_id": "90b82c8e-034a-495e-85f5-aa12c2670899",
+      "filename": "MAT(MAJOR)MAT3204C3Sem2024.pdf",
+      "department": "Mathematics",
+      "department_code": "MAT",
+      "is_vac": false,
+      "drive_file_id": "1mfADl-GVXaQOV-tBuC6V3RLm9bucEK29"
+    },
+    "created_at": "2026-10-08T17:42:59.393Z"
+  },
+  {
     "id": "58fc8a39-59e8-4fb5-80db-e3cd76fe697a",
     "actor": "hritwikchoudhury.cse@gmail.com",
     "action": "upload_paper",
