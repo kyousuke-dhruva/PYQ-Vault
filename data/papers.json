@@ -1214,5 +1214,24 @@
     "drive_file_id": "1DExm_Rcch2UQ4tGTc-uX-3uBjvN55jod",
     "drive_url": "https://drive.google.com/file/d/1DExm_Rcch2UQ4tGTc-uX-3uBjvN55jod/view?usp=drivesdk",
     "created_at": "2026-10-08T17:13:44.415Z"
+  },
+  {
+    "id": "8de343bd-03b6-4de9-baa6-4d2757ae30bc",
+    "title": "",
+    "subject": "BOT2103SE",
+    "course": "BSc",
+    "level": "UG",
+    "semester": 2,
+    "year": 2025,
+    "paper_type": "MINOR",
+    "paperType": "MINOR",
+    "department_code": "BOT",
+    "department_name": "Botany",
+    "department": "Botany",
+    "status": "approved",
+    "filename": "BOT(MINOR)BOT2103SE2Sem2025.pdf",
+    "drive_file_id": "1pc4JgXKdUOFFwIs99wVPsXWMR8muGl39",
+    "drive_url": "https://drive.google.com/file/d/1pc4JgXKdUOFFwIs99wVPsXWMR8muGl39/view?usp=drivesdk",
+    "created_at": "2026-10-08T17:15:33.535Z"
   }
 ]
