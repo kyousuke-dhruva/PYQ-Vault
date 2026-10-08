@@ -1917,5 +1917,24 @@
     "drive_file_id": "1B1lXQ8OvINvRLj8BXRsBkr4OyzcmMTEc",
     "drive_url": "https://drive.google.com/file/d/1B1lXQ8OvINvRLj8BXRsBkr4OyzcmMTEc/view?usp=drivesdk",
     "created_at": "2026-10-08T18:01:38.344Z"
+  },
+  {
+    "id": "81b74ff0-2fa1-42bd-bce0-6f1fff00d288",
+    "title": "",
+    "subject": "ZOO3104M",
+    "course": "BSc",
+    "level": "UG",
+    "semester": 3,
+    "year": 2025,
+    "paper_type": "MINOR",
+    "paperType": "MINOR",
+    "department_code": "ZOO",
+    "department_name": "Zoology",
+    "department": "Zoology",
+    "status": "approved",
+    "filename": "ZOO(MINOR)ZOO3104M3Sem2025.pdf",
+    "drive_file_id": "1mJHivQdVD1IQ6BtL9keqMGr_lYPgUynI",
+    "drive_url": "https://drive.google.com/file/d/1mJHivQdVD1IQ6BtL9keqMGr_lYPgUynI/view?usp=drivesdk",
+    "created_at": "2026-10-08T18:02:19.030Z"
   }
 ]
