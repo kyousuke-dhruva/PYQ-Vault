@@ -673,12 +673,12 @@ await writeJson(
   papers,
   `Publish paper ${item.id}`
 );
-
-  await appendAuditLog({
-    action: 'upload_paper',
-    actor: user.id,
-    actor_email: user.email,
-    details: {
+  await audit(
+    user,
+    'upload_paper',
+    item.title || item.filename,
+    'success',
+    {
       paper_id: item.id,
       filename,
       department: dept.name,
@@ -686,7 +686,7 @@ await writeJson(
       is_vac: isVac,
       drive_file_id: drive.id
     }
-  });
+  );
 
   return json(res, 200, {
     message:
@@ -1327,6 +1327,7 @@ await writeJson(
     });
   }
 }
+
 
 
 
