@@ -332,17 +332,33 @@ export async function downloadFile(fileId) {
 }
 
 export async function listChildren(parentId) {
-  const q = encodeURIComponent(
-    `'${parentId}' in parents and trashed = false`
-  );
+  const files = [];
+  let pageToken = '';
 
-  const response = await request(
-    `/files?q=${q}&pageSize=100&fields=files(id,name,mimeType,size,createdTime,webViewLink,parents)&spaces=drive`
-  );
+  do {
+    const params = new URLSearchParams({
+      q: `'${parentId}' in parents and trashed = false`,
+      pageSize: '100',
+      fields: 'nextPageToken,files(id,name,mimeType,size,createdTime,webViewLink,parents)',
+      spaces: 'drive'
+    });
 
-  const data = await response.json();
+    if (pageToken) {
+      params.set('pageToken', pageToken);
+    }
 
-  return data.files || [];
+    const response = await request(
+      `/files?${params.toString()}`
+    );
+
+    const data = await response.json();
+
+    files.push(...(data.files || []));
+
+    pageToken = data.nextPageToken || '';
+  } while (pageToken);
+
+  return files;
 }
 
 export function rootId() {
@@ -354,6 +370,7 @@ export function rootId() {
 
   return id;
 }
+
 
 
 
