@@ -661,14 +661,14 @@ if (action === 'departments') {
     created_at: new Date().toISOString()
   };
 
-  const papers = await readJson(
-    PAPERS_FILE,
-    []
-  );
+ const papers = await readJson(
+  'data/papers.json',
+  []
+);
 
-  papers.push(item);
+papers.push(item);
 
-  await writeJson(
+await writeJson(
   'data/papers.json',
   papers,
   `Publish paper ${item.id}`
