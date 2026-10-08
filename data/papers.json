@@ -2107,5 +2107,24 @@
     "drive_file_id": "1n3U2E28SfK4RhBZk6IiRIEHTuZbqhZ7m",
     "drive_url": "https://drive.google.com/file/d/1n3U2E28SfK4RhBZk6IiRIEHTuZbqhZ7m/view?usp=drivesdk",
     "created_at": "2026-10-08T18:18:06.870Z"
+  },
+  {
+    "id": "0e2af9f8-b257-423b-801f-df4be815e6d8",
+    "title": "",
+    "subject": "GGY3103ID",
+    "course": "BA",
+    "level": "UG",
+    "semester": 3,
+    "year": 2025,
+    "paper_type": "MDC",
+    "paperType": "MDC",
+    "department_code": "GGY",
+    "department_name": "Geography",
+    "department": "Geography",
+    "status": "approved",
+    "filename": "GGY(MDC)GGY3103ID3Sem2025.pdf",
+    "drive_file_id": "1s-b_JvYT57wv9LCzd2l1b3WJsZXqO9Hk",
+    "drive_url": "https://drive.google.com/file/d/1s-b_JvYT57wv9LCzd2l1b3WJsZXqO9Hk/view?usp=drivesdk",
+    "created_at": "2026-10-08T18:18:47.735Z"
   }
 ]
