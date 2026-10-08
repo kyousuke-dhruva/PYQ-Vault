@@ -1,5 +1,21 @@
 [
   {
+    "id": "90e36f44-065e-474a-953d-ca9dedbd7b3c",
+    "actor": "hritwikchoudhury.cse@gmail.com",
+    "action": "upload_paper",
+    "target": "ECO(MINOR)ECO3104M3Sem2025.pdf",
+    "status": "success",
+    "metadata": {
+      "paper_id": "5b8474f7-daeb-48cd-9498-8489429fa57c",
+      "filename": "ECO(MINOR)ECO3104M3Sem2025.pdf",
+      "department": "Economics",
+      "department_code": "ECO",
+      "is_vac": false,
+      "drive_file_id": "1YR08Gdk71lZ2LTyzQa13MGjeOdGrIfas"
+    },
+    "created_at": "2026-10-08T17:59:17.089Z"
+  },
+  {
     "id": "a83b3acc-0d10-47d3-a093-9b57ccb22f35",
     "actor": "hritwikchoudhury.cse@gmail.com",
     "action": "upload_paper",
