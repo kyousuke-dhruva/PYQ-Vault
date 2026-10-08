@@ -1,5 +1,21 @@
 [
   {
+    "id": "683efc1d-dad9-47a0-9f2a-9c98be96b252",
+    "actor": "hritwikchoudhury.cse@gmail.com",
+    "action": "upload_paper",
+    "target": "ASM(SEC)ASM3103SE3Sem2025.pdf",
+    "status": "success",
+    "metadata": {
+      "paper_id": "1d4d525e-495d-4076-b1f4-21101f3c4ff5",
+      "filename": "ASM(SEC)ASM3103SE3Sem2025.pdf",
+      "department": "Assamese",
+      "department_code": "ASM",
+      "is_vac": false,
+      "drive_file_id": "1LIEtAdRb2LV27or1FiO-io45kDHaF5Oa"
+    },
+    "created_at": "2026-10-08T18:05:33.884Z"
+  },
+  {
     "id": "142a9521-991f-4844-918e-54bb56960b1c",
     "actor": "hritwikchoudhury.cse@gmail.com",
     "action": "upload_paper",
