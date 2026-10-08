@@ -834,5 +834,24 @@
     "drive_file_id": "1JZHx6FMyDzPFJlrgseXlh3VKCr162LFn",
     "drive_url": "https://drive.google.com/file/d/1JZHx6FMyDzPFJlrgseXlh3VKCr162LFn/view?usp=drivesdk",
     "created_at": "2026-10-08T16:49:21.765Z"
+  },
+  {
+    "id": "3dd47a29-729d-4aeb-9edb-2ced541a66de",
+    "title": "",
+    "subject": "BOT2104C",
+    "course": "BSc",
+    "level": "UG",
+    "semester": 2,
+    "year": 2025,
+    "paper_type": "MAJOR",
+    "paperType": "MAJOR",
+    "department_code": "BOT",
+    "department_name": "Botany",
+    "department": "Botany",
+    "status": "approved",
+    "filename": "BOT(MAJOR)BOT2104C2Sem2025.pdf",
+    "drive_file_id": "11qp-_oKenpXD3lTuxXdt_vVrTIvpIgDd",
+    "drive_url": "https://drive.google.com/file/d/11qp-_oKenpXD3lTuxXdt_vVrTIvpIgDd/view?usp=drivesdk",
+    "created_at": "2026-10-08T16:50:46.720Z"
   }
 ]
