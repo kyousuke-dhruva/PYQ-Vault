@@ -1480,5 +1480,24 @@
     "drive_file_id": "1R4u9QWxv0goyr1FJxAUVLF_MaJrbYtec",
     "drive_url": "https://drive.google.com/file/d/1R4u9QWxv0goyr1FJxAUVLF_MaJrbYtec/view?usp=drivesdk",
     "created_at": "2026-10-08T17:35:49.145Z"
+  },
+  {
+    "id": "53df0cbd-6bb2-4eb7-9825-f4f4ee79f863",
+    "title": "",
+    "subject": "HIS3104C",
+    "course": "BA",
+    "level": "UG",
+    "semester": 3,
+    "year": 2024,
+    "paper_type": "MAJOR",
+    "paperType": "MAJOR",
+    "department_code": "HIS",
+    "department_name": "History",
+    "department": "History",
+    "status": "approved",
+    "filename": "HIS(MAJOR)HIS3104C3Sem2024.pdf",
+    "drive_file_id": "140GF9_OuJIC2RJ3T3zGY_XpczL8Elapk",
+    "drive_url": "https://drive.google.com/file/d/140GF9_OuJIC2RJ3T3zGY_XpczL8Elapk/view?usp=drivesdk",
+    "created_at": "2026-10-08T17:40:38.736Z"
   }
 ]
