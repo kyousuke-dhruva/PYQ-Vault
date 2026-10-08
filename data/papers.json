@@ -1176,5 +1176,24 @@
     "drive_file_id": "1mjlE8NqNNrRTlHXRcwJBM-b_yKs-gQF2",
     "drive_url": "https://drive.google.com/file/d/1mjlE8NqNNrRTlHXRcwJBM-b_yKs-gQF2/view?usp=drivesdk",
     "created_at": "2026-10-08T17:10:52.017Z"
+  },
+  {
+    "id": "96e2c4f4-54da-427e-b62e-ddce4fc0292c",
+    "title": "",
+    "subject": "BOT2104M",
+    "course": "BSc",
+    "level": "UG",
+    "semester": 2,
+    "year": 2026,
+    "paper_type": "MINOR",
+    "paperType": "MINOR",
+    "department_code": "BOT",
+    "department_name": "Botany",
+    "department": "Botany",
+    "status": "approved",
+    "filename": "BOT(MINOR)BOT2104M2Sem2026.pdf",
+    "drive_file_id": "14y43ZzkKEYuH2Zf07xdPekxhHOoBJ3wU",
+    "drive_url": "https://drive.google.com/file/d/14y43ZzkKEYuH2Zf07xdPekxhHOoBJ3wU/view?usp=drivesdk",
+    "created_at": "2026-10-08T17:13:02.779Z"
   }
 ]
