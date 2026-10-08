@@ -1,5 +1,21 @@
 [
   {
+    "id": "94b9d08b-6f61-451f-b92e-868d6acbe420",
+    "actor": "hritwikchoudhury.cse@gmail.com",
+    "action": "upload_paper",
+    "target": "POL(MAJOR)POL2104C2Sem2025.pdf",
+    "status": "success",
+    "metadata": {
+      "paper_id": "7a9d5858-a242-4153-8db8-dbc188fcaeb5",
+      "filename": "POL(MAJOR)POL2104C2Sem2025.pdf",
+      "department": "Political Science",
+      "department_code": "POL",
+      "is_vac": false,
+      "drive_file_id": "1eIz4dKRiq_V6p9kJXoocsitJwEEfwkpc"
+    },
+    "created_at": "2026-10-08T16:54:10.354Z"
+  },
+  {
     "id": "e4654137-ee5e-407e-b2d2-2320b676f003",
     "actor": "hritwikchoudhury.cse@gmail.com",
     "action": "upload_paper",
