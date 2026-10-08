@@ -1,5 +1,21 @@
 [
   {
+    "id": "67d76019-aac4-4b10-ba27-8ebd62622ae5",
+    "actor": "hritwikchoudhury.cse@gmail.com",
+    "action": "upload_paper",
+    "target": "POL(MDC)POL2103ID2Sem2026.pdf",
+    "status": "success",
+    "metadata": {
+      "paper_id": "bd73b7c7-adde-4b44-a157-97f85eb5a889",
+      "filename": "POL(MDC)POL2103ID2Sem2026.pdf",
+      "department": "Political Science",
+      "department_code": "POL",
+      "is_vac": false,
+      "drive_file_id": "1CLI4fZw-ebeOZsLZY1FbgRwavZVZYxbx"
+    },
+    "created_at": "2026-10-08T17:30:08.953Z"
+  },
+  {
     "id": "be72fde6-434f-484a-8792-c505144e6dbb",
     "actor": "hritwikchoudhury.cse@gmail.com",
     "action": "upload_paper",
