@@ -1,5 +1,21 @@
 [
   {
+    "id": "ecedd010-001a-4da7-844d-b74f0b2e2d54",
+    "actor": "hritwikchoudhury.cse@gmail.com",
+    "action": "upload_paper",
+    "target": "MAT(SEC)MAT3103SE3Sem2025.pdf",
+    "status": "success",
+    "metadata": {
+      "paper_id": "1ca68dde-451a-4c62-9da9-e99f58badc71",
+      "filename": "MAT(SEC)MAT3103SE3Sem2025.pdf",
+      "department": "Mathematics",
+      "department_code": "MAT",
+      "is_vac": false,
+      "drive_file_id": "1WKtCIDcT58693V3uOCLASZg66ix5ATrv"
+    },
+    "created_at": "2026-10-08T18:12:53.798Z"
+  },
+  {
     "id": "7eb3ec76-cde2-41db-a1e9-27999f4c3cc0",
     "actor": "hritwikchoudhury.cse@gmail.com",
     "action": "upload_paper",
