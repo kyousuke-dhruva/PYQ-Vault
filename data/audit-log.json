@@ -1,5 +1,21 @@
 [
   {
+    "id": "5f752c45-2975-45a0-807f-df343244f13a",
+    "actor": "hritwikchoudhury.cse@gmail.com",
+    "action": "upload_paper",
+    "target": "ECO(MAJOR)ECO2104C2Sem2026.pdf",
+    "status": "success",
+    "metadata": {
+      "paper_id": "8244ab14-b760-457c-ae8e-b612114f939a",
+      "filename": "ECO(MAJOR)ECO2104C2Sem2026.pdf",
+      "department": "Economics",
+      "department_code": "ECO",
+      "is_vac": false,
+      "drive_file_id": "1lBtfABpYBq8GUK_Ps7d7fCFUVcyssivo"
+    },
+    "created_at": "2026-10-08T16:57:32.420Z"
+  },
+  {
     "id": "7400ab80-edd0-4bdd-b0ec-ecdc7fe59cc6",
     "actor": "hritwikchoudhury.cse@gmail.com",
     "action": "upload_paper",
