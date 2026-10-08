@@ -1195,5 +1195,24 @@
     "drive_file_id": "14y43ZzkKEYuH2Zf07xdPekxhHOoBJ3wU",
     "drive_url": "https://drive.google.com/file/d/14y43ZzkKEYuH2Zf07xdPekxhHOoBJ3wU/view?usp=drivesdk",
     "created_at": "2026-10-08T17:13:02.779Z"
+  },
+  {
+    "id": "7fd76a4c-04e3-4753-be77-cb62e935e80a",
+    "title": "",
+    "subject": "CHM2104M",
+    "course": "BSc",
+    "level": "UG",
+    "semester": 2,
+    "year": 2026,
+    "paper_type": "MINOR",
+    "paperType": "MINOR",
+    "department_code": "CHM",
+    "department_name": "Chemistry",
+    "department": "Chemistry",
+    "status": "approved",
+    "filename": "CHM(MINOR)CHM2104M2Sem2026.pdf",
+    "drive_file_id": "1DExm_Rcch2UQ4tGTc-uX-3uBjvN55jod",
+    "drive_url": "https://drive.google.com/file/d/1DExm_Rcch2UQ4tGTc-uX-3uBjvN55jod/view?usp=drivesdk",
+    "created_at": "2026-10-08T17:13:44.415Z"
   }
 ]
