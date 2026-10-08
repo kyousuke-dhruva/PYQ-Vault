@@ -1,5 +1,21 @@
 [
   {
+    "id": "af6cb5de-c54d-4ff6-b4af-96570e6b8fa2",
+    "actor": "hritwikchoudhury.cse@gmail.com",
+    "action": "upload_paper",
+    "target": "GGY(MDC)GGY2103SE2Sem2025.pdf",
+    "status": "success",
+    "metadata": {
+      "paper_id": "aec577ba-5422-4124-a3d4-f41adf67eaa6",
+      "filename": "GGY(MDC)GGY2103SE2Sem2025.pdf",
+      "department": "Geography",
+      "department_code": "GGY",
+      "is_vac": false,
+      "drive_file_id": "138Wr9V2s0jvL9SsBCv1bi2GpAO9hTX1m"
+    },
+    "created_at": "2026-10-08T17:25:46.899Z"
+  },
+  {
     "id": "26f72d87-27e8-4728-b53c-fb6ec36ca41e",
     "actor": "hritwikchoudhury.cse@gmail.com",
     "action": "upload_paper",
