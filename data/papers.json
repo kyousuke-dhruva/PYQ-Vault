@@ -796,5 +796,24 @@
     "drive_file_id": "1QRRRMfQ_bk2NY5hmdS63JQ5nJWrOkQWl",
     "drive_url": "https://drive.google.com/file/d/1QRRRMfQ_bk2NY5hmdS63JQ5nJWrOkQWl/view?usp=drivesdk",
     "created_at": "2026-10-08T16:47:19.862Z"
+  },
+  {
+    "id": "285bde59-c177-45fc-8fd1-42aa60844429",
+    "title": "",
+    "subject": "POL1103ID",
+    "course": "BA",
+    "level": "UG",
+    "semester": 1,
+    "year": 2025,
+    "paper_type": "MDC",
+    "paperType": "MDC",
+    "department_code": "POL",
+    "department_name": "Political Science",
+    "department": "Political Science",
+    "status": "approved",
+    "filename": "POL(MDC)POL1103ID1Sem2025.pdf",
+    "drive_file_id": "1cRU_hHTESh6BcLbzpRbqXqlcm9x8GpZ8",
+    "drive_url": "https://drive.google.com/file/d/1cRU_hHTESh6BcLbzpRbqXqlcm9x8GpZ8/view?usp=drivesdk",
+    "created_at": "2026-10-08T16:48:33.557Z"
   }
 ]
