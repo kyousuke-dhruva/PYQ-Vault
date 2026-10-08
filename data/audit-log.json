@@ -1,5 +1,21 @@
 [
   {
+    "id": "d330bb72-4b91-4e09-b0e9-282576f25b86",
+    "actor": "hritwikchoudhury.cse@gmail.com",
+    "action": "upload_paper",
+    "target": "STA(MINOR)STA3104M3Sem2025.pdf",
+    "status": "success",
+    "metadata": {
+      "paper_id": "961e718c-bae5-481b-b3c9-9156c731ea65",
+      "filename": "STA(MINOR)STA3104M3Sem2025.pdf",
+      "department": "Statistics",
+      "department_code": "STA",
+      "is_vac": false,
+      "drive_file_id": "1aSYdFUcSTVUu-9bYwaGXtkV1EYYLJtIg"
+    },
+    "created_at": "2026-10-08T18:00:57.320Z"
+  },
+  {
     "id": "fb908369-64ec-45f0-9f37-28a79572748d",
     "actor": "hritwikchoudhury.cse@gmail.com",
     "action": "upload_paper",
