@@ -910,5 +910,24 @@
     "drive_file_id": "1eIz4dKRiq_V6p9kJXoocsitJwEEfwkpc",
     "drive_url": "https://drive.google.com/file/d/1eIz4dKRiq_V6p9kJXoocsitJwEEfwkpc/view?usp=drivesdk",
     "created_at": "2026-10-08T16:54:09.077Z"
+  },
+  {
+    "id": "1892d06d-389e-4aa6-8835-794eda0d1ac0",
+    "title": "",
+    "subject": "POL2104C",
+    "course": "BA",
+    "level": "UG",
+    "semester": 2,
+    "year": 2025,
+    "paper_type": "MAJOR_MID_SEM",
+    "paperType": "MAJOR_MID_SEM",
+    "department_code": "POL",
+    "department_name": "Political Science",
+    "department": "Political Science",
+    "status": "approved",
+    "filename": "POL(MAJOR-MID-SEM)POL2104C2Sem2025.pdf",
+    "drive_file_id": "1JxGHFrs3BcvvHxHMDlpK7cWQ_zTyx3Ek",
+    "drive_url": "https://drive.google.com/file/d/1JxGHFrs3BcvvHxHMDlpK7cWQ_zTyx3Ek/view?usp=drivesdk",
+    "created_at": "2026-10-08T16:54:41.414Z"
   }
 ]
