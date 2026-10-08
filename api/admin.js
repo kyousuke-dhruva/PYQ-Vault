@@ -669,9 +669,10 @@ if (action === 'departments') {
   papers.push(item);
 
   await writeJson(
-    PAPERS_FILE,
-    papers
-  );
+  'data/papers.json',
+  papers,
+  `Publish paper ${item.id}`
+);
 
   await appendAuditLog({
     action: 'upload_paper',
