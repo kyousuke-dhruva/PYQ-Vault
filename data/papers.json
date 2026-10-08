@@ -1689,5 +1689,24 @@
     "drive_file_id": "1Y8zffSYm2Nqh8ChkUJTLG_YeIpbrckCF",
     "drive_url": "https://drive.google.com/file/d/1Y8zffSYm2Nqh8ChkUJTLG_YeIpbrckCF/view?usp=drivesdk",
     "created_at": "2026-10-08T17:50:16.761Z"
+  },
+  {
+    "id": "8af6b9be-b620-43a9-bf14-1126fe8e20ee",
+    "title": "",
+    "subject": "MAT3104C",
+    "course": "BSc",
+    "level": "UG",
+    "semester": 3,
+    "year": 2025,
+    "paper_type": "MAJOR",
+    "paperType": "MAJOR",
+    "department_code": "MAT",
+    "department_name": "Mathematics",
+    "department": "Mathematics",
+    "status": "approved",
+    "filename": "MAT(MAJOR)MAT3104C3Sem2025.pdf",
+    "drive_file_id": "1PddTgKRXATPjt2hXWFZ_6_IVztBWSugY",
+    "drive_url": "https://drive.google.com/file/d/1PddTgKRXATPjt2hXWFZ_6_IVztBWSugY/view?usp=drivesdk",
+    "created_at": "2026-10-08T17:50:57.875Z"
   }
 ]
