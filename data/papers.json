@@ -1632,5 +1632,24 @@
     "drive_file_id": "1E1IMvruK4B69RWeFGDlfap63UIL7e_1r",
     "drive_url": "https://drive.google.com/file/d/1E1IMvruK4B69RWeFGDlfap63UIL7e_1r/view?usp=drivesdk",
     "created_at": "2026-10-08T17:48:25.589Z"
+  },
+  {
+    "id": "6ca527a9-f4cf-4c9a-919b-268931b5c3dd",
+    "title": "",
+    "subject": "ECO3104C",
+    "course": "BA",
+    "level": "UG",
+    "semester": 3,
+    "year": 2025,
+    "paper_type": "MAJOR",
+    "paperType": "MAJOR",
+    "department_code": "ECO",
+    "department_name": "Economics",
+    "department": "Economics",
+    "status": "approved",
+    "filename": "ECO(MAJOR)ECO3104C3Sem2025.pdf",
+    "drive_file_id": "1Gu1rxTJzvMZuaKBCiLSYQ8XpiBJwQ7VC",
+    "drive_url": "https://drive.google.com/file/d/1Gu1rxTJzvMZuaKBCiLSYQ8XpiBJwQ7VC/view?usp=drivesdk",
+    "created_at": "2026-10-08T17:49:03.215Z"
   }
 ]
