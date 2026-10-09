@@ -2867,5 +2867,24 @@
     "drive_file_id": "1tNdhW7x-cy5kCLpjrqAIPr6RvJTZiP8S",
     "drive_url": "https://drive.google.com/file/d/1tNdhW7x-cy5kCLpjrqAIPr6RvJTZiP8S/view?usp=drivesdk",
     "created_at": "2026-10-09T03:14:59.984Z"
+  },
+  {
+    "id": "e3461e1a-fa0f-4582-bfdf-a5945b9388e0",
+    "title": "",
+    "subject": "HIS6204C",
+    "course": "BA",
+    "level": "UG",
+    "semester": 6,
+    "year": 2026,
+    "paper_type": "MAJOR",
+    "paperType": "MAJOR",
+    "department_code": "HIS",
+    "department_name": "History",
+    "department": "History",
+    "status": "approved",
+    "filename": "HIS(MAJOR)HIS6204C6Sem2026.pdf",
+    "drive_file_id": "17Zu0IzNQ9W8xMp-6gTXWCd4wTV_peYpA",
+    "drive_url": "https://drive.google.com/file/d/17Zu0IzNQ9W8xMp-6gTXWCd4wTV_peYpA/view?usp=drivesdk",
+    "created_at": "2026-10-09T03:15:28.623Z"
   }
 ]
