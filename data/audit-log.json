@@ -1,5 +1,21 @@
 [
   {
+    "id": "9fc6897e-70fb-4a57-b949-df7718a3d479",
+    "actor": "hritwikchoudhury.cse@gmail.com",
+    "action": "upload_paper",
+    "target": "MAT(MAJOR)MAT4304C4Sem2025.pdf",
+    "status": "success",
+    "metadata": {
+      "paper_id": "a1f11ef6-fb7f-4761-b594-58fe89916e28",
+      "filename": "MAT(MAJOR)MAT4304C4Sem2025.pdf",
+      "department": "Mathematics",
+      "department_code": "MAT",
+      "is_vac": false,
+      "drive_file_id": "118hXJ-APyPTqVeVwNmjzfti3OG6GmeaD"
+    },
+    "created_at": "2026-10-09T02:50:02.022Z"
+  },
+  {
     "id": "a34595d0-7b23-403b-af05-aab32a4235dc",
     "actor": "hritwikchoudhury.cse@gmail.com",
     "action": "upload_paper",
