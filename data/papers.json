@@ -2468,5 +2468,24 @@
     "drive_file_id": "18p5kxNQoO4ui6q25ODYthoqZQdEItCDK",
     "drive_url": "https://drive.google.com/file/d/18p5kxNQoO4ui6q25ODYthoqZQdEItCDK/view?usp=drivesdk",
     "created_at": "2026-10-09T03:00:42.195Z"
+  },
+  {
+    "id": "03f36459-95c4-4e84-9ca6-ae904e37c36b",
+    "title": "",
+    "subject": "ZOO4104C",
+    "course": "BSc",
+    "level": "UG",
+    "semester": 4,
+    "year": 2026,
+    "paper_type": "MAJOR",
+    "paperType": "MAJOR",
+    "department_code": "ZOO",
+    "department_name": "Zoology",
+    "department": "Zoology",
+    "status": "approved",
+    "filename": "ZOO(MAJOR)ZOO4104C4Sem2026.pdf",
+    "drive_file_id": "1kgx0NGuoiwvoOsGvauciCoa7TBpRkoiB",
+    "drive_url": "https://drive.google.com/file/d/1kgx0NGuoiwvoOsGvauciCoa7TBpRkoiB/view?usp=drivesdk",
+    "created_at": "2026-10-09T03:01:15.325Z"
   }
 ]
