@@ -3209,5 +3209,24 @@
     "drive_file_id": "1WvujakuSOhcIny-b3bS8fFCtRS8zs4tp",
     "drive_url": "https://drive.google.com/file/d/1WvujakuSOhcIny-b3bS8fFCtRS8zs4tp/view?usp=drivesdk",
     "created_at": "2026-10-09T15:21:41.727Z"
+  },
+  {
+    "id": "074e21ff-5938-420c-aba1-4eaa8f0ba071",
+    "title": "",
+    "subject": "COM2104C",
+    "course": "BCom",
+    "level": "UG",
+    "semester": 2,
+    "year": 2026,
+    "paper_type": "MAJOR",
+    "paperType": "MAJOR",
+    "department_code": "COM",
+    "department_name": "Commerce",
+    "department": "Commerce",
+    "status": "approved",
+    "filename": "COM(MAJOR)COM2104C2Sem2026.pdf",
+    "drive_file_id": "1FwkIPZANcSDqPrYW_YNH0Ddmmv7b2Qj_",
+    "drive_url": "https://drive.google.com/file/d/1FwkIPZANcSDqPrYW_YNH0Ddmmv7b2Qj_/view?usp=drivesdk",
+    "created_at": "2026-10-09T15:23:51.617Z"
   }
 ]
