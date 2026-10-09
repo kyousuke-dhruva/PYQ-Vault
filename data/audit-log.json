@@ -1,5 +1,21 @@
 [
   {
+    "id": "f6b33544-df25-4998-b4f1-d974c41d6027",
+    "actor": "hritwikchoudhury.cse@gmail.com",
+    "action": "upload_paper",
+    "target": "HIS(MAJOR)HIS4304C4Sem2025.pdf",
+    "status": "success",
+    "metadata": {
+      "paper_id": "2f71347a-40f9-4d88-97f5-d0ba148cbaf7",
+      "filename": "HIS(MAJOR)HIS4304C4Sem2025.pdf",
+      "department": "History",
+      "department_code": "HIS",
+      "is_vac": false,
+      "drive_file_id": "1a48TJzPSPN_LKdzuN7DwlIT1g6XfgnTK"
+    },
+    "created_at": "2026-10-09T02:47:50.201Z"
+  },
+  {
     "id": "117f7da8-0424-4922-8526-c79b604e2afd",
     "actor": "hritwikchoudhury.cse@gmail.com",
     "action": "upload_paper",
