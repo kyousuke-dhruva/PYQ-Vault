@@ -2449,5 +2449,24 @@
     "drive_file_id": "1h6EZrp2z1wLYMS4MI76BBmU1zfS4RIwO",
     "drive_url": "https://drive.google.com/file/d/1h6EZrp2z1wLYMS4MI76BBmU1zfS4RIwO/view?usp=drivesdk",
     "created_at": "2026-10-09T02:59:22.511Z"
+  },
+  {
+    "id": "6b5b3234-5dca-4e60-9021-6c86cec06ecf",
+    "title": "",
+    "subject": "POL4304C",
+    "course": "BA",
+    "level": "UG",
+    "semester": 4,
+    "year": 2026,
+    "paper_type": "MAJOR",
+    "paperType": "MAJOR",
+    "department_code": "POL",
+    "department_name": "Political Science",
+    "department": "Political Science",
+    "status": "approved",
+    "filename": "POL(MAJOR)POL4304C4Sem2026.pdf",
+    "drive_file_id": "18p5kxNQoO4ui6q25ODYthoqZQdEItCDK",
+    "drive_url": "https://drive.google.com/file/d/18p5kxNQoO4ui6q25ODYthoqZQdEItCDK/view?usp=drivesdk",
+    "created_at": "2026-10-09T03:00:42.195Z"
   }
 ]
