@@ -3152,5 +3152,24 @@
     "drive_file_id": "1kFxPIVAFGoWQv1qVbtLLKY9XJX0tXEXV",
     "drive_url": "https://drive.google.com/file/d/1kFxPIVAFGoWQv1qVbtLLKY9XJX0tXEXV/view?usp=drivesdk",
     "created_at": "2026-10-09T15:06:44.988Z"
+  },
+  {
+    "id": "8914a5d8-68f1-4ce2-b456-e413614358a9",
+    "title": "",
+    "subject": "SOC3204C",
+    "course": "BA",
+    "level": "UG",
+    "semester": 3,
+    "year": 2025,
+    "paper_type": "MAJOR",
+    "paperType": "MAJOR",
+    "department_code": "SOC",
+    "department_name": "Sociology",
+    "department": "Sociology",
+    "status": "approved",
+    "filename": "SOC(MAJOR)SOC3204C3Sem2025.pdf",
+    "drive_file_id": "1Jbzsnnv2672bFo7M02OrRcUh0NI-cjkn",
+    "drive_url": "https://drive.google.com/file/d/1Jbzsnnv2672bFo7M02OrRcUh0NI-cjkn/view?usp=drivesdk",
+    "created_at": "2026-10-09T15:08:19.129Z"
   }
 ]
