@@ -1,5 +1,21 @@
 [
   {
+    "id": "944aeed2-09e6-4637-bf08-68a55d02826f",
+    "actor": "hritwikchoudhury.cse@gmail.com",
+    "action": "upload_paper",
+    "target": "SOC(SEC)SOC2103SE2Sem2025.pdf",
+    "status": "success",
+    "metadata": {
+      "paper_id": "07473208-4c38-465d-b04d-0e44d9aecce1",
+      "filename": "SOC(SEC)SOC2103SE2Sem2025.pdf",
+      "department": "Sociology",
+      "department_code": "SOC",
+      "is_vac": false,
+      "drive_file_id": "1-gC6VeIk_c7FlaJq7IwaKCSW9RXSoD4Z"
+    },
+    "created_at": "2026-10-09T14:49:33.629Z"
+  },
+  {
     "id": "5f98a6df-7ae3-4c0b-acb0-3213bc0172d0",
     "actor": "hritwikchoudhury.cse@gmail.com",
     "action": "upload_paper",
