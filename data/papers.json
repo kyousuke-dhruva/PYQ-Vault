@@ -2335,5 +2335,24 @@
     "drive_file_id": "1SvCI9KhF17-teTlI8tSgJSdpVN6eYMur",
     "drive_url": "https://drive.google.com/file/d/1SvCI9KhF17-teTlI8tSgJSdpVN6eYMur/view?usp=drivesdk",
     "created_at": "2026-10-09T02:55:37.815Z"
+  },
+  {
+    "id": "5a50d1d9-f1ee-46d5-888c-4c4ac19739d8",
+    "title": "",
+    "subject": "BOT4204C",
+    "course": "BSc",
+    "level": "UG",
+    "semester": 4,
+    "year": 2026,
+    "paper_type": "MAJOR",
+    "paperType": "MAJOR",
+    "department_code": "BOT",
+    "department_name": "Botany",
+    "department": "Botany",
+    "status": "approved",
+    "filename": "BOT(MAJOR)BOT4204C4Sem2026.pdf",
+    "drive_file_id": "1n5HUnqCs812CSi3pLbitdMM6qb2_VTo3",
+    "drive_url": "https://drive.google.com/file/d/1n5HUnqCs812CSi3pLbitdMM6qb2_VTo3/view?usp=drivesdk",
+    "created_at": "2026-10-09T02:56:16.360Z"
   }
 ]
