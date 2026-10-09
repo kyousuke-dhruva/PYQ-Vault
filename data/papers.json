@@ -3114,5 +3114,24 @@
     "drive_file_id": "1HeBjdfnrJRmc9tKiyLSppUcI0kiU2_py",
     "drive_url": "https://drive.google.com/file/d/1HeBjdfnrJRmc9tKiyLSppUcI0kiU2_py/view?usp=drivesdk",
     "created_at": "2026-10-09T14:47:13.027Z"
+  },
+  {
+    "id": "07473208-4c38-465d-b04d-0e44d9aecce1",
+    "title": "",
+    "subject": "SOC2103SE",
+    "course": "BA",
+    "level": "UG",
+    "semester": 2,
+    "year": 2025,
+    "paper_type": "SEC",
+    "paperType": "SEC",
+    "department_code": "SOC",
+    "department_name": "Sociology",
+    "department": "Sociology",
+    "status": "approved",
+    "filename": "SOC(SEC)SOC2103SE2Sem2025.pdf",
+    "drive_file_id": "1-gC6VeIk_c7FlaJq7IwaKCSW9RXSoD4Z",
+    "drive_url": "https://drive.google.com/file/d/1-gC6VeIk_c7FlaJq7IwaKCSW9RXSoD4Z/view?usp=drivesdk",
+    "created_at": "2026-10-09T14:49:32.322Z"
   }
 ]
