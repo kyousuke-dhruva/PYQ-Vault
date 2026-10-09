@@ -3247,5 +3247,24 @@
     "drive_file_id": "19X3GPylP_aoY4mFa1QiofKuR8heMLVOm",
     "drive_url": "https://drive.google.com/file/d/19X3GPylP_aoY4mFa1QiofKuR8heMLVOm/view?usp=drivesdk",
     "created_at": "2026-10-09T15:24:49.738Z"
+  },
+  {
+    "id": "da87b955-56af-4fcc-987a-ba909e8adcef",
+    "title": "",
+    "subject": "COM2104M",
+    "course": "BCom",
+    "level": "UG",
+    "semester": 2,
+    "year": 2026,
+    "paper_type": "MINOR",
+    "paperType": "MINOR",
+    "department_code": "COM",
+    "department_name": "Commerce",
+    "department": "Commerce",
+    "status": "approved",
+    "filename": "COM(MINOR)COM2104M2Sem2026.pdf",
+    "drive_file_id": "1xjHv0RXVt4JMyz1PacDFYfX0-RE15k2R",
+    "drive_url": "https://drive.google.com/file/d/1xjHv0RXVt4JMyz1PacDFYfX0-RE15k2R/view?usp=drivesdk",
+    "created_at": "2026-10-09T15:25:26.011Z"
   }
 ]
