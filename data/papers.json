@@ -2810,5 +2810,24 @@
     "drive_file_id": "11QFYOgRZqV0cHv-W0LNIU8-Uq4p7fhRL",
     "drive_url": "https://drive.google.com/file/d/11QFYOgRZqV0cHv-W0LNIU8-Uq4p7fhRL/view?usp=drivesdk",
     "created_at": "2026-10-09T03:12:57.443Z"
+  },
+  {
+    "id": "a9700f79-b813-4cd0-875e-0215151cd8ba",
+    "title": "",
+    "subject": "POL5304C",
+    "course": "BA",
+    "level": "UG",
+    "semester": 5,
+    "year": 2025,
+    "paper_type": "MAJOR",
+    "paperType": "MAJOR",
+    "department_code": "POL",
+    "department_name": "Political Science",
+    "department": "Political Science",
+    "status": "approved",
+    "filename": "POL(MAJOR)POL5304C5Sem2025.pdf",
+    "drive_file_id": "15ORz01QMpE3H8OqCvIVxpRd8CJ_kIuya",
+    "drive_url": "https://drive.google.com/file/d/15ORz01QMpE3H8OqCvIVxpRd8CJ_kIuya/view?usp=drivesdk",
+    "created_at": "2026-10-09T03:13:36.619Z"
   }
 ]
