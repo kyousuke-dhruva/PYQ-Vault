@@ -1,5 +1,21 @@
 [
   {
+    "id": "1a88a3f8-4bea-414f-b041-c95b3637d7af",
+    "actor": "hritwikchoudhury.cse@gmail.com",
+    "action": "upload_paper",
+    "target": "COM(MAJOR)COM1104C1Sem2025.pdf",
+    "status": "success",
+    "metadata": {
+      "paper_id": "e0f3a3d6-eae6-4d58-bf22-0c6622666109",
+      "filename": "COM(MAJOR)COM1104C1Sem2025.pdf",
+      "department": "Commerce",
+      "department_code": "COM",
+      "is_vac": false,
+      "drive_file_id": "1WvujakuSOhcIny-b3bS8fFCtRS8zs4tp"
+    },
+    "created_at": "2026-10-09T15:21:43.113Z"
+  },
+  {
     "id": "87f5f8ba-95f8-4d3a-a5d8-a84e8063da58",
     "actor": "hritwikchoudhury.cse@gmail.com",
     "action": "upload_paper",
