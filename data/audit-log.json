@@ -1,5 +1,21 @@
 [
   {
+    "id": "e0ddba19-b589-4fe4-8be1-2170dff5bc46",
+    "actor": "hritwikchoudhury.cse@gmail.com",
+    "action": "upload_paper",
+    "target": "GGY(MAJOR)GGY4204C4Sem2026.pdf",
+    "status": "success",
+    "metadata": {
+      "paper_id": "a9007dfc-2c74-45ee-ad16-87ac7121dbad",
+      "filename": "GGY(MAJOR)GGY4204C4Sem2026.pdf",
+      "department": "Geography",
+      "department_code": "GGY",
+      "is_vac": false,
+      "drive_file_id": "1F0BfYg_3hpKIafq8tUV_Ge0Y3SiFU2vm"
+    },
+    "created_at": "2026-10-09T02:57:55.180Z"
+  },
+  {
     "id": "07d40acc-6abf-4339-9dd5-912de715cd98",
     "actor": "hritwikchoudhury.cse@gmail.com",
     "action": "upload_paper",
