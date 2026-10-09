@@ -2525,5 +2525,24 @@
     "drive_file_id": "1kFseNtiy_Zn5wylKR9AsLQnQNTsrBi1u",
     "drive_url": "https://drive.google.com/file/d/1kFseNtiy_Zn5wylKR9AsLQnQNTsrBi1u/view?usp=drivesdk",
     "created_at": "2026-10-09T03:02:22.845Z"
+  },
+  {
+    "id": "ef7b7aeb-c0ed-475b-bc69-14ce8d151afe",
+    "title": "",
+    "subject": "HIS4104M",
+    "course": "BA",
+    "level": "UG",
+    "semester": 4,
+    "year": 2025,
+    "paper_type": "MINOR",
+    "paperType": "MINOR",
+    "department_code": "HIS",
+    "department_name": "History",
+    "department": "History",
+    "status": "approved",
+    "filename": "HIS(MINOR)HIS4104M4Sem2025.pdf",
+    "drive_file_id": "1hOdrtPvADrA7vxk2SUfZUUfrl2kbzuOU",
+    "drive_url": "https://drive.google.com/file/d/1hOdrtPvADrA7vxk2SUfZUUfrl2kbzuOU/view?usp=drivesdk",
+    "created_at": "2026-10-09T03:03:09.960Z"
   }
 ]
