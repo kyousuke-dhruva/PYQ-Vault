@@ -1,5 +1,21 @@
 [
   {
+    "id": "f3a3449e-d34f-4caa-90c6-357ce1a4db43",
+    "actor": "hritwikchoudhury.cse@gmail.com",
+    "action": "upload_paper",
+    "target": "VAC(VAC)VAC21022Sem2024.pdf",
+    "status": "success",
+    "metadata": {
+      "paper_id": "2eca297b-2eca-4a35-8068-a8e64317495e",
+      "filename": "VAC(VAC)VAC21022Sem2024.pdf",
+      "department": "VAC",
+      "department_code": "VAC",
+      "is_vac": true,
+      "drive_file_id": "1dNLf62z9oan5Utm53ApTPCHnmtlwNkdX"
+    },
+    "created_at": "2026-10-09T03:23:56.830Z"
+  },
+  {
     "id": "986e8267-84d6-47ad-a2c4-4045bfc3416b",
     "actor": "hritwikchoudhury.cse@gmail.com",
     "action": "upload_paper",
