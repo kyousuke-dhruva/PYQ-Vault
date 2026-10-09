@@ -2601,5 +2601,24 @@
     "drive_file_id": "1tQj9St6CldoGmyreElg2pu70BCxLCgeH",
     "drive_url": "https://drive.google.com/file/d/1tQj9St6CldoGmyreElg2pu70BCxLCgeH/view?usp=drivesdk",
     "created_at": "2026-10-09T03:05:25.836Z"
+  },
+  {
+    "id": "8009b843-b326-4363-bb3e-dd20503deb88",
+    "title": "",
+    "subject": "ECO4104M4204M",
+    "course": "BA",
+    "level": "UG",
+    "semester": 4,
+    "year": 2026,
+    "paper_type": "MINOR",
+    "paperType": "MINOR",
+    "department_code": "ECO",
+    "department_name": "Economics",
+    "department": "Economics",
+    "status": "approved",
+    "filename": "ECO(MINOR)ECO4104M4204M4Sem2026.pdf",
+    "drive_file_id": "1F-Y4T3ZXjeKSZXa76Q7j6-hoUJucOH-p",
+    "drive_url": "https://drive.google.com/file/d/1F-Y4T3ZXjeKSZXa76Q7j6-hoUJucOH-p/view?usp=drivesdk",
+    "created_at": "2026-10-09T03:06:01.823Z"
   }
 ]
