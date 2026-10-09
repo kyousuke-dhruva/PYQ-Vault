@@ -2278,5 +2278,24 @@
     "drive_file_id": "1Okc9yP9ixIQ5ucYRzdsVKllbO767lois",
     "drive_url": "https://drive.google.com/file/d/1Okc9yP9ixIQ5ucYRzdsVKllbO767lois/view?usp=drivesdk",
     "created_at": "2026-10-09T02:50:40.956Z"
+  },
+  {
+    "id": "ce8f9e25-fa87-4ea0-8aec-1c9e1ad40c9e",
+    "title": "",
+    "subject": "POL4204C",
+    "course": "BA",
+    "level": "UG",
+    "semester": 4,
+    "year": 2025,
+    "paper_type": "MAJOR",
+    "paperType": "MAJOR",
+    "department_code": "POL",
+    "department_name": "Political Science",
+    "department": "Political Science",
+    "status": "approved",
+    "filename": "POL(MAJOR)POL4204C4Sem2025.pdf",
+    "drive_file_id": "1hj-45_Y_Hx8tqaU5py3nzNQ1ww4LQ4UA",
+    "drive_url": "https://drive.google.com/file/d/1hj-45_Y_Hx8tqaU5py3nzNQ1ww4LQ4UA/view?usp=drivesdk",
+    "created_at": "2026-10-09T02:51:22.841Z"
   }
 ]
