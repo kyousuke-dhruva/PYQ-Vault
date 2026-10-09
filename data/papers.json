@@ -3190,5 +3190,24 @@
     "drive_file_id": "1Z0Az2fKJEyD5OsLI96dHqlp6G8Rf92Fq",
     "drive_url": "https://drive.google.com/file/d/1Z0Az2fKJEyD5OsLI96dHqlp6G8Rf92Fq/view?usp=drivesdk",
     "created_at": "2026-10-09T15:09:41.708Z"
+  },
+  {
+    "id": "e0f3a3d6-eae6-4d58-bf22-0c6622666109",
+    "title": "",
+    "subject": "COM1104C",
+    "course": "BCom",
+    "level": "UG",
+    "semester": 1,
+    "year": 2025,
+    "paper_type": "MAJOR",
+    "paperType": "MAJOR",
+    "department_code": "COM",
+    "department_name": "Commerce",
+    "department": "Commerce",
+    "status": "approved",
+    "filename": "COM(MAJOR)COM1104C1Sem2025.pdf",
+    "drive_file_id": "1WvujakuSOhcIny-b3bS8fFCtRS8zs4tp",
+    "drive_url": "https://drive.google.com/file/d/1WvujakuSOhcIny-b3bS8fFCtRS8zs4tp/view?usp=drivesdk",
+    "created_at": "2026-10-09T15:21:41.727Z"
   }
 ]
