@@ -1,5 +1,21 @@
 [
   {
+    "id": "291c8424-d8d7-4b65-b71c-054f1adbf8a1",
+    "actor": "hritwikchoudhury.cse@gmail.com",
+    "action": "upload_paper",
+    "target": "STA(MINOR)STA4104M4Sem2026.pdf",
+    "status": "success",
+    "metadata": {
+      "paper_id": "e543f5e0-2798-4f8f-9c12-d5d152c15059",
+      "filename": "STA(MINOR)STA4104M4Sem2026.pdf",
+      "department": "Statistics",
+      "department_code": "STA",
+      "is_vac": false,
+      "drive_file_id": "11pHN4UL4NwyD0K6nswODSlpaKqhhPEnI"
+    },
+    "created_at": "2026-10-09T03:06:42.431Z"
+  },
+  {
     "id": "dd7ddaf9-7ef7-4851-be34-39bc73337b59",
     "actor": "hritwikchoudhury.cse@gmail.com",
     "action": "upload_paper",
