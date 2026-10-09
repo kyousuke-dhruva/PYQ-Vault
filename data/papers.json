@@ -2905,5 +2905,24 @@
     "drive_file_id": "1_g3iHuepxQdO8N_YzlrfgaL_EISVdh0u",
     "drive_url": "https://drive.google.com/file/d/1_g3iHuepxQdO8N_YzlrfgaL_EISVdh0u/view?usp=drivesdk",
     "created_at": "2026-10-09T03:19:49.617Z"
+  },
+  {
+    "id": "1374ab3c-6201-4171-9f92-3cdb0b4f8551",
+    "title": "",
+    "subject": "VAC1202",
+    "course": "BA",
+    "level": "UG",
+    "semester": 1,
+    "year": 2024,
+    "paper_type": "VAC",
+    "paperType": "VAC",
+    "department_code": "VAC",
+    "department_name": "VAC",
+    "department": "VAC",
+    "status": "approved",
+    "filename": "VAC(VAC)VAC12021Sem2024.pdf",
+    "drive_file_id": "1cSBMP14ae_wC_-veT_V6S0oDksV3sCNR",
+    "drive_url": "https://drive.google.com/file/d/1cSBMP14ae_wC_-veT_V6S0oDksV3sCNR/view?usp=drivesdk",
+    "created_at": "2026-10-09T03:21:44.531Z"
   }
 ]
