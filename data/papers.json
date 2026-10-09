@@ -3228,5 +3228,24 @@
     "drive_file_id": "1FwkIPZANcSDqPrYW_YNH0Ddmmv7b2Qj_",
     "drive_url": "https://drive.google.com/file/d/1FwkIPZANcSDqPrYW_YNH0Ddmmv7b2Qj_/view?usp=drivesdk",
     "created_at": "2026-10-09T15:23:51.617Z"
+  },
+  {
+    "id": "bffc6c62-e55e-4a52-85d0-9216898e7f97",
+    "title": "",
+    "subject": "COM1104M",
+    "course": "BCom",
+    "level": "UG",
+    "semester": 1,
+    "year": 2025,
+    "paper_type": "MINOR",
+    "paperType": "MINOR",
+    "department_code": "COM",
+    "department_name": "Commerce",
+    "department": "Commerce",
+    "status": "approved",
+    "filename": "COM(MINOR)COM1104M1Sem2025.pdf",
+    "drive_file_id": "19X3GPylP_aoY4mFa1QiofKuR8heMLVOm",
+    "drive_url": "https://drive.google.com/file/d/19X3GPylP_aoY4mFa1QiofKuR8heMLVOm/view?usp=drivesdk",
+    "created_at": "2026-10-09T15:24:49.738Z"
   }
 ]
