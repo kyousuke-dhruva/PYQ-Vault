@@ -2183,5 +2183,24 @@
     "drive_file_id": "1aXFlUPAbXYj8NIgf1l79aVEp0Uo208gN",
     "drive_url": "https://drive.google.com/file/d/1aXFlUPAbXYj8NIgf1l79aVEp0Uo208gN/view?usp=drivesdk",
     "created_at": "2026-10-09T02:46:51.034Z"
+  },
+  {
+    "id": "2f71347a-40f9-4d88-97f5-d0ba148cbaf7",
+    "title": "",
+    "subject": "HIS4304C",
+    "course": "BA",
+    "level": "UG",
+    "semester": 4,
+    "year": 2025,
+    "paper_type": "MAJOR",
+    "paperType": "MAJOR",
+    "department_code": "HIS",
+    "department_name": "History",
+    "department": "History",
+    "status": "approved",
+    "filename": "HIS(MAJOR)HIS4304C4Sem2025.pdf",
+    "drive_file_id": "1a48TJzPSPN_LKdzuN7DwlIT1g6XfgnTK",
+    "drive_url": "https://drive.google.com/file/d/1a48TJzPSPN_LKdzuN7DwlIT1g6XfgnTK/view?usp=drivesdk",
+    "created_at": "2026-10-09T02:47:48.898Z"
   }
 ]
