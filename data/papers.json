@@ -3076,5 +3076,24 @@
     "drive_file_id": "1FZtTyybEtxuZh4npijF0vNWKRZHCfehY",
     "drive_url": "https://drive.google.com/file/d/1FZtTyybEtxuZh4npijF0vNWKRZHCfehY/view?usp=drivesdk",
     "created_at": "2026-10-09T14:40:37.960Z"
+  },
+  {
+    "id": "1cd26410-dfa0-420f-afcb-ef3413620d8e",
+    "title": "",
+    "subject": "SOC1103SE",
+    "course": "BA",
+    "level": "UG",
+    "semester": 1,
+    "year": 2024,
+    "paper_type": "SEC",
+    "paperType": "SEC",
+    "department_code": "SOC",
+    "department_name": "Sociology",
+    "department": "Sociology",
+    "status": "approved",
+    "filename": "SOC(SEC)SOC1103SE1Sem2024.pdf",
+    "drive_file_id": "1GvGi6bdinLFeEBvowwVZ08TTZVq1nB6l",
+    "drive_url": "https://drive.google.com/file/d/1GvGi6bdinLFeEBvowwVZ08TTZVq1nB6l/view?usp=drivesdk",
+    "created_at": "2026-10-09T14:41:21.864Z"
   }
 ]
