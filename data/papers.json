@@ -2639,5 +2639,24 @@
     "drive_file_id": "11pHN4UL4NwyD0K6nswODSlpaKqhhPEnI",
     "drive_url": "https://drive.google.com/file/d/11pHN4UL4NwyD0K6nswODSlpaKqhhPEnI/view?usp=drivesdk",
     "created_at": "2026-10-09T03:06:41.279Z"
+  },
+  {
+    "id": "a67e8056-e06a-4a8e-b703-4b1376dfd25d",
+    "title": "",
+    "subject": "ZOO4104M4204M",
+    "course": "BSc",
+    "level": "UG",
+    "semester": 4,
+    "year": 2026,
+    "paper_type": "MINOR",
+    "paperType": "MINOR",
+    "department_code": "ZOO",
+    "department_name": "Zoology",
+    "department": "Zoology",
+    "status": "approved",
+    "filename": "ZOO(MINOR)ZOO4104M4204M4Sem2026.pdf",
+    "drive_file_id": "1S83Q0Gz2_D3dwBbxPqlS2fsOA6M_yZG6",
+    "drive_url": "https://drive.google.com/file/d/1S83Q0Gz2_D3dwBbxPqlS2fsOA6M_yZG6/view?usp=drivesdk",
+    "created_at": "2026-10-09T03:07:28.766Z"
   }
 ]
