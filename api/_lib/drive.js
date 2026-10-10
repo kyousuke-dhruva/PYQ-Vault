@@ -1,4 +1,4 @@
-﻿const SCOPE = "https://www.googleapis.com/auth/drive";
+const SCOPE = "https://www.googleapis.com/auth/drive";
 
 const TOKEN_URL = "https://oauth2.googleapis.com/token";
 
@@ -295,15 +295,40 @@ export async function moveFile(fileId, parentId) {
 export async function fileExists(fileId) {
   if (!fileId) return false;
 
+  const debugIds = new Set([
+    '1pc4JgXKdUOFFwIs99wVPsXWMR8muGl39',
+    '1IZkSb6zPEtzfsYYn1objEfN_XB5vMmZf',
+    '1Y23SPYFBJgoIrgACo1tUjjoGgw3b-HmS',
+    '1SmFuOhS4mjygIE-9C_9rBINpYKd0PIF3'
+  ]);
+
   try {
     const response = await request(
-      `/files/${encodeURIComponent(fileId)}?fields=id,trashed`
+      `/files/${encodeURIComponent(fileId)}?fields=id,name,trashed`
     );
 
     const data = await response.json();
+    const exists = Boolean(data.id) && data.trashed !== true;
 
-    return Boolean(data.id) && data.trashed !== true;
-  } catch {
+    if (debugIds.has(fileId)) {
+      console.log('DRIVE_FILE_DIAGNOSTIC', {
+        fileId,
+        exists,
+        returnedId: data.id || null,
+        name: data.name || null,
+        trashed: data.trashed ?? null
+      });
+    }
+
+    return exists;
+  } catch (error) {
+    if (debugIds.has(fileId)) {
+      console.error('DRIVE_FILE_DIAGNOSTIC_FAILED', {
+        fileId,
+        error: error.message
+      });
+    }
+
     return false;
   }
 }
