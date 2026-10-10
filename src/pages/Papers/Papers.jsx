@@ -1,4 +1,4 @@
-import {SlidersHorizontal} from "lucide-react";
+Ôªøimport {SlidersHorizontal} from "lucide-react";
 import {useEffect,useMemo,useState} from "react";
 import {useSearchParams} from "react-router-dom";
 import PaperCard from "../../components/cards/PaperCard";
@@ -82,7 +82,7 @@ export default function Papers(){
   const title=
     filters.department ||
     (filters.search
-      ? `Search results for ì${filters.search}î`
+      ? `Search results for ‚Äú${filters.search}‚Äù`
       : "All Papers");
 
   return (
