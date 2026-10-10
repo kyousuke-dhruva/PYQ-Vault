@@ -1,5 +1,21 @@
 [
   {
+    "id": "86e92f05-9564-4268-bbde-15099a0d2f1d",
+    "actor": "cse.dhrubajyotidas@gmail.com",
+    "action": "upload_paper",
+    "target": "CSE(SEC-MID-SEM)CSE3103SE3Sem2026.pdf",
+    "status": "success",
+    "metadata": {
+      "paper_id": "1517d9fe-7644-4b04-8689-e8f31728a828",
+      "filename": "CSE(SEC-MID-SEM)CSE3103SE3Sem2026.pdf",
+      "department": "Computer Science & Engineering",
+      "department_code": "CSE",
+      "is_vac": false,
+      "drive_file_id": "15ObYmhggcOyxIKBwG7W140snQqrHpV7b"
+    },
+    "created_at": "2026-10-10T15:18:07.644Z"
+  },
+  {
     "id": "55456f09-7cf8-48b1-b22f-2d2901c0adc0",
     "actor": "hritwikchoudhury.cse@gmail.com",
     "action": "upload_paper",
