@@ -3247,5 +3247,24 @@
     "drive_file_id": "1DT4zzpZoaQGjIdXLAZI81uq0BA_mc5O2",
     "drive_url": "https://drive.google.com/file/d/1DT4zzpZoaQGjIdXLAZI81uq0BA_mc5O2/view?usp=drivesdk",
     "created_at": "2026-10-11T05:30:25.246Z"
+  },
+  {
+    "id": "c6326695-e8b4-45a7-82a5-45581bd2759e",
+    "title": "",
+    "subject": "SKT1103SE",
+    "course": "BA",
+    "level": "UG",
+    "semester": 1,
+    "year": 2024,
+    "paper_type": "SEC",
+    "paperType": "SEC",
+    "department_code": "SKT",
+    "department_name": "Sanskrit",
+    "department": "Sanskrit",
+    "status": "approved",
+    "filename": "SKT(SEC)SKT1103SE1Sem2024.pdf",
+    "drive_file_id": "1134bgU4VibLZGDeS7N3M1rFo-ynStlcp",
+    "drive_url": "https://drive.google.com/file/d/1134bgU4VibLZGDeS7N3M1rFo-ynStlcp/view?usp=drivesdk",
+    "created_at": "2026-10-11T05:32:50.522Z"
   }
 ]
