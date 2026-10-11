@@ -3380,5 +3380,24 @@
     "drive_file_id": "1OEZlkz05tKs2aKX8bj23fv6oPHVx87va",
     "drive_url": "https://drive.google.com/file/d/1OEZlkz05tKs2aKX8bj23fv6oPHVx87va/view?usp=drivesdk",
     "created_at": "2026-10-11T05:40:52.971Z"
+  },
+  {
+    "id": "75bfca9d-8d15-4495-bb27-02f8c39b5f58",
+    "title": "",
+    "subject": "SKT3103SE",
+    "course": "BA",
+    "level": "UG",
+    "semester": 2,
+    "year": 2025,
+    "paper_type": "SEC",
+    "paperType": "SEC",
+    "department_code": "SKT",
+    "department_name": "Sanskrit",
+    "department": "Sanskrit",
+    "status": "approved",
+    "filename": "SKT(SEC)SKT3103SE2Sem2025.pdf",
+    "drive_file_id": "1N0gTZOnox0lqckaHFKaKjTVLHNaJiIOy",
+    "drive_url": "https://drive.google.com/file/d/1N0gTZOnox0lqckaHFKaKjTVLHNaJiIOy/view?usp=drivesdk",
+    "created_at": "2026-10-11T05:41:41.407Z"
   }
 ]
