@@ -3608,5 +3608,24 @@
     "drive_file_id": "18dYysMPHINLQR5KMhcV7R291gtrrA_w4",
     "drive_url": "https://drive.google.com/file/d/18dYysMPHINLQR5KMhcV7R291gtrrA_w4/view?usp=drivesdk",
     "created_at": "2026-10-11T05:52:53.114Z"
+  },
+  {
+    "id": "a86bc117-7517-4ee5-af56-5e0e67f0d791",
+    "title": "",
+    "subject": "SOC4104C",
+    "course": "BA",
+    "level": "UG",
+    "semester": 4,
+    "year": 2026,
+    "paper_type": "MAJOR",
+    "paperType": "MAJOR",
+    "department_code": "SOC",
+    "department_name": "Sociology",
+    "department": "Sociology",
+    "status": "approved",
+    "filename": "SOC(MAJOR)SOC4104C4Sem2026.pdf",
+    "drive_file_id": "1U6y1hc7MtL9NfwTnFOpKDmT38-BTr6l5",
+    "drive_url": "https://drive.google.com/file/d/1U6y1hc7MtL9NfwTnFOpKDmT38-BTr6l5/view?usp=drivesdk",
+    "created_at": "2026-10-11T05:53:31.842Z"
   }
 ]
