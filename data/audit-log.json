@@ -1,5 +1,21 @@
 [
   {
+    "id": "d074a83d-c5eb-4327-b23e-b40dbd0368cd",
+    "actor": "hritwikchoudhury.cse@gmail.com",
+    "action": "upload_paper",
+    "target": "ZOO(MAJOR-MID-SEM)ZOO4304C4Sem2025.pdf",
+    "status": "success",
+    "metadata": {
+      "paper_id": "ddfed7c9-2d70-4f4b-90b9-1f82c5616e15",
+      "filename": "ZOO(MAJOR-MID-SEM)ZOO4304C4Sem2025.pdf",
+      "department": "Zoology",
+      "department_code": "ZOO",
+      "is_vac": false,
+      "drive_file_id": "1Z5-sjjGWQHLg4mfGo9teEScfw40KKnHQ"
+    },
+    "created_at": "2026-10-11T05:49:41.682Z"
+  },
+  {
     "id": "ac925bc1-d882-417e-9ede-797f489b44ca",
     "actor": "hritwikchoudhury.cse@gmail.com",
     "action": "upload_paper",
