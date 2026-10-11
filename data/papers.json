@@ -3209,5 +3209,24 @@
     "drive_file_id": "15ObYmhggcOyxIKBwG7W140snQqrHpV7b",
     "drive_url": "https://drive.google.com/file/d/15ObYmhggcOyxIKBwG7W140snQqrHpV7b/view?usp=drivesdk",
     "created_at": "2026-10-10T15:18:06.363Z"
+  },
+  {
+    "id": "d8302ebc-a2d8-4f9e-8376-0377ffec78db",
+    "title": "",
+    "subject": "SOC1104C",
+    "course": "BA",
+    "level": "UG",
+    "semester": 1,
+    "year": 2025,
+    "paper_type": "MAJOR",
+    "paperType": "MAJOR",
+    "department_code": "SOC",
+    "department_name": "Sociology",
+    "department": "Sociology",
+    "status": "approved",
+    "filename": "SOC(MAJOR)SOC1104C1Sem2025.pdf",
+    "drive_file_id": "1zMgAY_Mp6xsdK4AFkHxgrfAKnUTzAUoW",
+    "drive_url": "https://drive.google.com/file/d/1zMgAY_Mp6xsdK4AFkHxgrfAKnUTzAUoW/view?usp=drivesdk",
+    "created_at": "2026-10-11T05:29:05.312Z"
   }
 ]
