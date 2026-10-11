@@ -3342,5 +3342,24 @@
     "drive_file_id": "1jDAPkV5EmxOA9QDXHxP9iPreGabtaMWb",
     "drive_url": "https://drive.google.com/file/d/1jDAPkV5EmxOA9QDXHxP9iPreGabtaMWb/view?usp=drivesdk",
     "created_at": "2026-10-11T05:36:52.434Z"
+  },
+  {
+    "id": "ebe76f6c-afd7-4a16-87a1-d6ba23940962",
+    "title": "",
+    "subject": "SKT3104C",
+    "course": "BA",
+    "level": "UG",
+    "semester": 2,
+    "year": 2025,
+    "paper_type": "MAJOR",
+    "paperType": "MAJOR",
+    "department_code": "SKT",
+    "department_name": "Sanskrit",
+    "department": "Sanskrit",
+    "status": "approved",
+    "filename": "SKT(MAJOR)SKT3104C2Sem2025.pdf",
+    "drive_file_id": "1IuK31HEvEDvy36iEy5VbdaYlTLSb-Jfc",
+    "drive_url": "https://drive.google.com/file/d/1IuK31HEvEDvy36iEy5VbdaYlTLSb-Jfc/view?usp=drivesdk",
+    "created_at": "2026-10-11T05:37:52.798Z"
   }
 ]
