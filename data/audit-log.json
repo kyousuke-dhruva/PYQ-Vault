@@ -1,5 +1,21 @@
 [
   {
+    "id": "2e4d4f83-3de5-4426-bc42-3e45da1040bd",
+    "actor": "hritwikchoudhury.cse@gmail.com",
+    "action": "upload_paper",
+    "target": "SKT(MAJOR)SKT3204C2Sem2025.pdf",
+    "status": "success",
+    "metadata": {
+      "paper_id": "bf1f107f-bb87-42be-a205-081c34866f4f",
+      "filename": "SKT(MAJOR)SKT3204C2Sem2025.pdf",
+      "department": "Sanskrit",
+      "department_code": "SKT",
+      "is_vac": false,
+      "drive_file_id": "1OEZlkz05tKs2aKX8bj23fv6oPHVx87va"
+    },
+    "created_at": "2026-10-11T05:40:54.270Z"
+  },
+  {
     "id": "fe9fc1f3-ea1f-4fe8-b43f-ec830e5acc38",
     "actor": "hritwikchoudhury.cse@gmail.com",
     "action": "upload_paper",
