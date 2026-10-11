@@ -1,5 +1,21 @@
 [
   {
+    "id": "1587e6bb-881a-46a9-82ed-812c88a45b95",
+    "actor": "hritwikchoudhury.cse@gmail.com",
+    "action": "upload_paper",
+    "target": "ENG(AEC)ENG4102AE4Sem2025.pdf",
+    "status": "success",
+    "metadata": {
+      "paper_id": "9b35af21-153c-410c-9279-d14be11b72dd",
+      "filename": "ENG(AEC)ENG4102AE4Sem2025.pdf",
+      "department": "English",
+      "department_code": "ENG",
+      "is_vac": false,
+      "drive_file_id": "18dYysMPHINLQR5KMhcV7R291gtrrA_w4"
+    },
+    "created_at": "2026-10-11T05:52:54.245Z"
+  },
+  {
     "id": "cb638801-5f97-4467-bb55-e4c4137cea26",
     "actor": "hritwikchoudhury.cse@gmail.com",
     "action": "upload_paper",
