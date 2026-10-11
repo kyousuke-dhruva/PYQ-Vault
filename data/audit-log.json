@@ -1,5 +1,21 @@
 [
   {
+    "id": "71a27758-16b9-4d9e-88c2-2d2b379f859f",
+    "actor": "hritwikchoudhury.cse@gmail.com",
+    "action": "upload_paper",
+    "target": "SOC(MAJOR)SOC4304C4Sem2026.pdf",
+    "status": "success",
+    "metadata": {
+      "paper_id": "d08ecb62-65d7-40ff-843a-b1ce26b193bb",
+      "filename": "SOC(MAJOR)SOC4304C4Sem2026.pdf",
+      "department": "Sociology",
+      "department_code": "SOC",
+      "is_vac": false,
+      "drive_file_id": "11r8UI9kGOEanAN9WDl8jnK63mR3kWO5-"
+    },
+    "created_at": "2026-10-11T05:54:20.029Z"
+  },
+  {
     "id": "e8e2d229-a812-47aa-a16a-ea5ad31ea379",
     "actor": "hritwikchoudhury.cse@gmail.com",
     "action": "upload_paper",
