@@ -3589,5 +3589,24 @@
     "drive_file_id": "1enEtg9EXI7gEdG6yiaksLTBmTdVWSMNl",
     "drive_url": "https://drive.google.com/file/d/1enEtg9EXI7gEdG6yiaksLTBmTdVWSMNl/view?usp=drivesdk",
     "created_at": "2026-10-11T05:52:07.452Z"
+  },
+  {
+    "id": "9b35af21-153c-410c-9279-d14be11b72dd",
+    "title": "",
+    "subject": "ENG4102AE",
+    "course": "BA",
+    "level": "UG",
+    "semester": 4,
+    "year": 2025,
+    "paper_type": "AEC",
+    "paperType": "AEC",
+    "department_code": "ENG",
+    "department_name": "English",
+    "department": "English",
+    "status": "approved",
+    "filename": "ENG(AEC)ENG4102AE4Sem2025.pdf",
+    "drive_file_id": "18dYysMPHINLQR5KMhcV7R291gtrrA_w4",
+    "drive_url": "https://drive.google.com/file/d/18dYysMPHINLQR5KMhcV7R291gtrrA_w4/view?usp=drivesdk",
+    "created_at": "2026-10-11T05:52:53.114Z"
   }
 ]
