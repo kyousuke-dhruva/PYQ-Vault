@@ -3418,5 +3418,24 @@
     "drive_file_id": "1kN42C89X4_pZlQyWYc9Bg100VIRr-C52",
     "drive_url": "https://drive.google.com/file/d/1kN42C89X4_pZlQyWYc9Bg100VIRr-C52/view?usp=drivesdk",
     "created_at": "2026-10-11T05:46:16.658Z"
+  },
+  {
+    "id": "1262977e-635e-4f0e-9612-52f0b5a7a911",
+    "title": "",
+    "subject": "SKT4204C",
+    "course": "BA",
+    "level": "UG",
+    "semester": 4,
+    "year": 2026,
+    "paper_type": "MAJOR",
+    "paperType": "MAJOR",
+    "department_code": "SKT",
+    "department_name": "Sanskrit",
+    "department": "Sanskrit",
+    "status": "approved",
+    "filename": "SKT(MAJOR)SKT4204C4Sem2026.pdf",
+    "drive_file_id": "1Cg9omy2_NHlEnYsit_C6YbXWp8SRuIu5",
+    "drive_url": "https://drive.google.com/file/d/1Cg9omy2_NHlEnYsit_C6YbXWp8SRuIu5/view?usp=drivesdk",
+    "created_at": "2026-10-11T05:46:55.189Z"
   }
 ]
