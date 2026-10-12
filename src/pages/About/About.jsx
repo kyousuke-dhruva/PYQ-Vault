@@ -1,4 +1,4 @@
-﻿import {BadgeCheck,BookOpenCheck,Heart,ListChecks,ShieldCheck} from "lucide-react";
+﻿import {BadgeCheck,BookOpenCheck,Heart,ListChecks,ShieldCheck,Lightbulb} from "lucide-react";
 import "./about.css";
 
 export default function About(){
@@ -33,13 +33,11 @@ export default function About(){
         <strong>Completely Free</strong>
         <small>No signup required.</small>
       </div>
-
       <div className="about-feature">
         <span><ListChecks size={20}/></span>
         <strong>Well Organized</strong>
         <small>Browse by department, semester, and year.</small>
       </div>
-
       <div className="about-feature">
         <span><Heart size={20}/></span>
         <strong>For Students</strong>
@@ -56,9 +54,18 @@ export default function About(){
           <li><ShieldCheck size={16}/> Support students in their academic journey.</li>
         </ul>
       </div>
+      <blockquote>“Past questions, brighter futures.”<cite>BHATTADEV EXAM VAULT</cite></blockquote>
+    </section>
 
-      <blockquote>“Past questions, brighter futures.”<cite>”” BHATTADEVEXAMVAULT</cite></blockquote>
+    <section className="container about-inspiration">
+      <div className="about-inspiration-icon" aria-hidden="true">
+        <Lightbulb size={22}/>
+      </div>
+      <div className="about-inspiration-content">
+        <span className="eyebrow">ACKNOWLEDGEMENT</span>
+        <h2>Idea &amp; Inspiration</h2>
+        <p>The idea behind <strong>BHATTADEV EXAM VAULT</strong> was proposed by <strong>Kritartha Kashyap Das</strong>, whose suggestion helped shape the vision behind this platform. The website was developed with the aim of making previous-year question papers more accessible to Bhattadev University students, helping them prepare for examinations with greater ease and convenience.</p>
+      </div>
     </section>
   </div>
 }
-

@@ -11,3 +11,28 @@ html[data-theme="dark"] .about-paper{background:#f8fbfe;border-color:#d7e8f5;col
 html[data-theme="dark"] .about-circle{background:#123e5b}
 
 
+
+/* About page: Idea & Inspiration dark-mode styling */
+html[data-theme="dark"] .about-inspiration {
+  background: var(--surface);
+  border-color: var(--border);
+  box-shadow: var(--shadow-soft);
+}
+
+html[data-theme="dark"] .about-inspiration-icon {
+  background: var(--primary-light);
+  color: var(--primary);
+}
+
+html[data-theme="dark"] .about-inspiration-content .eyebrow {
+  color: var(--primary);
+}
+
+html[data-theme="dark"] .about-inspiration h2,
+html[data-theme="dark"] .about-inspiration p strong {
+  color: var(--text-primary);
+}
+
+html[data-theme="dark"] .about-inspiration p {
+  color: var(--text-secondary);
+}
