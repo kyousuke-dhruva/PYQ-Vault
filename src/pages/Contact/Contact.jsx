@@ -107,6 +107,15 @@ export default function Contact() {
       return;
     }
 
+    const gmailPattern = /^[a-zA-Z0-9](?:[a-zA-Z0-9.]*[a-zA-Z0-9])?@gmail\.com$/;
+
+    if (!gmailPattern.test(form.email.trim()) ||
+        form.email.trim().split("@")[0].includes("..") ||
+        form.email.trim().split("@")[0].length > 30) {
+      setError("Please use a valid Gmail address.");
+      return;
+    }
+
     if (!form.issueType) {
       setError("Please select an issue type.");
       return;
@@ -249,7 +258,7 @@ export default function Contact() {
                 name="email"
                 value={form.email}
                 onChange={handleChange}
-                placeholder="you@example.com"
+                placeholder="you@gmail.com"
                 maxLength={160}
                 autoComplete="email"
               />
@@ -406,3 +415,6 @@ export default function Contact() {
     </div>
   );
 }
+
+
+
