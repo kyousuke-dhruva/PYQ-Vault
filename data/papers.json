@@ -3837,5 +3837,24 @@
     "drive_file_id": "17uD97DbpLvKrFxLLWUUP6_OMTV_QSu3J",
     "drive_url": "https://drive.google.com/file/d/17uD97DbpLvKrFxLLWUUP6_OMTV_QSu3J/view?usp=drivesdk",
     "created_at": "2026-10-13T18:07:04.460Z"
+  },
+  {
+    "id": "21b41f34-1e52-4661-b9e3-77e3ae87f34c",
+    "title": "",
+    "subject": "CSE1101004CC",
+    "course": "BSc",
+    "level": "UG",
+    "semester": 1,
+    "year": 2026,
+    "paper_type": "MAJOR_MID_SEM",
+    "paperType": "MAJOR_MID_SEM",
+    "department_code": "CSE",
+    "department_name": "Computer Science & Engineering",
+    "department": "Computer Science & Engineering",
+    "status": "approved",
+    "filename": "CSE(MAJOR-MID-SEM)CSE1101004CC1Sem2026.pdf",
+    "drive_file_id": "1f0UJ0szo8ca9T4dMLBRz30Bv33SqP9eK",
+    "drive_url": "https://drive.google.com/file/d/1f0UJ0szo8ca9T4dMLBRz30Bv33SqP9eK/view?usp=drivesdk",
+    "created_at": "2026-10-13T18:07:43.127Z"
   }
 ]
