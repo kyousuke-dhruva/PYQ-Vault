@@ -1,5 +1,14 @@
 [
   {
+    "id": "e4c989db-0530-4f84-891c-5d1507b06bb7",
+    "actor": "reviewer.puja@gmail.com",
+    "action": "approve_submission",
+    "target": "PHY1104M",
+    "status": "success",
+    "metadata": {},
+    "created_at": "2026-10-13T16:51:18.949Z"
+  },
+  {
     "id": "53cccef1-2058-48a1-bf2f-7977a8e9d8c7",
     "actor": "cse.dhrubajyotidas@gmail.com",
     "action": "upload_paper",
