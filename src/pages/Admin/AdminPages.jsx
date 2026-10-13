@@ -1,4 +1,4 @@
-﻿import {useEffect,useState} from "react";
+import {useEffect,useState} from "react";
 import {useOutletContext} from "react-router-dom";
 import {Activity,AlertTriangle,BookOpen,Building2,Check,CheckCircle2,Cloud,Database,FileCheck2,FileText,FolderOpen,KeyRound,Lock,Save,Settings,ShieldCheck,Trash2,UploadCloud,UserCog,Users,X,ClipboardList,Eye,EyeOff} from "lucide-react";
 import {departments} from "../../data/departments";
@@ -140,10 +140,10 @@ export function ReviewPage(){
 
                   <div className="row-actions">
 
-                    {s.drive_url && (
+                    {s.drive_file_id && (
                       <a
                         className="secondary-btn"
-                        href={s.drive_url}
+                        href={`/api/review-file?id=${encodeURIComponent(s.id)}`}
                         target="_blank"
                         rel="noopener noreferrer"
                       >
