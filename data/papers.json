@@ -3779,5 +3779,24 @@
     "drive_file_id": "1bywcd7-E6MdNBzFpwyHrT2xpVESP7xPH",
     "drive_url": "https://drive.google.com/file/d/1bywcd7-E6MdNBzFpwyHrT2xpVESP7xPH/view?usp=drivesdk",
     "created_at": "2026-10-13T14:40:31.628Z"
+  },
+  {
+    "id": "0f71dc33-f8c7-47b0-8af0-ec542527553f",
+    "title": "",
+    "subject": "ZOO5404C",
+    "course": "BSc",
+    "level": "UG",
+    "semester": 5,
+    "year": 2026,
+    "paper_type": "MAJOR_MID_SEM",
+    "paperType": "MAJOR_MID_SEM",
+    "department_code": "ZOO",
+    "department_name": "Zoology",
+    "department": "Zoology",
+    "status": "approved",
+    "filename": "ZOO(MAJOR-MID-SEM)ZOO5404C5Sem2026.pdf",
+    "drive_file_id": "1zoKktkeigHvLxN8lDE4Bvkxg5eQKYzSq",
+    "drive_url": "https://drive.google.com/file/d/1zoKktkeigHvLxN8lDE4Bvkxg5eQKYzSq/view?usp=drivesdk",
+    "created_at": "2026-10-13T14:41:00.311Z"
   }
 ]
