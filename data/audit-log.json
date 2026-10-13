@@ -1,5 +1,21 @@
 [
   {
+    "id": "6437da2d-6e4d-4e26-ac00-168b0539a531",
+    "actor": "cse.dhrubajyotidas@gmail.com",
+    "action": "upload_paper",
+    "target": "PHY(MINOR-MID-SEM)PHY5104M5Sem2026.pdf",
+    "status": "success",
+    "metadata": {
+      "paper_id": "138b7328-b553-4ffb-b20a-94ab1fa4a924",
+      "filename": "PHY(MINOR-MID-SEM)PHY5104M5Sem2026.pdf",
+      "department": "Physics",
+      "department_code": "PHY",
+      "is_vac": false,
+      "drive_file_id": "1J3hj8sqVJCefc0dHn40XX2LqkrHSf4cI"
+    },
+    "created_at": "2026-10-13T14:24:06.489Z"
+  },
+  {
     "id": "71a27758-16b9-4d9e-88c2-2d2b379f859f",
     "actor": "hritwikchoudhury.cse@gmail.com",
     "action": "upload_paper",
