@@ -3684,5 +3684,24 @@
     "drive_file_id": "1gMZKZ3lv6CXkrCTmneovAQ6jDsLd6Piy",
     "drive_url": "https://drive.google.com/file/d/1gMZKZ3lv6CXkrCTmneovAQ6jDsLd6Piy/view?usp=drivesdk",
     "created_at": "2026-10-13T14:25:06.580Z"
+  },
+  {
+    "id": "ae9faace-2172-4aa5-b087-b50fd493a62c",
+    "title": "",
+    "subject": "CSE5104C",
+    "course": "BSc",
+    "level": "UG",
+    "semester": 5,
+    "year": 2026,
+    "paper_type": "MAJOR_MID_SEM",
+    "paperType": "MAJOR_MID_SEM",
+    "department_code": "CSE",
+    "department_name": "Computer Science & Engineering",
+    "department": "Computer Science & Engineering",
+    "status": "approved",
+    "filename": "CSE(MAJOR-MID-SEM)CSE5104C5Sem2026.pdf",
+    "drive_file_id": "1ud3chwtvyNgSq6mId74aHlGUYx2oOEDv",
+    "drive_url": "https://drive.google.com/file/d/1ud3chwtvyNgSq6mId74aHlGUYx2oOEDv/view?usp=drivesdk",
+    "created_at": "2026-10-13T14:25:56.967Z"
   }
 ]
