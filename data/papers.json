@@ -1,5 +1,25 @@
 [
   {
+    "id": "86a945b9-4a4f-4a11-926e-d2946cf4eeee",
+    "title": "PHY1104M",
+    "subject": "PHY1104M",
+    "level": "UG",
+    "course": "BSc",
+    "semester": 1,
+    "year": 2024,
+    "paper_type": "MINOR",
+    "paperType": "MINOR",
+    "department_code": "PHY",
+    "department_name": "Physics",
+    "department": "Physics",
+    "status": "approved",
+    "filename": "PHY(MINOR)PHY1104M1Sem2024.pdf",
+    "drive_file_id": "1xhc-vEYJPiuMLilvcFfL8QWvbx6UIJp1",
+    "drive_url": "https://drive.google.com/file/d/1xhc-vEYJPiuMLilvcFfL8QWvbx6UIJp1/view?usp=drivesdk",
+    "source_submission_id": "86a945b9-4a4f-4a11-926e-d2946cf4eeee",
+    "created_at": "2026-10-13T14:19:52.944Z"
+  },
+  {
     "id": "cdc7b29a-d0ac-4596-8986-ed5a457e7cac",
     "title": "",
     "subject": "ENG1102AE",
