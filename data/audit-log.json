@@ -1,5 +1,21 @@
 [
   {
+    "id": "2729b7f2-b26c-4902-94fb-013a03e773b3",
+    "actor": "cse.dhrubajyotidas@gmail.com",
+    "action": "upload_paper",
+    "target": "CSE(MAJOR-MID-SEM)CSE1101004CC1Sem2026.pdf",
+    "status": "success",
+    "metadata": {
+      "paper_id": "21b41f34-1e52-4661-b9e3-77e3ae87f34c",
+      "filename": "CSE(MAJOR-MID-SEM)CSE1101004CC1Sem2026.pdf",
+      "department": "Computer Science & Engineering",
+      "department_code": "CSE",
+      "is_vac": false,
+      "drive_file_id": "1f0UJ0szo8ca9T4dMLBRz30Bv33SqP9eK"
+    },
+    "created_at": "2026-10-13T18:07:44.650Z"
+  },
+  {
     "id": "78c364f5-541a-46e6-beaf-47d393f03698",
     "actor": "cse.dhrubajyotidas@gmail.com",
     "action": "upload_paper",
