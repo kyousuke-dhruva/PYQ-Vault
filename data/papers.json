@@ -3913,5 +3913,24 @@
     "drive_file_id": "1JCl_hLwFfYoCZYlUNzhefCfbn3PhsKMr",
     "drive_url": "https://drive.google.com/file/d/1JCl_hLwFfYoCZYlUNzhefCfbn3PhsKMr/view?usp=drivesdk",
     "created_at": "2026-10-14T16:16:03.505Z"
+  },
+  {
+    "id": "3c3d8825-4e46-4562-ab94-adce55a2aef0",
+    "title": "",
+    "subject": "CHE3104C",
+    "course": "BSc",
+    "level": "UG",
+    "semester": 3,
+    "year": 2026,
+    "paper_type": "MAJOR_MID_SEM",
+    "paperType": "MAJOR_MID_SEM",
+    "department_code": "CHM",
+    "department_name": "Chemistry",
+    "department": "Chemistry",
+    "status": "approved",
+    "filename": "CHM(MAJOR-MID-SEM)CHE3104C3Sem2026.pdf",
+    "drive_file_id": "19wUSS5Wyvhd1c9_83LOi_LoS9-eh0pS4",
+    "drive_url": "https://drive.google.com/file/d/19wUSS5Wyvhd1c9_83LOi_LoS9-eh0pS4/view?usp=drivesdk",
+    "created_at": "2026-10-14T16:16:34.093Z"
   }
 ]
