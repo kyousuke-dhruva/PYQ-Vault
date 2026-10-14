@@ -1,5 +1,21 @@
 [
   {
+    "id": "975a55ab-0dd9-4d32-9993-e6de563091e4",
+    "actor": "hritwikchoudhury.cse@gmail.com",
+    "action": "upload_paper",
+    "target": "CHM(SEC)CHE3103SE3Sem2025.pdf",
+    "status": "success",
+    "metadata": {
+      "paper_id": "ed2f4203-9244-46a2-ad8a-6ef3e4585bef",
+      "filename": "CHM(SEC)CHE3103SE3Sem2025.pdf",
+      "department": "Chemistry",
+      "department_code": "CHM",
+      "is_vac": false,
+      "drive_file_id": "1lbJxUAa_s_cwQ_fWL5fI77laOa3Z2IRL"
+    },
+    "created_at": "2026-10-14T16:15:16.563Z"
+  },
+  {
     "id": "04ac3513-8b28-4902-b4a7-cdc7e0f43e23",
     "actor": "hritwikchoudhury.cse@gmail.com",
     "action": "upload_paper",
