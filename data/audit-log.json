@@ -1,5 +1,21 @@
 [
   {
+    "id": "2c939bab-77ed-4598-ac01-a8414f676115",
+    "actor": "hritwikchoudhury.cse@gmail.com",
+    "action": "upload_paper",
+    "target": "CHM(MAJOR-MID-SEM)CHE3204C3Sem2026.pdf",
+    "status": "success",
+    "metadata": {
+      "paper_id": "95d2a881-7e73-4532-ab81-a04238873b30",
+      "filename": "CHM(MAJOR-MID-SEM)CHE3204C3Sem2026.pdf",
+      "department": "Chemistry",
+      "department_code": "CHM",
+      "is_vac": false,
+      "drive_file_id": "1fLELd7nMMYp5qaDBM2RJDVvy1kGQXKga"
+    },
+    "created_at": "2026-10-14T16:16:59.504Z"
+  },
+  {
     "id": "8c47f73d-d0e2-4fdb-803c-77dec26645c0",
     "actor": "hritwikchoudhury.cse@gmail.com",
     "action": "upload_paper",
