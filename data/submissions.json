@@ -1,7 +1,7 @@
 [
   {
     "id": "77da1b71-4355-47fd-989f-1be4909ba490",
-    "status": "pending",
+    "status": "rejected",
     "submitterName": "parismita parasar",
     "submitter_email": "msarmapatacharkuchi@gmail.com",
     "department_id": "geography",
@@ -22,7 +22,10 @@
     "drive_url": "https://drive.google.com/file/d/1XqbS57BTC94o3rmXjl2nOokU3f-6dWjN/view?usp=drivesdk",
     "pending_folder_id": "1DaXhPOem0KnPylHxz1PB4Yu_w38KEiEc",
     "created_at": "2026-10-14T16:47:20.599Z",
-    "updated_at": "2026-10-14T16:47:20.599Z"
+    "updated_at": "2026-10-15T17:14:09.213Z",
+    "rejection_reason": "Wrong Subject Code",
+    "reviewed_at": "2026-10-15T17:14:09.213Z",
+    "rejected_folder_id": "15uHhd3Q99gpM3bk1vsmVnCV-cmIXfQs1"
   },
   {
     "id": "d46f5abf-7c3a-4fb8-8166-98279d9d80c0",
