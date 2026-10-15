@@ -17,5 +17,6 @@ export const departments = [
   { id: "commerce", name: "Commerce", code: "COM", faculty: "Commerce" },
   { id: "assamese", name: "Assamese", code: "ASM", faculty: "Humanities & Social Sciences" },
   { id: "english", name: "English", code: "ENG", faculty: "Humanities & Social Sciences" },
-  { id: "sanskrit", name: "Sanskrit", code: "SKT", faculty: "Humanities & Social Sciences" }
+  { id: "sanskrit", name: "Sanskrit", code: "SKT", faculty: "Humanities & Social Sciences" },
+  { id: "travel-tourism-management", name: "Travel and Tourism Management", code: "TTM", faculty: "Humanities & Social Sciences" },
 ];
