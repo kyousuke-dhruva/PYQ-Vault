@@ -1,122 +1,117 @@
 [
     {
-        "value":  [
-                      {
-                          "id":  "botany",
-                          "name":  "Botany",
-                          "code":  "BOT",
-                          "faculty":  "Natural \u0026 Mathematical Sciences"
-                      },
-                      {
-                          "id":  "chemistry",
-                          "name":  "Chemistry",
-                          "code":  "CHM",
-                          "faculty":  "Natural \u0026 Mathematical Sciences"
-                      },
-                      {
-                          "id":  "computer-science-engineering",
-                          "name":  "Computer Science \u0026 Engineering",
-                          "code":  "CSE",
-                          "faculty":  "Natural \u0026 Mathematical Sciences"
-                      },
-                      {
-                          "id":  "mathematics",
-                          "name":  "Mathematics",
-                          "code":  "MAT",
-                          "faculty":  "Natural \u0026 Mathematical Sciences"
-                      },
-                      {
-                          "id":  "physics",
-                          "name":  "Physics",
-                          "code":  "PHY",
-                          "faculty":  "Natural \u0026 Mathematical Sciences"
-                      },
-                      {
-                          "id":  "statistics",
-                          "name":  "Statistics",
-                          "code":  "STA",
-                          "faculty":  "Natural \u0026 Mathematical Sciences"
-                      },
-                      {
-                          "id":  "zoology",
-                          "name":  "Zoology",
-                          "code":  "ZOO",
-                          "faculty":  "Natural \u0026 Mathematical Sciences"
-                      },
-                      {
-                          "id":  "economics",
-                          "name":  "Economics",
-                          "code":  "ECO",
-                          "faculty":  "Humanities \u0026 Social Sciences"
-                      },
-                      {
-                          "id":  "education",
-                          "name":  "Education",
-                          "code":  "EDU",
-                          "faculty":  "Humanities \u0026 Social Sciences"
-                      },
-                      {
-                          "id":  "geography",
-                          "name":  "Geography",
-                          "code":  "GGY",
-                          "faculty":  "Humanities \u0026 Social Sciences"
-                      },
-                      {
-                          "id":  "history",
-                          "name":  "History",
-                          "code":  "HIS",
-                          "faculty":  "Humanities \u0026 Social Sciences"
-                      },
-                      {
-                          "id":  "mass-communication-journalism",
-                          "name":  "Mass Communication \u0026 Journalism",
-                          "code":  "MCJ",
-                          "faculty":  "Humanities \u0026 Social Sciences"
-                      },
-                      {
-                          "id":  "philosophy",
-                          "name":  "Philosophy",
-                          "code":  "PHI",
-                          "faculty":  "Humanities \u0026 Social Sciences"
-                      },
-                      {
-                          "id":  "sociology",
-                          "name":  "Sociology",
-                          "code":  "SOC",
-                          "faculty":  "Humanities \u0026 Social Sciences"
-                      },
-                      {
-                          "id":  "political-science",
-                          "name":  "Political Science",
-                          "code":  "POL",
-                          "faculty":  "Humanities \u0026 Social Sciences"
-                      },
-                      {
-                          "id":  "commerce",
-                          "name":  "Commerce",
-                          "code":  "COM",
-                          "faculty":  "Commerce"
-                      },
-                      {
-                          "id":  "assamese",
-                          "name":  "Assamese",
-                          "code":  "ASM",
-                          "faculty":  "Humanities \u0026 Social Sciences"
-                      },
-                      {
-                          "id":  "english",
-                          "name":  "English",
-                          "code":  "ENG",
-                          "faculty":  "Humanities \u0026 Social Sciences"
-                      },
-                      {
-                          "id":  "sanskrit",
-                          "name":  "Sanskrit",
-                          "code":  "SKT",
-                          "faculty":  "Humanities \u0026 Social Sciences"
-                      }
-                  ],
-        "Count":  19
+        "id":  "botany",
+        "name":  "Botany",
+        "code":  "BOT",
+        "faculty":  "Natural \u0026 Mathematical Sciences"
+    },
+    {
+        "id":  "chemistry",
+        "name":  "Chemistry",
+        "code":  "CHM",
+        "faculty":  "Natural \u0026 Mathematical Sciences"
+    },
+    {
+        "id":  "computer-science-engineering",
+        "name":  "Computer Science \u0026 Engineering",
+        "code":  "CSE",
+        "faculty":  "Natural \u0026 Mathematical Sciences"
+    },
+    {
+        "id":  "mathematics",
+        "name":  "Mathematics",
+        "code":  "MAT",
+        "faculty":  "Natural \u0026 Mathematical Sciences"
+    },
+    {
+        "id":  "physics",
+        "name":  "Physics",
+        "code":  "PHY",
+        "faculty":  "Natural \u0026 Mathematical Sciences"
+    },
+    {
+        "id":  "statistics",
+        "name":  "Statistics",
+        "code":  "STA",
+        "faculty":  "Natural \u0026 Mathematical Sciences"
+    },
+    {
+        "id":  "zoology",
+        "name":  "Zoology",
+        "code":  "ZOO",
+        "faculty":  "Natural \u0026 Mathematical Sciences"
+    },
+    {
+        "id":  "economics",
+        "name":  "Economics",
+        "code":  "ECO",
+        "faculty":  "Humanities \u0026 Social Sciences"
+    },
+    {
+        "id":  "education",
+        "name":  "Education",
+        "code":  "EDU",
+        "faculty":  "Humanities \u0026 Social Sciences"
+    },
+    {
+        "id":  "geography",
+        "name":  "Geography",
+        "code":  "GGY",
+        "faculty":  "Humanities \u0026 Social Sciences"
+    },
+    {
+        "id":  "history",
+        "name":  "History",
+        "code":  "HIS",
+        "faculty":  "Humanities \u0026 Social Sciences"
+    },
+    {
+        "id":  "mass-communication-journalism",
+        "name":  "Mass Communication \u0026 Journalism",
+        "code":  "MCJ",
+        "faculty":  "Humanities \u0026 Social Sciences"
+    },
+    {
+        "id":  "philosophy",
+        "name":  "Philosophy",
+        "code":  "PHI",
+        "faculty":  "Humanities \u0026 Social Sciences"
+    },
+    {
+        "id":  "sociology",
+        "name":  "Sociology",
+        "code":  "SOC",
+        "faculty":  "Humanities \u0026 Social Sciences"
+    },
+    {
+        "id":  "political-science",
+        "name":  "Political Science",
+        "code":  "POL",
+        "faculty":  "Humanities \u0026 Social Sciences"
+    },
+    {
+        "id":  "commerce",
+        "name":  "Commerce",
+        "code":  "COM",
+        "faculty":  "Commerce"
+    },
+    {
+        "id":  "assamese",
+        "name":  "Assamese",
+        "code":  "ASM",
+        "faculty":  "Humanities \u0026 Social Sciences"
+    },
+    {
+        "id":  "english",
+        "name":  "English",
+        "code":  "ENG",
+        "faculty":  "Humanities \u0026 Social Sciences"
+    },
+    {
+        "id":  "sanskrit",
+        "name":  "Sanskrit",
+        "code":  "SKT",
+        "faculty":  "Humanities \u0026 Social Sciences"
     },
     {
         "id":  "travel-tourism-management",
