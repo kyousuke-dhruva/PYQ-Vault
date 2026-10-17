@@ -4065,5 +4065,24 @@
     "drive_file_id": "1QsDMItr6tPY01Hcea2X8QbDID8Iez9Sb",
     "drive_url": "https://drive.google.com/file/d/1QsDMItr6tPY01Hcea2X8QbDID8Iez9Sb/view?usp=drivesdk",
     "created_at": "2026-10-17T15:14:27.751Z"
+  },
+  {
+    "id": "4d39fe09-3f47-470b-ba7d-75c45f5d80f3",
+    "title": "",
+    "subject": "HIS3103SE",
+    "course": "BA",
+    "level": "UG",
+    "semester": 3,
+    "year": 2025,
+    "paper_type": "MDC",
+    "paperType": "MDC",
+    "department_code": "HIS",
+    "department_name": "History",
+    "department": "History",
+    "status": "approved",
+    "filename": "HIS(MDC)HIS3103SE3Sem2025.pdf",
+    "drive_file_id": "1zZiEkfUeeO6nuwHqZ_L0GdYhy6CZJIv3",
+    "drive_url": "https://drive.google.com/file/d/1zZiEkfUeeO6nuwHqZ_L0GdYhy6CZJIv3/view?usp=drivesdk",
+    "created_at": "2026-10-17T15:15:10.960Z"
   }
 ]
