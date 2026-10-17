@@ -4027,5 +4027,24 @@
     "drive_file_id": "1e5w-PdN6gEvqa83PWAxOuI_VMYih3mYD",
     "drive_url": "https://drive.google.com/file/d/1e5w-PdN6gEvqa83PWAxOuI_VMYih3mYD/view?usp=drivesdk",
     "created_at": "2026-10-17T15:12:35.269Z"
+  },
+  {
+    "id": "d2342bcc-1a1d-43aa-9495-8b53d4ef767e",
+    "title": "",
+    "subject": "MCJ2103ID",
+    "course": "BA",
+    "level": "UG",
+    "semester": 2,
+    "year": 2025,
+    "paper_type": "MDC",
+    "paperType": "MDC",
+    "department_code": "MCJ",
+    "department_name": "Mass Communication & Journalism",
+    "department": "Mass Communication & Journalism",
+    "status": "approved",
+    "filename": "MCJ(MDC)MCJ2103ID2Sem2025.pdf",
+    "drive_file_id": "13fjwP4rSvJ3j6aODkzLIjTNiCl2wPIru",
+    "drive_url": "https://drive.google.com/file/d/13fjwP4rSvJ3j6aODkzLIjTNiCl2wPIru/view?usp=drivesdk",
+    "created_at": "2026-10-17T15:13:25.795Z"
   }
 ]
