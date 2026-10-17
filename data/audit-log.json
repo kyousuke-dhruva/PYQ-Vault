@@ -1,5 +1,21 @@
 [
   {
+    "id": "957bbc39-aa8c-44bc-98e0-f8147de62190",
+    "actor": "hritwikchoudhury.cse@gmail.com",
+    "action": "upload_paper",
+    "target": "TTM(MINOR)TTM4104M4Sem2026.pdf",
+    "status": "success",
+    "metadata": {
+      "paper_id": "010622f2-b788-40b2-8d54-2dcb2615f965",
+      "filename": "TTM(MINOR)TTM4104M4Sem2026.pdf",
+      "department": "Travel and Tourism Management",
+      "department_code": "TTM",
+      "is_vac": false,
+      "drive_file_id": "13HM1uAdVztUqRuGUEFyY5eyP7JyemZxv"
+    },
+    "created_at": "2026-10-17T15:52:44.631Z"
+  },
+  {
     "id": "d193a592-73cb-40ee-a025-1c08ea3020a0",
     "actor": "hritwikchoudhury.cse@gmail.com",
     "action": "upload_paper",
