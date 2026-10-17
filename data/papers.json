@@ -4179,5 +4179,24 @@
     "drive_file_id": "1FXuw38f2YrO3yXMPkclyPcMm5AEnNbQi",
     "drive_url": "https://drive.google.com/file/d/1FXuw38f2YrO3yXMPkclyPcMm5AEnNbQi/view?usp=drivesdk",
     "created_at": "2026-10-17T15:52:04.410Z"
+  },
+  {
+    "id": "010622f2-b788-40b2-8d54-2dcb2615f965",
+    "title": "",
+    "subject": "TTM4104M",
+    "course": "BA",
+    "level": "UG",
+    "semester": 4,
+    "year": 2026,
+    "paper_type": "MINOR",
+    "paperType": "MINOR",
+    "department_code": "TTM",
+    "department_name": "Travel and Tourism Management",
+    "department": "Travel and Tourism Management",
+    "status": "approved",
+    "filename": "TTM(MINOR)TTM4104M4Sem2026.pdf",
+    "drive_file_id": "13HM1uAdVztUqRuGUEFyY5eyP7JyemZxv",
+    "drive_url": "https://drive.google.com/file/d/13HM1uAdVztUqRuGUEFyY5eyP7JyemZxv/view?usp=drivesdk",
+    "created_at": "2026-10-17T15:52:43.312Z"
   }
 ]
