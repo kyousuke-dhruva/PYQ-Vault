@@ -4122,5 +4122,24 @@
     "drive_file_id": "1l4-lmxkMJIiHbTKu0uTsSsciwExqZhrp",
     "drive_url": "https://drive.google.com/file/d/1l4-lmxkMJIiHbTKu0uTsSsciwExqZhrp/view?usp=drivesdk",
     "created_at": "2026-10-17T15:17:15.133Z"
+  },
+  {
+    "id": "fe4bcc10-d0be-4cf9-8b9a-e97b60cc85c8",
+    "title": "",
+    "subject": "HIS4104C",
+    "course": "BA",
+    "level": "UG",
+    "semester": 4,
+    "year": 2026,
+    "paper_type": "MAJOR",
+    "paperType": "MAJOR",
+    "department_code": "HIS",
+    "department_name": "History",
+    "department": "History",
+    "status": "approved",
+    "filename": "HIS(MAJOR)HIS4104C4Sem2026.pdf",
+    "drive_file_id": "16yF_YyLvWQFwElr-ExGavYc__2XyYz2Y",
+    "drive_url": "https://drive.google.com/file/d/16yF_YyLvWQFwElr-ExGavYc__2XyYz2Y/view?usp=drivesdk",
+    "created_at": "2026-10-17T15:51:02.556Z"
   }
 ]
