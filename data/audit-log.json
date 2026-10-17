@@ -1,5 +1,21 @@
 [
   {
+    "id": "445102a6-000c-4155-950c-e0cf33e72fef",
+    "actor": "hritwikchoudhury.cse@gmail.com",
+    "action": "upload_paper",
+    "target": "MCJ(MDC)MCJ2103ID2Sem2025.pdf",
+    "status": "success",
+    "metadata": {
+      "paper_id": "d2342bcc-1a1d-43aa-9495-8b53d4ef767e",
+      "filename": "MCJ(MDC)MCJ2103ID2Sem2025.pdf",
+      "department": "Mass Communication & Journalism",
+      "department_code": "MCJ",
+      "is_vac": false,
+      "drive_file_id": "13fjwP4rSvJ3j6aODkzLIjTNiCl2wPIru"
+    },
+    "created_at": "2026-10-17T15:13:27.015Z"
+  },
+  {
     "id": "ba819bb7-0344-4ab4-aafd-1db1d8aaf874",
     "actor": "hritwikchoudhury.cse@gmail.com",
     "action": "upload_paper",
