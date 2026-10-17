@@ -4103,5 +4103,24 @@
     "drive_file_id": "1joWRC740AVHwwBdWO0dch2PvQVE_CaS1",
     "drive_url": "https://drive.google.com/file/d/1joWRC740AVHwwBdWO0dch2PvQVE_CaS1/view?usp=drivesdk",
     "created_at": "2026-10-17T15:16:39.814Z"
+  },
+  {
+    "id": "edda71a0-ed16-45cd-8833-56f31a61622d",
+    "title": "",
+    "subject": "TTM3104M",
+    "course": "BA",
+    "level": "UG",
+    "semester": 3,
+    "year": 2025,
+    "paper_type": "MINOR",
+    "paperType": "MINOR",
+    "department_code": "TTM",
+    "department_name": "Travel and Tourism Management",
+    "department": "Travel and Tourism Management",
+    "status": "approved",
+    "filename": "TTM(MINOR)TTM3104M3Sem2025.pdf",
+    "drive_file_id": "1l4-lmxkMJIiHbTKu0uTsSsciwExqZhrp",
+    "drive_url": "https://drive.google.com/file/d/1l4-lmxkMJIiHbTKu0uTsSsciwExqZhrp/view?usp=drivesdk",
+    "created_at": "2026-10-17T15:17:15.133Z"
   }
 ]
