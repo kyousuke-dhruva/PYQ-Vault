@@ -1,5 +1,21 @@
 [
   {
+    "id": "cdc637cb-b9dc-475f-8ddc-0613555bebb3",
+    "actor": "hritwikchoudhury.cse@gmail.com",
+    "action": "upload_paper",
+    "target": "HIS(MDC)HIS3103SE3Sem2025.pdf",
+    "status": "success",
+    "metadata": {
+      "paper_id": "4d39fe09-3f47-470b-ba7d-75c45f5d80f3",
+      "filename": "HIS(MDC)HIS3103SE3Sem2025.pdf",
+      "department": "History",
+      "department_code": "HIS",
+      "is_vac": false,
+      "drive_file_id": "1zZiEkfUeeO6nuwHqZ_L0GdYhy6CZJIv3"
+    },
+    "created_at": "2026-10-17T15:15:12.155Z"
+  },
+  {
     "id": "ece78630-7dd3-443e-8f08-30b816fa6128",
     "actor": "hritwikchoudhury.cse@gmail.com",
     "action": "upload_paper",
