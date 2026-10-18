@@ -4198,5 +4198,24 @@
     "drive_file_id": "13HM1uAdVztUqRuGUEFyY5eyP7JyemZxv",
     "drive_url": "https://drive.google.com/file/d/13HM1uAdVztUqRuGUEFyY5eyP7JyemZxv/view?usp=drivesdk",
     "created_at": "2026-10-17T15:52:43.312Z"
+  },
+  {
+    "id": "e918d0bb-dcd7-4c72-9fd0-ec3f503b3cc3",
+    "title": "",
+    "subject": "MAT2104M",
+    "course": "BSc",
+    "level": "UG",
+    "semester": 2,
+    "year": 2026,
+    "paper_type": "MINOR",
+    "paperType": "MINOR",
+    "department_code": "MAT",
+    "department_name": "Mathematics",
+    "department": "Mathematics",
+    "status": "approved",
+    "filename": "MAT(MINOR)MAT2104M2Sem2026.pdf",
+    "drive_file_id": "1A0rQfwnV-raybuC96U9efAQSWNU6Q2DO",
+    "drive_url": "https://drive.google.com/file/d/1A0rQfwnV-raybuC96U9efAQSWNU6Q2DO/view?usp=drivesdk",
+    "created_at": "2026-10-18T15:32:37.806Z"
   }
 ]
