@@ -1,5 +1,21 @@
 [
   {
+    "id": "28202795-8d51-4898-983b-7777eab85757",
+    "actor": "hritwikchoudhury.cse@gmail.com",
+    "action": "upload_paper",
+    "target": "MAT(MINOR)MAT2104M2Sem2026.pdf",
+    "status": "success",
+    "metadata": {
+      "paper_id": "e918d0bb-dcd7-4c72-9fd0-ec3f503b3cc3",
+      "filename": "MAT(MINOR)MAT2104M2Sem2026.pdf",
+      "department": "Mathematics",
+      "department_code": "MAT",
+      "is_vac": false,
+      "drive_file_id": "1A0rQfwnV-raybuC96U9efAQSWNU6Q2DO"
+    },
+    "created_at": "2026-10-18T15:32:39.106Z"
+  },
+  {
     "id": "957bbc39-aa8c-44bc-98e0-f8147de62190",
     "actor": "hritwikchoudhury.cse@gmail.com",
     "action": "upload_paper",
