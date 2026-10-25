@@ -1,7 +1,7 @@
 [
   {
     "id": "2c13463b-0694-4f46-8363-c36609fd89f7",
-    "status": "pending",
+    "status": "rejected",
     "submitterName": "Sudipta Talukdar",
     "submitter_email": "sudiptatalukdar4@gmail.com",
     "department_id": "chemistry",
@@ -22,7 +22,10 @@
     "drive_url": "https://drive.google.com/file/d/1Ws7z2eaWySSKkxNp2F4DIwZiwf-bxWIt/view?usp=drivesdk",
     "pending_folder_id": "1DaXhPOem0KnPylHxz1PB4Yu_w38KEiEc",
     "created_at": "2026-10-25T06:37:51.290Z",
-    "updated_at": "2026-10-25T06:37:51.290Z"
+    "updated_at": "2026-10-25T16:05:05.382Z",
+    "rejection_reason": "contributer put 2025 instead of 2026",
+    "reviewed_at": "2026-10-25T16:05:05.382Z",
+    "rejected_folder_id": "15uHhd3Q99gpM3bk1vsmVnCV-cmIXfQs1"
   },
   {
     "id": "77da1b71-4355-47fd-989f-1be4909ba490",
