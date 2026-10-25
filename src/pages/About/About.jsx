@@ -56,16 +56,6 @@ export default function About(){
       </div>
       <blockquote>“Past questions, brighter futures.”<cite>BHATTADEV EXAM VAULT</cite></blockquote>
     </section>
-
-    <section className="container about-inspiration">
-      <div className="about-inspiration-icon" aria-hidden="true">
-        <Lightbulb size={22}/>
-      </div>
-      <div className="about-inspiration-content">
-        <span className="eyebrow">ACKNOWLEDGEMENT</span>
-        <h2>Idea &amp; Inspiration</h2>
-        <p>The idea behind <strong>BHATTADEV EXAM VAULT</strong> was proposed by <strong>Kritartha Kashyap Das</strong>, whose suggestion helped shape the vision behind this platform. The website was developed with the aim of making previous-year question papers more accessible to Bhattadev University students, helping them prepare for examinations with greater ease and convenience.</p>
-      </div>
-    </section>
   </div>
 }
+
