@@ -1,5 +1,14 @@
 [
   {
+    "id": "a920cb99-bb21-45e4-a217-78650de754b2",
+    "actor": "cse.dhrubajyotidas@gmail.com",
+    "action": "reject_submission",
+    "target": "POL1101004MC",
+    "status": "success",
+    "metadata": {},
+    "created_at": "2026-10-29T17:08:24.471Z"
+  },
+  {
     "id": "cbfc201d-dab5-4b7f-a32b-2b11e2a01976",
     "actor": "hritwikchoudhury.cse@gmail.com",
     "action": "reject_submission",
