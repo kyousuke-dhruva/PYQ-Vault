@@ -1,10 +1,10 @@
-import { RotateCcw } from "lucide-react";
+﻿import { RotateCcw } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
 import { getPublicDepartments } from "../../services/catalogService";
 import { PAPER_TYPES } from "../../constants/paperTypes";
 import "./filters.css";
 
-const COURSES = ["BSc", "BA", "BCom"];
+const COURSES = ["BSc", "BA", "BCom", "MSc", "MA", "MCom"];
 const SEMESTERS = [1, 2, 3, 4, 5, 6, 7, 8];
 
 const normalize = value =>

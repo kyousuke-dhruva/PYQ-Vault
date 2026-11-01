@@ -11,7 +11,7 @@ import {
 import {PAPER_TYPES} from "../../constants/paperTypes";
 import "../Contribute/contribute.css";
 
-const COURSES=["BSc","BA","BCom"];
+const COURSES = ["BSc", "BA", "BCom", "MSc", "MA", "MCom"];
 const SEMESTERS=[1,2,3,4,5,6,7,8];
 
 export default function AdminUpload({user,onUploaded}){
@@ -382,6 +382,7 @@ function Field({label,children}){
     </label>
   );
 }
+
 
 
 

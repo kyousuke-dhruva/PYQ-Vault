@@ -216,17 +216,12 @@ export default function Contribute(){
                   Select course
                 </option>
 
-                <option value="BSc">
-                  BSc
-                </option>
-
-                <option value="BA">
-                  BA
-                </option>
-
-                <option value="BCom">
-                  BCom
-                </option>
+                <option value="BSc">BSc</option>
+                <option value="BA">BA</option>
+                <option value="BCom">BCom</option>
+                <option value="MSc">MSc</option>
+                <option value="MA">MA</option>
+                <option value="MCom">MCom</option>
               </select>
             </Field>
 
@@ -382,6 +377,7 @@ function Field({label,children}){
     </label>
   );
 }
+
 
 
 
