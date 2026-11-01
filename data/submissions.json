@@ -1,7 +1,7 @@
 [
   {
     "id": "8516727c-a1a8-49fe-baff-12a0403fb38e",
-    "status": "pending",
+    "status": "rejected",
     "submitterName": "Hrishita Haloi",
     "submitter_email": "hrishitahaloi@gmail.com",
     "department_id": "commerce",
@@ -22,7 +22,10 @@
     "drive_url": "https://drive.google.com/file/d/1WoeAFm01ui09j81SBvh427dhqkl95Ua_/view?usp=drivesdk",
     "pending_folder_id": "1DaXhPOem0KnPylHxz1PB4Yu_w38KEiEc",
     "created_at": "2026-10-31T15:53:36.157Z",
-    "updated_at": "2026-10-31T15:53:36.157Z"
+    "updated_at": "2026-11-01T18:21:04.360Z",
+    "rejection_reason": "Naming Wrong",
+    "reviewed_at": "2026-11-01T18:21:04.360Z",
+    "rejected_folder_id": "15uHhd3Q99gpM3bk1vsmVnCV-cmIXfQs1"
   },
   {
     "id": "cdc4306c-d331-4903-aa75-0b0d55885665",
