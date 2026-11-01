@@ -1,5 +1,17 @@
 [
   {
+    "id": "4126d7e8-c8b2-4808-abba-15e9cc7684e3",
+    "actor": "cse.dhrubajyotidas@gmail.com",
+    "action": "disable_admin",
+    "target": "reviewer.puja@gmail.com",
+    "status": "success",
+    "metadata": {
+      "tier": "reviewer",
+      "is_active": false
+    },
+    "created_at": "2026-11-01T18:37:08.542Z"
+  },
+  {
     "id": "c64d9bc2-bef8-490e-bb08-08d4def45628",
     "actor": "cse.dhrubajyotidas@gmail.com",
     "action": "upload_paper",
