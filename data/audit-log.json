@@ -1,5 +1,14 @@
 [
   {
+    "id": "32fa558e-ce64-4321-84db-cfb85d17312f",
+    "actor": "cse.dhrubajyotidas@gmail.com",
+    "action": "reject_submission",
+    "target": "International trade and business",
+    "status": "success",
+    "metadata": {},
+    "created_at": "2026-11-01T18:21:05.391Z"
+  },
+  {
     "id": "5b73edf0-01bd-4d67-b996-8248871c23df",
     "actor": "cse.dhrubajyotidas@gmail.com",
     "action": "upload_paper",
