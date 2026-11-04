@@ -4369,5 +4369,24 @@
     "drive_file_id": "1ecT8vEOmq6SSOhWDKZkLY9dy0F_SFFF9",
     "drive_url": "https://drive.google.com/file/d/1ecT8vEOmq6SSOhWDKZkLY9dy0F_SFFF9/view?usp=drivesdk",
     "created_at": "2026-11-04T16:51:45.395Z"
+  },
+  {
+    "id": "54be5d63-9e59-414b-b55c-20651ef4af77",
+    "title": "",
+    "subject": "PHI3204C",
+    "course": "BA",
+    "level": "UG",
+    "semester": 3,
+    "year": 2025,
+    "paper_type": "MAJOR",
+    "paperType": "MAJOR",
+    "department_code": "PHI",
+    "department_name": "Philosophy",
+    "department": "Philosophy",
+    "status": "approved",
+    "filename": "PHI(MAJOR)PHI3204C3Sem2025.pdf",
+    "drive_file_id": "1ILseCzVScH1Iy1ElhdureNXJxzqqvBW4",
+    "drive_url": "https://drive.google.com/file/d/1ILseCzVScH1Iy1ElhdureNXJxzqqvBW4/view?usp=drivesdk",
+    "created_at": "2026-11-04T16:52:19.794Z"
   }
 ]
