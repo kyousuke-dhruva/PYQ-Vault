@@ -1,5 +1,21 @@
 [
   {
+    "id": "3985061c-05dc-41dd-ac43-df188092ff30",
+    "actor": "cse.dhrubajyotidas@gmail.com",
+    "action": "upload_paper",
+    "target": "PHI(SEC)PHI3103SE3Sem2025.pdf",
+    "status": "success",
+    "metadata": {
+      "paper_id": "7f7c545e-e315-4fdf-ac9f-63961708f4fa",
+      "filename": "PHI(SEC)PHI3103SE3Sem2025.pdf",
+      "department": "Philosophy",
+      "department_code": "PHI",
+      "is_vac": false,
+      "drive_file_id": "1TONSeMqgsrGAMrvOrNotoZczAj6jprSd"
+    },
+    "created_at": "2026-11-04T16:51:09.099Z"
+  },
+  {
     "id": "dd06f70e-7524-4bf9-ba7f-f9eb44dbbd9c",
     "actor": "cse.dhrubajyotidas@gmail.com",
     "action": "upload_paper",
