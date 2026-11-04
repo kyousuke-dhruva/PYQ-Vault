@@ -1,5 +1,21 @@
 [
   {
+    "id": "dd06f70e-7524-4bf9-ba7f-f9eb44dbbd9c",
+    "actor": "cse.dhrubajyotidas@gmail.com",
+    "action": "upload_paper",
+    "target": "SOC(MDC)SOC3103ID3Sem2025.pdf",
+    "status": "success",
+    "metadata": {
+      "paper_id": "be9e827a-3a2e-449b-99f4-ce32fe91125d",
+      "filename": "SOC(MDC)SOC3103ID3Sem2025.pdf",
+      "department": "Sociology",
+      "department_code": "SOC",
+      "is_vac": false,
+      "drive_file_id": "1ztbIxVLhF_NDevE09frcBV_Nf53dhZUN"
+    },
+    "created_at": "2026-11-04T16:12:56.195Z"
+  },
+  {
     "id": "4126d7e8-c8b2-4808-abba-15e9cc7684e3",
     "actor": "cse.dhrubajyotidas@gmail.com",
     "action": "disable_admin",
