@@ -4312,5 +4312,24 @@
     "drive_file_id": "1dVu-w53jsCmrnNELED2IGchv0gaUUQ3d",
     "drive_url": "https://drive.google.com/file/d/1dVu-w53jsCmrnNELED2IGchv0gaUUQ3d/view?usp=drivesdk",
     "created_at": "2026-11-01T18:35:28.448Z"
+  },
+  {
+    "id": "be9e827a-3a2e-449b-99f4-ce32fe91125d",
+    "title": "",
+    "subject": "SOC3103ID",
+    "course": "BA",
+    "level": "UG",
+    "semester": 3,
+    "year": 2025,
+    "paper_type": "MDC",
+    "paperType": "MDC",
+    "department_code": "SOC",
+    "department_name": "Sociology",
+    "department": "Sociology",
+    "status": "approved",
+    "filename": "SOC(MDC)SOC3103ID3Sem2025.pdf",
+    "drive_file_id": "1ztbIxVLhF_NDevE09frcBV_Nf53dhZUN",
+    "drive_url": "https://drive.google.com/file/d/1ztbIxVLhF_NDevE09frcBV_Nf53dhZUN/view?usp=drivesdk",
+    "created_at": "2026-11-04T16:12:54.592Z"
   }
 ]
