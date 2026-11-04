@@ -7,21 +7,18 @@ function normalize(value) {
 }
 
 function mapPaper(p) {
+  const paperType = p.paper_type || p.paperType || '';
+  const isVAC = normalize(paperType) === 'VAC';
+
   return {
     ...p,
-    department:
-      p.department_name ||
-      p.department ||
-      p.department_code ||
-      '',
-    examType:
-      p.paper_type ||
-      p.examType ||
-      '',
-    paperType:
-      p.paper_type ||
-      p.paperType ||
-      ''
+    department: isVAC
+      ? ''
+      : p.department_name || p.department || p.department_code || '',
+    department_name: isVAC ? '' : p.department_name,
+    department_code: isVAC ? '' : p.department_code,
+    examType: paperType,
+    paperType
   };
 }
 

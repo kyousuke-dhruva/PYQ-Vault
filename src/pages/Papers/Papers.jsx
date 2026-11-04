@@ -1,4 +1,4 @@
-﻿import {SlidersHorizontal} from "lucide-react";
+import {SlidersHorizontal} from "lucide-react";
 import {useEffect,useMemo,useState} from "react";
 import {useSearchParams} from "react-router-dom";
 import PaperCard from "../../components/cards/PaperCard";
@@ -23,6 +23,7 @@ export default function Papers(){
   const [loading,setLoading]=useState(true);
   const [mobile,setMobile]=useState(false);
   const [error,setError]=useState("");
+  const [sort,setSort]=useState("latest");
 
   const [filters,setFilters]=useState({
     ...empty,
@@ -58,8 +59,12 @@ export default function Papers(){
   },[params]);
 
   const results=useMemo(
-    ()=>filterPapers(source,filters).sort((a,b)=>b.year-a.year),
-    [source,filters]
+    ()=>filterPapers(source,filters).sort((a,b)=>{
+      const yearA=Number(a.year)||0;
+      const yearB=Number(b.year)||0;
+      return sort==="oldest" ? yearA-yearB : yearB-yearA;
+    }),
+    [source,filters,sort]
   );
 
   const apply=()=>{
@@ -118,7 +123,7 @@ export default function Papers(){
 
             <label className="sort-control">
               <span>Sort by</span>
-              <select defaultValue="latest">
+              <select value={sort} onChange={e=>setSort(e.target.value)}>
                 <option value="latest">Latest First</option>
                 <option value="oldest">Oldest First</option>
               </select>

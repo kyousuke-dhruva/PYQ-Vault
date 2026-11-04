@@ -23,3 +23,8 @@ data/papers.backup.json
 cookies-new.txt
 login-test.json
 login.json
+
+# Local backups
+*.bak
+*.backup
+*.backup-*
