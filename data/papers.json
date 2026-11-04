@@ -4331,5 +4331,24 @@
     "drive_file_id": "1ztbIxVLhF_NDevE09frcBV_Nf53dhZUN",
     "drive_url": "https://drive.google.com/file/d/1ztbIxVLhF_NDevE09frcBV_Nf53dhZUN/view?usp=drivesdk",
     "created_at": "2026-11-04T16:12:54.592Z"
+  },
+  {
+    "id": "7f7c545e-e315-4fdf-ac9f-63961708f4fa",
+    "title": "",
+    "subject": "PHI3103SE",
+    "course": "BA",
+    "level": "UG",
+    "semester": 3,
+    "year": 2025,
+    "paper_type": "SEC",
+    "paperType": "SEC",
+    "department_code": "PHI",
+    "department_name": "Philosophy",
+    "department": "Philosophy",
+    "status": "approved",
+    "filename": "PHI(SEC)PHI3103SE3Sem2025.pdf",
+    "drive_file_id": "1TONSeMqgsrGAMrvOrNotoZczAj6jprSd",
+    "drive_url": "https://drive.google.com/file/d/1TONSeMqgsrGAMrvOrNotoZczAj6jprSd/view?usp=drivesdk",
+    "created_at": "2026-11-04T16:51:07.597Z"
   }
 ]
