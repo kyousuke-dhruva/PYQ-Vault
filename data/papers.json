@@ -4388,5 +4388,24 @@
     "drive_file_id": "1ILseCzVScH1Iy1ElhdureNXJxzqqvBW4",
     "drive_url": "https://drive.google.com/file/d/1ILseCzVScH1Iy1ElhdureNXJxzqqvBW4/view?usp=drivesdk",
     "created_at": "2026-11-04T16:52:19.794Z"
+  },
+  {
+    "id": "0e615b75-ebd0-4411-aabd-0c928237df81",
+    "title": "",
+    "subject": "POL3104M",
+    "course": "BA",
+    "level": "UG",
+    "semester": 3,
+    "year": 2025,
+    "paper_type": "MINOR",
+    "paperType": "MINOR",
+    "department_code": "POL",
+    "department_name": "Political Science",
+    "department": "Political Science",
+    "status": "approved",
+    "filename": "POL(MINOR)POL3104M3Sem2025.pdf",
+    "drive_file_id": "1_d7CZ3bZ-gnHhcU6D-QRqmAWefLLP83d",
+    "drive_url": "https://drive.google.com/file/d/1_d7CZ3bZ-gnHhcU6D-QRqmAWefLLP83d/view?usp=drivesdk",
+    "created_at": "2026-11-06T12:19:00.792Z"
   }
 ]
