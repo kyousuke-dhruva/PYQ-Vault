@@ -52,6 +52,15 @@ export default function Contribute(){
     e.preventDefault();
     setMsg("");
 
+    const email = state.email.trim().toLowerCase();
+    const gmailPattern = /^[a-z0-9][a-z0-9.]{4,28}[a-z0-9]@gmail\.com$/;
+    const username = email.split("@")[0];
+
+    if (!gmailPattern.test(email) || username.includes("..")) {
+      setStatus("error");
+      setMsg("Please enter a valid Gmail address.");
+      return;
+    }
     const validationError=validatePdfFile(file);
 
     if(validationError){
@@ -65,6 +74,7 @@ export default function Contribute(){
     try{
       await submitContribution({
         ...state,
+        email,
         file,
         generatedFileName:buildPaperFilename(state)
       });
@@ -156,7 +166,7 @@ export default function Contribute(){
                 required
                 value={state.email}
                 onChange={e=>update("email",e.target.value)}
-                placeholder="you@example.com"
+                placeholder="you@gmail.com"
               />
             </Field>
 

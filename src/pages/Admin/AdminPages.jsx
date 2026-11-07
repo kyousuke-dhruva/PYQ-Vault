@@ -125,11 +125,14 @@ export function ReviewPage(){
                     </span>
 
                     <small>
-                      Submitted by{" "}
-                      {s.submitterName ||
-                       s.submitter_email ||
-                       "Unknown"}
-                      {"  -  "}
+                      Submitted by: {s.submitterName || "Unknown"}
+                    </small>
+
+                    <small>
+                      Contributor email: {s.submitter_email || "Not provided"}
+                    </small>
+
+                    <small>
                       {fmtDate(
                         s.created_at ||
                         s.submittedAt

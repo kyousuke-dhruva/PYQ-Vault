@@ -77,6 +77,19 @@ export default async function handler(req,res){
 
     }
 
+    const email = value('email').trim().toLowerCase();
+    const gmailPattern = /^[a-z0-9][a-z0-9.]{4,28}[a-z0-9]@gmail\.com$/;
+    const username = email.split("@")[0];
+
+    if (
+      !gmailPattern.test(email) ||
+      username.includes("..")
+    ) {
+      return json(res,400,{
+        error:'Please enter a valid Gmail address.'
+      });
+    }
+
     const year=value('year');
 
     if(!/^\d{4}$/.test(year)){
@@ -132,7 +145,7 @@ export default async function handler(req,res){
       status:'pending',
 
       submitterName:value('name'),
-      submitter_email:value('email'),
+      submitter_email:email,
 
       department_id:dept.id,
       department_code:dept.code,
