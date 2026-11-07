@@ -1,5 +1,14 @@
 [
   {
+    "id": "dee59d3f-1fa1-4e9e-a13a-b89aa5563164",
+    "actor": "cse.dhrubajyotidas@gmail.com",
+    "action": "reject_submission",
+    "target": "Political science",
+    "status": "success",
+    "metadata": {},
+    "created_at": "2026-11-07T17:41:37.962Z"
+  },
+  {
     "id": "aa756e07-b272-4091-9635-6867097962be",
     "actor": "cse.dhrubajyotidas@gmail.com",
     "action": "upload_paper",
