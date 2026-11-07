@@ -1,7 +1,7 @@
 [
   {
     "id": "4deff8f7-5504-4713-aad0-392bb4a90386",
-    "status": "pending",
+    "status": "rejected",
     "submitterName": "Nazifa Rehaman",
     "submitter_email": "nazifarehaman@gmail.com",
     "department_id": "political-science",
@@ -22,7 +22,10 @@
     "drive_url": "https://drive.google.com/file/d/1QM7a12Lcaf9u3oSs8JLodD5HIgOKOe9b/view?usp=drivesdk",
     "pending_folder_id": "1DaXhPOem0KnPylHxz1PB4Yu_w38KEiEc",
     "created_at": "2026-11-06T17:23:44.407Z",
-    "updated_at": "2026-11-06T17:23:44.407Z"
+    "updated_at": "2026-11-07T17:41:36.995Z",
+    "rejection_reason": "Improper details",
+    "reviewed_at": "2026-11-07T17:41:36.995Z",
+    "rejected_folder_id": "15uHhd3Q99gpM3bk1vsmVnCV-cmIXfQs1"
   },
   {
     "id": "8516727c-a1a8-49fe-baff-12a0403fb38e",
