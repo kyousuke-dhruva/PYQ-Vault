@@ -1,5 +1,25 @@
 [
   {
+    "id": "da7e9f71-9d17-423c-8396-06c47b21d11c",
+    "title": "PHY 1101004CC",
+    "subject": "PHY 1101004CC",
+    "level": "UG",
+    "course": "BSc",
+    "semester": 1,
+    "year": 2026,
+    "paper_type": "MAJOR",
+    "paperType": "MAJOR",
+    "department_code": "PHY",
+    "department_name": "Physics",
+    "department": "Physics",
+    "status": "approved",
+    "filename": "PHY(MAJOR)PHY1101004CC1Sem2026.pdf",
+    "drive_file_id": "12LYR-x_OsibVX9b5HB7VBehEBxmcih9c",
+    "drive_url": "https://drive.google.com/file/d/12LYR-x_OsibVX9b5HB7VBehEBxmcih9c/view?usp=drivesdk",
+    "source_submission_id": "da7e9f71-9d17-423c-8396-06c47b21d11c",
+    "created_at": "2026-11-15T16:29:00.177Z"
+  },
+  {
     "id": "86a945b9-4a4f-4a11-926e-d2946cf4eeee",
     "title": "PHY1104M",
     "subject": "PHY1104M",
