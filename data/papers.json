@@ -4484,5 +4484,24 @@
     "drive_file_id": "1jwAKu1nCUIBof-cbjYKcuJjc9SFNZka-",
     "drive_url": "https://drive.google.com/file/d/1jwAKu1nCUIBof-cbjYKcuJjc9SFNZka-/view?usp=drivesdk",
     "created_at": "2026-11-16T17:27:44.088Z"
+  },
+  {
+    "id": "276f321e-835c-4997-9d57-14c80fe8860c",
+    "title": "",
+    "subject": "PHY1101004CC",
+    "course": "BSc",
+    "level": "UG",
+    "semester": 1,
+    "year": 2026,
+    "paper_type": "MAJOR_MID_SEM",
+    "paperType": "MAJOR_MID_SEM",
+    "department_code": "PHY",
+    "department_name": "Physics",
+    "department": "Physics",
+    "status": "approved",
+    "filename": "PHY(MAJOR-MID-SEM)PHY1101004CC1Sem2026.pdf",
+    "drive_file_id": "1yqBleM9lqn-WdBY9ZFtd0Pocfy-TXVZZ",
+    "drive_url": "https://drive.google.com/file/d/1yqBleM9lqn-WdBY9ZFtd0Pocfy-TXVZZ/view?usp=drivesdk",
+    "created_at": "2026-11-16T17:32:27.610Z"
   }
 ]
