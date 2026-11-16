@@ -1,5 +1,21 @@
 [
   {
+    "id": "d803088b-e7f2-4a54-8b21-9754b665416d",
+    "actor": "cse.dhrubajyotidas@gmail.com",
+    "action": "upload_paper",
+    "target": "PHY(MAJOR-MID-SEM)PHY1101004CC1Sem2026.pdf",
+    "status": "success",
+    "metadata": {
+      "paper_id": "276f321e-835c-4997-9d57-14c80fe8860c",
+      "filename": "PHY(MAJOR-MID-SEM)PHY1101004CC1Sem2026.pdf",
+      "department": "Physics",
+      "department_code": "PHY",
+      "is_vac": false,
+      "drive_file_id": "1yqBleM9lqn-WdBY9ZFtd0Pocfy-TXVZZ"
+    },
+    "created_at": "2026-11-16T17:32:29.233Z"
+  },
+  {
     "id": "3029f366-75cf-4362-9795-6c45973bf20d",
     "actor": "cse.dhrubajyotidas@gmail.com",
     "action": "approve_submission",
