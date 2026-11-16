@@ -1,5 +1,14 @@
 [
   {
+    "id": "3029f366-75cf-4362-9795-6c45973bf20d",
+    "actor": "cse.dhrubajyotidas@gmail.com",
+    "action": "approve_submission",
+    "target": "PHY 1101004CC",
+    "status": "success",
+    "metadata": {},
+    "created_at": "2026-11-16T17:30:51.938Z"
+  },
+  {
     "id": "764714f3-2308-4fed-9128-139eca35c7a3",
     "actor": "cse.dhrubajyotidas@gmail.com",
     "action": "upload_paper",
