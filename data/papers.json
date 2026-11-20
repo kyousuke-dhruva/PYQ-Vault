@@ -4541,5 +4541,24 @@
     "drive_file_id": "1znUqw3TXN7M0qOk3Kt5NRXwy6izIaJPp",
     "drive_url": "https://drive.google.com/file/d/1znUqw3TXN7M0qOk3Kt5NRXwy6izIaJPp/view?usp=drivesdk",
     "created_at": "2026-11-20T14:08:45.586Z"
+  },
+  {
+    "id": "58c2f8f4-02be-467c-989b-997bfe11c119",
+    "title": "",
+    "subject": "CHM1104SE",
+    "course": "BSc",
+    "level": "UG",
+    "semester": 1,
+    "year": 2025,
+    "paper_type": "SEC",
+    "paperType": "SEC",
+    "department_code": "CHM",
+    "department_name": "Chemistry",
+    "department": "Chemistry",
+    "status": "approved",
+    "filename": "CHM(SEC)CHM1104SE1Sem2025.pdf",
+    "drive_file_id": "1SpWiqTXkiUxL1Rr9lu43lfn0mwaFvxcv",
+    "drive_url": "https://drive.google.com/file/d/1SpWiqTXkiUxL1Rr9lu43lfn0mwaFvxcv/view?usp=drivesdk",
+    "created_at": "2026-11-20T14:09:25.443Z"
   }
 ]
