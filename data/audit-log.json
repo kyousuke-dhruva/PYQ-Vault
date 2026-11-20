@@ -1,5 +1,21 @@
 [
   {
+    "id": "b44f4ce0-ec13-46f8-b519-dd7aceee9838",
+    "actor": "cse.dhrubajyotidas@gmail.com",
+    "action": "upload_paper",
+    "target": "PHY(SEC)PHY3103SE3Sem2024.pdf",
+    "status": "success",
+    "metadata": {
+      "paper_id": "beabf2ba-a8b7-4aef-8590-e35b8a1a3926",
+      "filename": "PHY(SEC)PHY3103SE3Sem2024.pdf",
+      "department": "Physics",
+      "department_code": "PHY",
+      "is_vac": false,
+      "drive_file_id": "1O6S_fd0dZTmBgZVivWiWZuYEatohAa3e"
+    },
+    "created_at": "2026-11-20T15:23:30.001Z"
+  },
+  {
     "id": "d4821b46-b2ba-4e03-9136-cf9222965632",
     "actor": "cse.dhrubajyotidas@gmail.com",
     "action": "upload_paper",
