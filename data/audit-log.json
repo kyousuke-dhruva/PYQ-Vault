@@ -1,5 +1,21 @@
 [
   {
+    "id": "2623f93e-5ad6-44fa-ae70-1733b1a00a8f",
+    "actor": "cse.dhrubajyotidas@gmail.com",
+    "action": "upload_paper",
+    "target": "STA(MDC)STA3103ID3Sem2025.pdf",
+    "status": "success",
+    "metadata": {
+      "paper_id": "3d6df96f-f69b-4020-990c-4d5293478bd8",
+      "filename": "STA(MDC)STA3103ID3Sem2025.pdf",
+      "department": "Statistics",
+      "department_code": "STA",
+      "is_vac": false,
+      "drive_file_id": "1c2k7P5gWyShaYb0cDFoF9n56-LO_kivG"
+    },
+    "created_at": "2026-11-20T15:26:18.621Z"
+  },
+  {
     "id": "3e5917c5-7288-4551-8127-e8b750915625",
     "actor": "cse.dhrubajyotidas@gmail.com",
     "action": "upload_paper",
