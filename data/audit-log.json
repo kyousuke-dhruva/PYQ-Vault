@@ -1,5 +1,21 @@
 [
   {
+    "id": "05992a25-511f-433a-9d16-eae3bb4698c8",
+    "actor": "cse.dhrubajyotidas@gmail.com",
+    "action": "upload_paper",
+    "target": "MAT(MINOR)MAT3103M3Sem2025.pdf",
+    "status": "success",
+    "metadata": {
+      "paper_id": "27560dcf-41ba-4d72-ac25-a94c07111d23",
+      "filename": "MAT(MINOR)MAT3103M3Sem2025.pdf",
+      "department": "Mathematics",
+      "department_code": "MAT",
+      "is_vac": false,
+      "drive_file_id": "1lfQVWJjFsGIzMdjOf1DeygfR1P4rRcl2"
+    },
+    "created_at": "2026-11-20T15:49:31.110Z"
+  },
+  {
     "id": "8ce98058-b776-4215-911c-db7bf00f28d1",
     "actor": "cse.dhrubajyotidas@gmail.com",
     "action": "upload_paper",
