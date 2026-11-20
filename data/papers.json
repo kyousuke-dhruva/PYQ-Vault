@@ -4579,5 +4579,24 @@
     "drive_file_id": "1GpY9ag0VkvJqDOJT_M3rOrgk2bGHH4LD",
     "drive_url": "https://drive.google.com/file/d/1GpY9ag0VkvJqDOJT_M3rOrgk2bGHH4LD/view?usp=drivesdk",
     "created_at": "2026-11-20T14:10:10.935Z"
+  },
+  {
+    "id": "27955a6c-ed5a-4e47-af63-bfff26036401",
+    "title": "",
+    "subject": "PHI1104C",
+    "course": "BA",
+    "level": "UG",
+    "semester": 1,
+    "year": 2024,
+    "paper_type": "MAJOR",
+    "paperType": "MAJOR",
+    "department_code": "PHI",
+    "department_name": "Philosophy",
+    "department": "Philosophy",
+    "status": "approved",
+    "filename": "PHI(MAJOR)PHI1104C1Sem2024.pdf",
+    "drive_file_id": "1EN6XJbIUKyWGMMaak3Ni3bfOXmYOM23c",
+    "drive_url": "https://drive.google.com/file/d/1EN6XJbIUKyWGMMaak3Ni3bfOXmYOM23c/view?usp=drivesdk",
+    "created_at": "2026-11-20T14:12:09.350Z"
   }
 ]
