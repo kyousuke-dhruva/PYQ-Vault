@@ -1,5 +1,21 @@
 [
   {
+    "id": "3db76271-290c-4cba-b1dc-55bfdd903367",
+    "actor": "cse.dhrubajyotidas@gmail.com",
+    "action": "upload_paper",
+    "target": "PHI(MAJOR)PHI1104C1Sem2024.pdf",
+    "status": "success",
+    "metadata": {
+      "paper_id": "56c8d392-2fc5-4e06-96eb-8901598462d9",
+      "filename": "PHI(MAJOR)PHI1104C1Sem2024.pdf",
+      "department": "Philosophy",
+      "department_code": "PHI",
+      "is_vac": false,
+      "drive_file_id": "1GpY9ag0VkvJqDOJT_M3rOrgk2bGHH4LD"
+    },
+    "created_at": "2026-11-20T14:10:12.413Z"
+  },
+  {
     "id": "5bf82de8-fcbf-4adb-969e-4064719cf93f",
     "actor": "cse.dhrubajyotidas@gmail.com",
     "action": "upload_paper",
