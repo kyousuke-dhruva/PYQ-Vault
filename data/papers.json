@@ -4617,5 +4617,24 @@
     "drive_file_id": "1O6S_fd0dZTmBgZVivWiWZuYEatohAa3e",
     "drive_url": "https://drive.google.com/file/d/1O6S_fd0dZTmBgZVivWiWZuYEatohAa3e/view?usp=drivesdk",
     "created_at": "2026-11-20T15:23:28.630Z"
+  },
+  {
+    "id": "8c60abbe-4d0b-447f-9d09-21a5ae82c989",
+    "title": "",
+    "subject": "GGY1104M",
+    "course": "BA",
+    "level": "UG",
+    "semester": 1,
+    "year": 2024,
+    "paper_type": "MINOR",
+    "paperType": "MINOR",
+    "department_code": "GGY",
+    "department_name": "Geography",
+    "department": "Geography",
+    "status": "approved",
+    "filename": "GGY(MINOR)GGY1104M1Sem2024.pdf",
+    "drive_file_id": "1lddjtViwO26QrQ7mgsZWtzCJUgr5ngtC",
+    "drive_url": "https://drive.google.com/file/d/1lddjtViwO26QrQ7mgsZWtzCJUgr5ngtC/view?usp=drivesdk",
+    "created_at": "2026-11-20T15:24:04.093Z"
   }
 ]
