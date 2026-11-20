@@ -4598,5 +4598,24 @@
     "drive_file_id": "1EN6XJbIUKyWGMMaak3Ni3bfOXmYOM23c",
     "drive_url": "https://drive.google.com/file/d/1EN6XJbIUKyWGMMaak3Ni3bfOXmYOM23c/view?usp=drivesdk",
     "created_at": "2026-11-20T14:12:09.350Z"
+  },
+  {
+    "id": "beabf2ba-a8b7-4aef-8590-e35b8a1a3926",
+    "title": "",
+    "subject": "PHY3103SE",
+    "course": "BSc",
+    "level": "UG",
+    "semester": 3,
+    "year": 2024,
+    "paper_type": "SEC",
+    "paperType": "SEC",
+    "department_code": "PHY",
+    "department_name": "Physics",
+    "department": "Physics",
+    "status": "approved",
+    "filename": "PHY(SEC)PHY3103SE3Sem2024.pdf",
+    "drive_file_id": "1O6S_fd0dZTmBgZVivWiWZuYEatohAa3e",
+    "drive_url": "https://drive.google.com/file/d/1O6S_fd0dZTmBgZVivWiWZuYEatohAa3e/view?usp=drivesdk",
+    "created_at": "2026-11-20T15:23:28.630Z"
   }
 ]
