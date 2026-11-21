@@ -1,5 +1,21 @@
 [
   {
+    "id": "747393bf-b637-4ee8-8c22-5e7cee5cb721",
+    "actor": "cse.dhrubajyotidas@gmail.com",
+    "action": "upload_paper",
+    "target": "EDU(MINOR)EDN3104M3Sem2025.pdf",
+    "status": "success",
+    "metadata": {
+      "paper_id": "d6fd1384-45ff-4965-9171-4c5acff31bfc",
+      "filename": "EDU(MINOR)EDN3104M3Sem2025.pdf",
+      "department": "Education",
+      "department_code": "EDU",
+      "is_vac": false,
+      "drive_file_id": "1DJJvhybEyOsLL6Gc7PkEpaiggY365Jp6"
+    },
+    "created_at": "2026-11-21T13:06:49.307Z"
+  },
+  {
     "id": "36eba8ca-306a-4a11-a707-0b53f281e08e",
     "actor": "cse.dhrubajyotidas@gmail.com",
     "action": "upload_paper",
