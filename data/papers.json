@@ -4750,5 +4750,24 @@
     "drive_file_id": "1Tw7m45H-fTkqHz2t8CDDQxYf3e-FUZ7e",
     "drive_url": "https://drive.google.com/file/d/1Tw7m45H-fTkqHz2t8CDDQxYf3e-FUZ7e/view?usp=drivesdk",
     "created_at": "2026-11-21T13:00:52.434Z"
+  },
+  {
+    "id": "d6fd1384-45ff-4965-9171-4c5acff31bfc",
+    "title": "",
+    "subject": "EDN3104M",
+    "course": "BA",
+    "level": "UG",
+    "semester": 3,
+    "year": 2025,
+    "paper_type": "MINOR",
+    "paperType": "MINOR",
+    "department_code": "EDU",
+    "department_name": "Education",
+    "department": "Education",
+    "status": "approved",
+    "filename": "EDU(MINOR)EDN3104M3Sem2025.pdf",
+    "drive_file_id": "1DJJvhybEyOsLL6Gc7PkEpaiggY365Jp6",
+    "drive_url": "https://drive.google.com/file/d/1DJJvhybEyOsLL6Gc7PkEpaiggY365Jp6/view?usp=drivesdk",
+    "created_at": "2026-11-21T13:06:48.197Z"
   }
 ]
