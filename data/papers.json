@@ -4769,5 +4769,24 @@
     "drive_file_id": "1DJJvhybEyOsLL6Gc7PkEpaiggY365Jp6",
     "drive_url": "https://drive.google.com/file/d/1DJJvhybEyOsLL6Gc7PkEpaiggY365Jp6/view?usp=drivesdk",
     "created_at": "2026-11-21T13:06:48.197Z"
+  },
+  {
+    "id": "0de5542a-2751-4a94-a4e3-72ecc01feadf",
+    "title": "",
+    "subject": "ENG3102AE",
+    "course": "BA",
+    "level": "UG",
+    "semester": 3,
+    "year": 2024,
+    "paper_type": "AEC",
+    "paperType": "AEC",
+    "department_code": "ENG",
+    "department_name": "English",
+    "department": "English",
+    "status": "approved",
+    "filename": "ENG(AEC)ENG3102AE3Sem2024.pdf",
+    "drive_file_id": "1_tGB5QW7rZJ1me62gs9wmcFuPqbpOCzD",
+    "drive_url": "https://drive.google.com/file/d/1_tGB5QW7rZJ1me62gs9wmcFuPqbpOCzD/view?usp=drivesdk",
+    "created_at": "2026-11-24T16:11:50.503Z"
   }
 ]
