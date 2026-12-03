@@ -59,37 +59,27 @@ export async function onRequest({ request, env }) {
     }
 
     const bootstrap = bootstrapAdmin(env);
+    const admins = await readJson(ADMINS_FILE, [], env);
+    const savedBootstrapAccount = admins.find(
+      (admin) => admin.email?.toLowerCase() === email
+    );
 
+    // The environment bootstrap credential is valid only before an account
+    // with this email has been provisioned in the administrator store.
+    // Once provisioned, only its stored password hash is authoritative.
     if (
       bootstrap &&
       email === bootstrap.email &&
+      !savedBootstrapAccount &&
       password === String(env.INITIAL_ADMIN_PASSWORD)
     ) {
-      const admins = await readJson(ADMINS_FILE, [], env);
-      const saved = admins.find(
-        (admin) =>
-          admin.email?.toLowerCase() === email &&
-          admin.is_active !== false
-      );
-
-      const user = saved
-        ? {
-            id: saved.id,
-            email: saved.email,
-            name: saved.name,
-            tier: saved.tier,
-            is_active: true,
-          }
-        : bootstrap;
-
       return jsonWithCookie(
-        { user },
+        { user: bootstrap },
         200,
-        sessionCookie(user, env)
+        sessionCookie(bootstrap, env)
       );
     }
 
-    const admins = await readJson(ADMINS_FILE, [], env);
     const admin = admins.find(
       (item) =>
         item.email?.toLowerCase() === email &&
