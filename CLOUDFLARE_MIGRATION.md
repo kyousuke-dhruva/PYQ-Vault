@@ -16,7 +16,7 @@ Set these for both Preview and Production as appropriate:
 
 | Name | Type | Purpose |
 | --- | --- | --- |
-| `GITHUB_TOKEN` | Secret | GitHub Contents API access |
+| `GITHUB_TOKEN` | Secret | GitHub Contents API access (public catalogue only after D1 cutover) |
 | `GITHUB_OWNER` | Variable | GitHub owner, currently `kyousuke-dhruva` |
 | `GITHUB_REPO` | Variable | Repository, currently `PYQ-Vault` |
 | `GITHUB_BRANCH` | Variable | Use `cloudflare-migration` for preview |
@@ -31,6 +31,22 @@ Set these for both Preview and Production as appropriate:
 | `RESEND_API_KEY` | Secret | Contact-form email delivery |
 
 Do not put secrets in `vite.config`, `VITE_*` variables, source files, or committed JSON.
+
+## Private application data on Cloudflare D1
+
+Private application JSON records are now routed to a D1 binding named `PRIVATE_DB`. The helper fails closed if the binding is missing; it does not fall back to GitHub.
+
+1. Create a D1 database named `bu-exam-vault-private`.
+2. Apply `migrations/0001_create_private_json_records.sql`.
+3. Bind that database to the Pages project using binding name `PRIVATE_DB`.
+4. Import the existing JSON records using `scripts/migrate-private-json-to-d1.mjs`.
+5. Verify record counts and test login, contribution, moderation, administrator management and audit-log reads before removing any source files.
+
+The importer copies `admins.json`, `submissions.json`, `audit-log.json`, `papers.json` and `departments.json`. It does not delete source files or print record contents. Run it locally with `GITHUB_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, `CLOUDFLARE_D1_DATABASE_ID` and `CLOUDFLARE_API_TOKEN` set in your shell. Never commit those values.
+
+D1 database binding: `PRIVATE_DB`. Migration file: `migrations/0001_create_private_json_records.sql`.
+
+**Important:** do not enable the Pages API against a new, empty D1 database before importing records. An empty D1 would make the existing admin accounts and application records appear missing.
 
 ## Google OAuth token storage
 
@@ -75,12 +91,12 @@ Still to migrate or verify:
 - `/api/admin` and its multipart PDF upload, review, admin-management and audit actions
 - Scheduled rejected-submission cleanup (use a separate scheduled Worker/Cron Trigger)
 - Any remaining frontend API assumptions and CORS requirements
-- Production-safe treatment of private JSON data currently stored in the public GitHub repository
+- D1 provisioning, private record import and end-to-end verification
 - Full local build, Pages preview, auth, upload, PDF, OAuth and end-to-end tests
 
 ## Data privacy warning
 
-The repository is currently public. Any sensitive content committed under `data/` is publicly readable through GitHub, regardless of API route permissions. Before production, move private records (admin hashes, submissions, audit logs and other non-public data) to a private storage service or private repository with appropriately scoped credentials. Do not rely on frontend/API permissions to hide public GitHub files.
+The repository is currently public. The existing `data/admins.json`, `data/submissions.json` and `data/audit-log.json` are public in the GitHub repository and its Git history. The Pages API now uses D1 for private JSON records, but you must complete the D1 import before deploying it. This code change does not erase previously committed copies or remove their exposure from repository history. Consider rotating administrator passwords and reviewing access logs. Do not commit private data again.
 
 ## Deployment rule
 
