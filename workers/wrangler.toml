@@ -1,0 +1,17 @@
+name = "bu-exam-vault-rejected-cleanup"
+main = "cleanup-rejected.js"
+compatibility_date = "2026-12-03"
+compatibility_flags = ["nodejs_compat"]
+
+[triggers]
+crons = ["0 0 * * *"]
+
+# Configure these as Worker secrets/variables in the Cloudflare dashboard:
+# GITHUB_TOKEN (secret)
+# GITHUB_OWNER = "kyousuke-dhruva"
+# GITHUB_REPO = "PYQ-Vault"
+# GITHUB_BRANCH = "cloudflare-migration" for preview / "master" only after production cutover
+# GOOGLE_OAUTH_CLIENT_ID
+# GOOGLE_OAUTH_CLIENT_SECRET (secret)
+# GOOGLE_DRIVE_ROOT_FOLDER_ID
+# GOOGLE_OAUTH_REFRESH_TOKEN (secret) OR GOOGLE_OAUTH_KV + GOOGLE_TOKEN_ENCRYPTION_KEY
