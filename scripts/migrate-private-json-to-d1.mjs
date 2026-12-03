@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Import private JSON files into Cloudflare D1.
+ * Import application JSON files into Cloudflare D1.
  *
  * Run from the repository root after creating the D1 database and applying
  * migrations/0001_create_private_json_records.sql:
@@ -19,8 +19,6 @@
  * This script never prints record contents, email addresses or password hashes.
  * It does not delete or modify the source JSON files.
  */
-import { readFile } from "node:fs/promises";
-import { resolve } from "node:path";
 
 const owner = "kyousuke-dhruva";
 const repo = "PYQ-Vault";
@@ -32,6 +30,8 @@ const files = [
   "data/admins.json",
   "data/submissions.json",
   "data/audit-log.json",
+  "data/papers.json",
+  "data/departments.json",
 ];
 
 if (!token) {
@@ -73,39 +73,34 @@ const statements = records.map(({ key, json }) => ({
   params: [key, json],
 }));
 
-const response = await fetch(
-  `https://api.cloudflare.com/client/v4/accounts/${process.env.CLOUDFLARE_ACCOUNT_ID}/d1/database/${process.env.CLOUDFLARE_D1_DATABASE_ID}/query`,
-  {
-    method: "POST",
-    headers: {
-      Authorization: `Bearer ${process.env.CLOUDFLARE_API_TOKEN}`,
-      "Content-Type": "application/json",
-    },
-    body: JSON.stringify({ sql: "SELECT 1" }),
-  },
-);
-
 if (!process.env.CLOUDFLARE_ACCOUNT_ID || !process.env.CLOUDFLARE_D1_DATABASE_ID || !process.env.CLOUDFLARE_API_TOKEN) {
   console.error("Set CLOUDFLARE_ACCOUNT_ID, CLOUDFLARE_D1_DATABASE_ID and CLOUDFLARE_API_TOKEN.");
   process.exit(1);
 }
-if (!response.ok) {
-  console.error(`Cloudflare API preflight failed: HTTP ${response.status}`);
+
+const endpoint = `https://api.cloudflare.com/client/v4/accounts/${process.env.CLOUDFLARE_ACCOUNT_ID}/d1/database/${process.env.CLOUDFLARE_D1_DATABASE_ID}/query`;
+const headers = {
+  Authorization: `Bearer ${process.env.CLOUDFLARE_API_TOKEN}`,
+  "Content-Type": "application/json",
+};
+
+const preflight = await fetch(endpoint, {
+  method: "POST",
+  headers,
+  body: JSON.stringify({ sql: "SELECT 1" }),
+});
+const preflightPayload = await preflight.json();
+if (!preflight.ok || !preflightPayload.success) {
+  console.error(`Cloudflare D1 preflight failed: HTTP ${preflight.status}`);
   process.exit(1);
 }
 
 for (const statement of statements) {
-  const result = await fetch(
-    `https://api.cloudflare.com/client/v4/accounts/${process.env.CLOUDFLARE_ACCOUNT_ID}/d1/database/${process.env.CLOUDFLARE_D1_DATABASE_ID}/query`,
-    {
-      method: "POST",
-      headers: {
-        Authorization: `Bearer ${process.env.CLOUDFLARE_API_TOKEN}`,
-        "Content-Type": "application/json",
-      },
-      body: JSON.stringify(statement),
-    },
-  );
+  const result = await fetch(endpoint, {
+    method: "POST",
+    headers,
+    body: JSON.stringify(statement),
+  });
   const payload = await result.json();
   if (!result.ok || !payload.success) {
     throw new Error(`D1 import failed for a private record group (HTTP ${result.status}).`);
