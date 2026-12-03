@@ -68,10 +68,31 @@ export async function onRequest({ request, env }) {
       return jsonResponse({ error: "Google did not return a refresh token. Revoke the previous authorization and reconnect." }, 400);
     }
 
-    // This is a one-time, Super-Admin-only setup response. Do not log or persist it.
+    if (!env.GOOGLE_OAUTH_KV || !env.GOOGLE_TOKEN_ENCRYPTION_KEY) {
+      return jsonResponse({ error: "Secure Google token storage is not configured. Add the GOOGLE_OAUTH_KV binding and GOOGLE_TOKEN_ENCRYPTION_KEY secret before connecting Drive." }, 503);
+    }
+
+    const encryptionKeyBytes = await crypto.subtle.digest(
+      "SHA-256",
+      new TextEncoder().encode(env.GOOGLE_TOKEN_ENCRYPTION_KEY),
+    );
+    const encryptionKey = await crypto.subtle.importKey(
+      "raw", encryptionKeyBytes, { name: "AES-GCM" }, false, ["encrypt"],
+    );
+    const iv = crypto.getRandomValues(new Uint8Array(12));
+    const encrypted = await crypto.subtle.encrypt(
+      { name: "AES-GCM", iv }, encryptionKey,
+      new TextEncoder().encode(data.refresh_token),
+    );
+    const payload = new Uint8Array(iv.length + encrypted.byteLength);
+    payload.set(iv, 0);
+    payload.set(new Uint8Array(encrypted), iv.length);
+    let binary = "";
+    for (const byte of payload) binary += String.fromCharCode(byte);
+    await env.GOOGLE_OAUTH_KV.put("google_drive_refresh_token", btoa(binary));
+
     return jsonResponse({
-      message: "Google Drive authorization successful. Copy the refresh token into the GOOGLE_OAUTH_REFRESH_TOKEN Cloudflare secret, then remove it from this response.",
-      refreshToken: data.refresh_token,
+      message: "Google Drive authorization completed. The refresh token was encrypted and stored server-side.",
       scope: data.scope,
       tokenType: data.token_type,
     }, 200, {
