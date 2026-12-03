@@ -51,7 +51,7 @@ function requestHeaders(config) {
 }
 
 function decodeBase64Utf8(value) {
-  const binary = atob(value.replace(/\\s/g, ""));
+  const binary = atob(value.replace(/\s/g, ""));
   const bytes = Uint8Array.from(binary, (character) => character.charCodeAt(0));
   return new TextDecoder().decode(bytes);
 }
@@ -112,7 +112,7 @@ export async function readJson(file, fallback = [], env) {
 
 export async function writeJson(file, value, message, env) {
   const config = getConfig(env);
-  const content = JSON.stringify(value, null, 2) + "\\n";
+  const content = JSON.stringify(value, null, 2) + "\n";
   const fileUrl = apiUrl(file, config);
 
   const existing = await fetch(
