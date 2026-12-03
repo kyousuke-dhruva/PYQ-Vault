@@ -1,0 +1,7 @@
+# Cloudflare Pages configuration for BU Exam Vault.
+# Build command: npm run build
+# Build output directory: dist
+
+name = "bu-exam-vault"
+pages_build_output_dir = "./dist"
+compatibility_date = "2026-12-03"
