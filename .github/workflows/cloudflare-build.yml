@@ -27,6 +27,7 @@ jobs:
       - name: Check Cloudflare Functions and Worker syntax
         run: |
           find functions workers -type f -name "*.js" -print0 | xargs -0 -n1 node --check
+          node --check scripts/migrate-private-json-to-d1.mjs
 
       - name: Build Vite application
         run: npm run build
