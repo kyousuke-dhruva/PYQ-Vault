@@ -52,7 +52,7 @@ async function fetchJson(path) {
     throw new Error(`Unable to read ${path}: GitHub returned HTTP ${response.status}.`);
   }
   const result = await response.json();
-  const binary = atob(String(result.content || "").replace(/\\s/g, ""));
+  const binary = atob(String(result.content || "").replace(/\s/g, ""));
   const bytes = Uint8Array.from(binary, (c) => c.charCodeAt(0));
   return JSON.parse(new TextDecoder().decode(bytes));
 }
