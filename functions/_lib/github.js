@@ -1,158 +1,61 @@
 /**
- * Cloudflare-compatible JSON storage using the GitHub Contents API.
+ * Private application JSON storage backed by Cloudflare D1.
  *
- * Required Cloudflare bindings:
- * - GITHUB_TOKEN (secret)
- * - GITHUB_OWNER
- * - GITHUB_REPO
- * - GITHUB_BRANCH
+ * Set a D1 database binding named PRIVATE_DB on the Pages project.
+ * The table is created by migrations/0001_create_private_json_records.sql.
  *
- * The branch is deliberately required: staging must not silently write to
- * the production branch.
+ * No fallback to public GitHub JSON is permitted: a missing D1 binding fails
+ * closed so private records cannot accidentally be written to a public repo.
  */
-
-const API_BASE = "https://api.github.com";
-const READ_CACHE_TTL = 30_000;
-const readCache = new Map();
-
-function getConfig(env) {
-  const { GITHUB_TOKEN, GITHUB_OWNER, GITHUB_REPO, GITHUB_BRANCH } = env || {};
-
-  if (
-    !GITHUB_TOKEN ||
-    !GITHUB_OWNER ||
-    !GITHUB_REPO ||
-    !GITHUB_BRANCH
-  ) {
-    throw new Error(
-      "GitHub storage is not configured. Set GITHUB_TOKEN, GITHUB_OWNER, GITHUB_REPO and GITHUB_BRANCH."
-    );
+function database(env) {
+  const db = env?.PRIVATE_DB;
+  if (!db || typeof db.prepare !== "function") {
+    throw new Error("Private storage is unavailable. Configure the PRIVATE_DB D1 binding before using this API.");
   }
-
-  return { token: GITHUB_TOKEN, owner: GITHUB_OWNER, repo: GITHUB_REPO, branch: GITHUB_BRANCH };
+  return db;
 }
 
-function apiUrl(file, config) {
-  const safePath = String(file)
-    .split("/")
-    .map((part) => encodeURIComponent(part))
-    .join("/");
-
-  return `${API_BASE}/repos/${encodeURIComponent(config.owner)}/${encodeURIComponent(config.repo)}/contents/${safePath}`;
+function validateKey(key) {
+  if (typeof key !== "string" || !/^[a-z0-9/_-]+\.json$/i.test(key)) {
+    throw new Error("Invalid private record key.");
+  }
+  return key;
 }
 
-function requestHeaders(config) {
-  return {
-    Authorization: `Bearer ${config.token}`,
-    Accept: "application/vnd.github+json",
-    "X-GitHub-Api-Version": "2022-11-28",
-    "Content-Type": "application/json",
-  };
-}
+export async function readJson(key, fallback = [], env) {
+  const db = database(env);
+  const recordKey = validateKey(key);
+  const result = await db
+    .prepare("SELECT json_value FROM private_json_records WHERE record_key = ?1")
+    .bind(recordKey)
+    .first();
 
-function decodeBase64Utf8(value) {
-  const binary = atob(value.replace(/\s/g, ""));
-  const bytes = Uint8Array.from(binary, (character) => character.charCodeAt(0));
-  return new TextDecoder().decode(bytes);
-}
+  if (!result) return fallback;
 
-function encodeBase64Utf8(value) {
-  const bytes = new TextEncoder().encode(value);
-  let binary = "";
-
-  // Chunking avoids exceeding the argument limit of String.fromCharCode.
-  const chunkSize = 0x8000;
-  for (let offset = 0; offset < bytes.length; offset += chunkSize) {
-    binary += String.fromCharCode(...bytes.subarray(offset, offset + chunkSize));
-  }
-
-  return btoa(binary);
-}
-
-export async function readJson(file, fallback = [], env) {
-  const config = getConfig(env);
-  const cached = readCache.get(file);
-
-  if (cached && Date.now() - cached.timestamp < READ_CACHE_TTL) {
-    return cached.value;
-  }
-
-  const response = await fetch(
-    `${apiUrl(file, config)}?ref=${encodeURIComponent(config.branch)}`,
-    {
-      headers: requestHeaders(config),
-      cf: { cacheTtl: 0, cacheEverything: false },
-    },
-  );
-
-  if (response.status === 404) {
-    return fallback;
-  }
-
-  if (!response.ok) {
-    throw new Error(`GitHub read failed (${response.status}).`);
-  }
-
-  const data = await response.json();
-
-  if (typeof data.content !== "string") {
-    throw new Error(`GitHub returned no file content for ${file}.`);
-  }
-
-  let value;
   try {
-    value = JSON.parse(decodeBase64Utf8(data.content));
+    return JSON.parse(result.json_value);
   } catch {
-    throw new Error(`GitHub file ${file} does not contain valid JSON.`);
+    throw new Error(`Private record ${recordKey} contains invalid JSON.`);
   }
-
-  readCache.set(file, { value, timestamp: Date.now() });
-  return value;
 }
 
-export async function writeJson(file, value, message, env) {
-  const config = getConfig(env);
-  const content = JSON.stringify(value, null, 2) + "\n";
-  const fileUrl = apiUrl(file, config);
+export async function writeJson(key, value, _message, env) {
+  const db = database(env);
+  const recordKey = validateKey(key);
+  const json = JSON.stringify(value);
 
-  const existing = await fetch(
-    `${fileUrl}?ref=${encodeURIComponent(config.branch)}`,
-    { headers: requestHeaders(config) },
-  );
-
-  let sha;
-
-  if (existing.ok) {
-    const existingData = await existing.json();
-    sha = existingData.sha;
-  } else if (existing.status !== 404) {
-    throw new Error(`GitHub pre-write check failed (${existing.status}).`);
+  if (typeof json !== "string") {
+    throw new Error(`Private record ${recordKey} could not be serialized.`);
   }
 
-  const response = await fetch(fileUrl, {
-    method: "PUT",
-    headers: requestHeaders(config),
-    body: JSON.stringify({
-      message: message || `Update ${file}`,
-      content: encodeBase64Utf8(content),
-      branch: config.branch,
-      ...(sha ? { sha } : {}),
-    }),
-  });
+  await db
+    .prepare(`INSERT INTO private_json_records (record_key, json_value, updated_at)
+      VALUES (?1, ?2, CURRENT_TIMESTAMP)
+      ON CONFLICT(record_key) DO UPDATE SET
+        json_value = excluded.json_value,
+        updated_at = CURRENT_TIMESTAMP`)
+    .bind(recordKey, json)
+    .run();
 
-  if (!response.ok) {
-    const body = await response.text();
-    const detail = body.slice(0, 300);
-
-    if (response.status === 409 || response.status === 422) {
-      throw new Error(
-        `GitHub write conflict for ${file}. Another update may have changed this file; reload the latest data and retry. ${detail}`
-      );
-    }
-
-    throw new Error(`GitHub write failed (${response.status}): ${detail}`);
-  }
-
-  readCache.delete(file);
-  return response.json();
+  return { success: true, key: recordKey };
 }
