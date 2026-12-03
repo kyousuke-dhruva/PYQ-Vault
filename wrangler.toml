@@ -1,3 +1,4 @@
+
 # Cloudflare Pages configuration for BU Exam Vault.
 # Build command: npm run build
 # Build output directory: dist
@@ -6,3 +7,8 @@ name = "bu-exam-vault"
 pages_build_output_dir = "./dist"
 compatibility_date = "2026-12-03"
 compatibility_flags = ["nodejs_compat"]
+
+[[d1_databases]]
+binding = "PRIVATE_DB"
+database_name = "bu-exam-vault-private"
+database_id = "6b8a4841-1331-4a4e-a704-dd8bbb65e3ac"
