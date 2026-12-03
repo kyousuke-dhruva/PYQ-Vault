@@ -16,7 +16,30 @@ function required(env, key) {
 async function accessToken(env) {
   const clientId = required(env, "GOOGLE_OAUTH_CLIENT_ID");
   const clientSecret = required(env, "GOOGLE_OAUTH_CLIENT_SECRET");
-  const refreshToken = required(env, "GOOGLE_OAUTH_REFRESH_TOKEN");
+  let refreshToken = env?.GOOGLE_OAUTH_REFRESH_TOKEN || "";
+  if (!refreshToken && env?.GOOGLE_OAUTH_KV && env?.GOOGLE_TOKEN_ENCRYPTION_KEY) {
+    const stored = await env.GOOGLE_OAUTH_KV.get("google_drive_refresh_token");
+    if (stored) {
+      const binary = atob(stored);
+      const payload = Uint8Array.from(binary, (character) => character.charCodeAt(0));
+      const iv = payload.slice(0, 12);
+      const ciphertext = payload.slice(12);
+      const keyBytes = await crypto.subtle.digest(
+        "SHA-256",
+        new TextEncoder().encode(env.GOOGLE_TOKEN_ENCRYPTION_KEY),
+      );
+      const key = await crypto.subtle.importKey(
+        "raw", keyBytes, { name: "AES-GCM" }, false, ["decrypt"],
+      );
+      const plaintext = await crypto.subtle.decrypt(
+        { name: "AES-GCM", iv }, key, ciphertext,
+      );
+      refreshToken = new TextDecoder().decode(plaintext);
+    }
+  }
+  if (!refreshToken) {
+    throw new Error("Google Drive refresh token is not configured. Complete the secure Google OAuth connection.");
+  }
   const cacheKey = clientId;
 
   const cached = tokenCache.get(cacheKey);
