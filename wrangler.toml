@@ -12,3 +12,7 @@ compatibility_flags = ["nodejs_compat"]
 binding = "PRIVATE_DB"
 database_name = "bu-exam-vault-private"
 database_id = "6b8a4841-1331-4a4e-a704-dd8bbb65e3ac"
+
+[[kv_namespaces]]
+binding = "GOOGLE_OAUTH_KV"
+id = "7bde77bcc6d3437381311a80afafc76f"
