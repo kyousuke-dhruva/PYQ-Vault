@@ -1,6 +1,5 @@
 import { jsonResponse, methodNotAllowed } from "../_lib/http.js";
 import { getDepartments, getPapers } from "../_lib/catalog.js";
-import { fileExistsCached } from "../_lib/drive.js";
 
 export async function onRequest({ request, env }) {
   if (request.method !== "GET") return methodNotAllowed(["GET"]);
@@ -11,19 +10,13 @@ export async function onRequest({ request, env }) {
       getPapers(env),
     ]);
 
-    const available = await Promise.all(
-      papers
-        .filter((paper) => (paper.status || "approved") === "approved")
-        .map(async (paper) => ({
-          paper,
-          exists: await fileExistsCached(paper.drive_file_id, env),
-        }))
-    );
-
+    // Counts reflect approved catalogue records in D1. Google Drive
+    // availability is checked by the individual paper-file endpoint.
     const counts = {};
-    for (const { paper, exists } of available) {
-      if (!exists) continue;
+    for (const paper of papers) {
+      if ((paper.status || "approved") !== "approved") continue;
       const code = paper.department_code || paper.department;
+      if (!code) continue;
       counts[code] = (counts[code] || 0) + 1;
     }
 
